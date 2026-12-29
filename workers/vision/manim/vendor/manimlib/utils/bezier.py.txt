@@ -1,0 +1,48 @@
+# Prism geometry subset. Other imports and functions omitted. See LICENSE.md.
+from __future__ import annotations
+
+from manimlib.utils.simple_functions import choose
+
+def bezier(
+    points: Sequence[float | FloatArray] | VectNArray
+) -> Callable[[float], float | FloatArray]:
+    if len(points) == 0:
+        raise Exception("bezier cannot be calld on an empty list")
+
+    n = len(points) - 1
+
+    def result(t: float) -> float | FloatArray:
+        return sum(
+            ((1 - t)**(n - k)) * (t**k) * choose(n, k) * point
+            for k, point in enumerate(points)
+        )
+
+    return result
+
+
+def partial_bezier_points(
+    points: Sequence[Scalable],
+    a: float,
+    b: float
+) -> list[Scalable]:
+    """
+    Given an list of points which define
+    a bezier curve, and two numbers 0<=a<b<=1,
+    return an list of the same size, which
+    describes the portion of the original bezier
+    curve on the interval [a, b].
+
+    This algorithm is pretty nifty, and pretty dense.
+    """
+    if a == 1:
+        return [points[-1]] * len(points)
+
+    a_to_1 = [
+        bezier(points[i:])(a)
+        for i in range(len(points))
+    ]
+    end_prop = (b - a) / (1. - a)
+    return [
+        bezier(a_to_1[:i + 1])(end_prop)
+        for i in range(len(points))
+    ]

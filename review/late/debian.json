@@ -1,0 +1,129 @@
+{
+  "method": "Signed Debian amd64 InRelease verified with sqv against the installed Debian archive keyring. SHA-256 matched each signed index and .deb entry. Compared ffmpeg, ffprobe and eight ffmpeg libraries byte for byte by hash against stable without installing packages. Security archive read for version only. Metadata URLs move over time. These checks cover provenance, not all dependencies or codec safety.",
+  "indexes": [
+    {
+      "source": "https://deb.debian.org/debian/dists/trixie/InRelease",
+      "date": "Sat, 21 Nov 2026 09:15:44 UTC",
+      "inrelease_sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870",
+      "signature_keys": [
+        "04B54C3CDCA79751B16BC6B5225629DF75B188BD",
+        "41587F7DB8C774BCCF131416762F67A0B2C39DE4",
+        "B8B80B5B623EAB6AD8775C45B7C5D7D6350947F8"
+      ],
+      "index": "https://deb.debian.org/debian/dists/trixie/main/binary-amd64/Packages.xz",
+      "index_sha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412"
+    },
+    {
+      "source": "https://deb.debian.org/debian-security/dists/trixie-security/InRelease",
+      "date": "Mon, 28 Dec 2026 11:53:14 UTC",
+      "inrelease_sha256": "adfd316caa706d774b00e67f26f30e87b149d25412dce3c19562fcdd3a91367b",
+      "signature_keys": [
+        "05AB90340C0C5E797F44A8C8254CF3B5AEC0A8F0",
+        "5E04A1E3223A19A20706E20F9904613D4CCE68C6"
+      ],
+      "index": "https://deb.debian.org/debian-security/dists/trixie-security/main/binary-amd64/Packages.xz",
+      "index_sha256": "37c1435ff60a4b3ed1621c0250283b24c1378851b93e7e593ecfc880ad5e56c2"
+    }
+  ],
+  "packages": [
+    {
+      "package": "ffmpeg",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/ffmpeg_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 2001944,
+      "archive_sha256": "8669bc77e55393c14e0dd257ba9a916007cb6da0e1074c9b5e1d53812024f2af",
+      "installed_files_matching_sha256": {
+        "/usr/bin/ffmpeg": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a",
+        "/usr/bin/ffprobe": "cefc5f81c0b18429cdbf8fa5a89e1e9c759235e10f93f9b329ff1b2fdff26f46"
+      }
+    },
+    {
+      "package": "libavcodec61",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libavcodec61_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 5821268,
+      "archive_sha256": "6c07da16b276827973463bdd22607721df1c2877641c753d2418cf6bf49a0f2e",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libavcodec.so.61.19.101": "c01e80460c07b27883a61c53e549755b9ff052071a83f4912ff285168719219d"
+      }
+    },
+    {
+      "package": "libavdevice61",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libavdevice61_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 126504,
+      "archive_sha256": "90a1b5e3256960a9297b9767b230da0ea29281acf9532cc08b0de785c3b901fe",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libavdevice.so.61.3.100": "cd256d9e0171cf2348ad4b983a34ea084be836ed59aaf51eed3d6b15502fe003"
+      }
+    },
+    {
+      "package": "libavfilter10",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libavfilter10_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 4120684,
+      "archive_sha256": "55015c70802ac95c8e14d7cba5f6051c649bd8d2dd4971312b754378edff5867",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libavfilter.so.10.5.100": "420fe0833b4a7062a7ed811ce854c8cbdf566979aa32657a23ffe51dbea0d053"
+      }
+    },
+    {
+      "package": "libavformat61",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libavformat61_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 1203340,
+      "archive_sha256": "4b580060cebbd33a25589ba71074e3106caf2826bcdb82cf8936b52960f34fb2",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libavformat.so.61.7.103": "8cde31eb30ee1ccc7d3758f60fe46dc9f342c4c9fef98cef81ecf7b681b78eeb"
+      }
+    },
+    {
+      "package": "libavutil59",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libavutil59_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 424956,
+      "archive_sha256": "bb5fe4ea1eef338c8346bf67cc728dac20b94451ad31db391d03d1f2b3fa37c1",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libavutil.so.59.39.100": "6c463f7e033438989533aea3c35e4c9a98fd6b0a637ddb8529733c0f3db1850a"
+      }
+    },
+    {
+      "package": "libpostproc58",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libpostproc58_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 96040,
+      "archive_sha256": "4a19b79dac4353419018509568f554df3ce937d2283c859f6454c3fe543135b6",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libpostproc.so.58.3.100": "ec848de219c701e30377c6d4a375fbdbec5dde3976711c7eeab68b9af0acdb50"
+      }
+    },
+    {
+      "package": "libswresample5",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libswresample5_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 109260,
+      "archive_sha256": "abe0f2f6a27db64a0d2d344e333880be997b2ec5431fc187a100078075680d94",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libswresample.so.5.3.100": "de57f190891cf107b9c2fb51fc7d45c02c6c652f6fc7992a3c26d1f16f371674"
+      }
+    },
+    {
+      "package": "libswscale8",
+      "version": "7:7.1.5-0+deb13u1",
+      "url": "https://deb.debian.org/debian/pool/main/f/ffmpeg/libswscale8_7.1.5-0+deb13u1_amd64.deb",
+      "archive_bytes": 241564,
+      "archive_sha256": "cf43cf4fe02a02cd36b25a86a2fcdeeaca9cc22bb1c81239302514db701d4e6d",
+      "installed_files_matching_sha256": {
+        "/usr/lib/x86_64-linux-gnu/libswscale.so.8.3.100": "eae84e83e4972297dec340cd77499b0ef50bef445b3b1dd0eb501bbd466d4f93"
+      }
+    },
+    {
+      "package": "ffmpeg",
+      "version": "7:7.1.6-0+deb13u1",
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/ffmpeg_7.1.6-0+deb13u1_amd64.deb",
+      "archive_bytes": 2031804,
+      "archive_sha256": "163a972a27fd8d268f6ffbaceca82fd3be0bcb47b1150fbdd0377867862384b3",
+      "installed_files_matching_sha256": {}
+    }
+  ]
+}

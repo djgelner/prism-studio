@@ -1,0 +1,58 @@
+{
+  "version": "7:7.1.6-0+deb13u1",
+  "manifest_url": "https://deb.debian.org/debian-security/dists/trixie-security/InRelease",
+  "release_date": "Mon, 28 Dec 2026 11:53:14 UTC",
+  "release_sha256": "adfd316caa706d774b00e67f26f30e87b149d25412dce3c19562fcdd3a91367b",
+  "index_sha256": "37c1435ff60a4b3ed1621c0250283b24c1378851b93e7e593ecfc880ad5e56c2",
+  "packages": {
+    "ffmpeg": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/ffmpeg_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "163a972a27fd8d268f6ffbaceca82fd3be0bcb47b1150fbdd0377867862384b3"
+    },
+    "libavcodec61": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libavcodec61_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "73f5099fb37ad899bd4f7f65c9b58b2609e7e6c86d7b3ac59651e2135f29a6de"
+    },
+    "libavdevice61": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libavdevice61_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "756286b4139967277d04b378a362281b1944d565cdc8aefd98612e1f7b9c2330"
+    },
+    "libavformat61": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libavformat61_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "7d49b43e6b0e779c17c6d0b82de5b5a5721b1f047ead4e1a348a29d361440132"
+    },
+    "libavfilter10": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libavfilter10_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "b95760e45400d0912c1cc7fafd21429d92e7df6d114a870616462fde7cf1306d"
+    },
+    "libavutil59": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libavutil59_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "4b0e90a8375afab8fb0a00642c4c32347d85d2fda08fad04b79c702b39bd75de"
+    },
+    "libpostproc58": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libpostproc58_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "e128b0a342f2f11986b38ef62826cc37d16ac9058772aa8911bdfcfba9867d20"
+    },
+    "libswresample5": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libswresample5_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "f8e5320be69dd12cda7561a68126a389af3269ff26766505893223a4241b95d5"
+    },
+    "libswscale8": {
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/f/ffmpeg/libswscale8_7.1.6-0+deb13u1_amd64.deb",
+      "sha256": "611d2cd3d9d1b4934a5e178173e4c799a2846f3b6606489ad8b9a61784fae915"
+    }
+  },
+  "files": {
+    "ffmpeg": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+    "ffprobe": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+    "libavcodec.so.61": "803ea982000b1a105ff853d2718a82e154e7b8624fe647da743fd2b922b8f7c7",
+    "libavdevice.so.61": "7630ac45fea3125a69eb913b2e207b3c869e83b045d24201e1f96f72d45ea5cf",
+    "libavformat.so.61": "b07be591d2aab871a0c2d35ecc209f537e7e0efa9c12a3a993711e802527cf08",
+    "libavfilter.so.10": "6b8059d880ce28553ee5dd0621aa21bb6a88edfb4a02af41a7f99bacca798c7c",
+    "libavutil.so.59": "f68557ea26affa7f3a974feccefdf84c097aed8b695f132a6acb8cabc35077a2",
+    "libpostproc.so.58": "724b5b22df6a5fe54c36c3edcad3fcd96ed8471cc8febabc01cda1cb9d199295",
+    "libswresample.so.5": "789c7a327134652a0219719cba9d78adb5b7eccd0829f95ac6c30489587bf765",
+    "libswscale.so.8": "02f8d2d03bba5904361cb2e474708ad156dbd66d66b3ee0db188010e4703ec79"
+  },
+  "folder": "ffmpeg-6f425bfc22d3c9824b50"
+}

@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+work/
+*.part
+.env*
+.runtime/
+workers/models/.cache/
+
+# Local output, editor builds and private assets
+/Prism.html
+/films/
+/shorts/
+/console/cards/
+/console/*.mp4
+/console/*.jpg
+/console/*.aac
+/*.jpg
+/*.mp4
+/*.zip
+*.dat
+*.pem
+*.key
+.DS_Store

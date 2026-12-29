@@ -1,0 +1,16 @@
+{
+  "repo": "jamiepine/voicebox",
+  "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+  "files": [
+    {
+      "url": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/backend/utils/audio.py",
+      "github_blob": "ea37a67bdaf1f46e103386a3f62dc3d2d87b9320",
+      "selection": "6,12-45,114-280"
+    },
+    {
+      "url": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/LICENSE",
+      "github_blob": "5eea3a019b19e982ba15fada1d245d65db2365c7",
+      "selection": "full"
+    }
+  ]
+}

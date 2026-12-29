@@ -1,0 +1,48 @@
+[
+  {
+    "path": "LICENSE.md",
+    "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/LICENSE.md",
+    "sha": "8a472c0f3b7773aa93c40c96a469bb30b60cd187",
+    "sha256": "fe450f4b69c56c80e4ba2f3226174d1af417e7c1728362ed81a8f6c0b909eb43",
+    "stored": "LICENSE.md",
+    "stored_sha256": "fe450f4b69c56c80e4ba2f3226174d1af417e7c1728362ed81a8f6c0b909eb43"
+  },
+  {
+    "path": "manimlib/utils/rate_functions.py",
+    "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/manimlib/utils/rate_functions.py",
+    "sha": "672e5f30beeaeba9696658d0dd10fcef6525264a",
+    "sha256": "08e1cb99d97efe53820507adfcdd7fb7501af0c9eee9a9c28ac68f9a7edb2b4c",
+    "stored": "manimlib/utils/rate_functions.py.txt",
+    "stored_sha256": "08e1cb99d97efe53820507adfcdd7fb7501af0c9eee9a9c28ac68f9a7edb2b4c"
+  },
+  {
+    "path": "manimlib/utils/simple_functions.py",
+    "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/manimlib/utils/simple_functions.py",
+    "sha": "eaf6f7f03ba06ad943ba73fe5582a10eb3aea82e",
+    "sha256": "6c1216044f389d61e141321c55cf420e573c3eba6c44b8c0e050796a19a4c817",
+    "stored": "manimlib/utils/simple_functions.py.txt",
+    "stored_sha256": "6c1216044f389d61e141321c55cf420e573c3eba6c44b8c0e050796a19a4c817"
+  },
+  {
+    "path": "manimlib/utils/bezier.py",
+    "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/manimlib/utils/bezier.py",
+    "sha": "a701f67554143ebd4af1e70cd75a4f58626b6a7d",
+    "sha256": "3f9f037441f2af681752498412f58bf1290a99815a7edfbdfedc4df55be03b4a",
+    "kept_lines": [
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        28,
+        70
+      ]
+    ],
+    "stored": "manimlib/utils/bezier.py.txt",
+    "stored_sha256": "6a4f684eb8138407ea16c6c850096630125a14ff8ca770a0fb9efbf35f0bca31"
+  }
+]

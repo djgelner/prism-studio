@@ -1,0 +1,60 @@
+{
+  "bloom": {
+    "playback_seconds": 0.943,
+    "jumps": 0,
+    "print_and_movie_hashes": "PASS",
+    "edited_brief": "PASS"
+  },
+  "edited_export": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "16.000000",
+        "nb_frames": "384"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "16.000000",
+        "nb_frames": "750"
+      }
+    ],
+    "file": "bloom-edit.mp4",
+    "sha256": "58e6dc0b48c1c99bf5295555319f2fc533f315f2794401ad33954e5a413be9f8",
+    "decode": "PASS"
+  },
+  "umbra": {
+    "playback_seconds": 0.895,
+    "jumps": 1,
+    "print_and_movie_hashes": "PASS",
+    "edited_brief": "PASS"
+  },
+  "nightpost": {
+    "playback_seconds": 0.894,
+    "jumps": 0,
+    "print_and_movie_hashes": "PASS",
+    "edited_brief": "PASS"
+  },
+  "zest": {
+    "playback_seconds": 0.86,
+    "jumps": 5,
+    "print_and_movie_hashes": "PASS",
+    "edited_brief": "PASS"
+  },
+  "issues": [],
+  "html_sha256": "fa35d1e115d45a251b175abec7fed71fb21ab65b7ca7a0221dbde9443fea6491",
+  "browser": "151.0.7922.173",
+  "brief_reload_reset": "PASS",
+  "invalid_file": "PASS",
+  "mobile_width": "PASS",
+  "filter": "6 of 20"
+}

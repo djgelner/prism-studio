@@ -1,0 +1,505 @@
+{
+  "method": "GitHub file reads with explicit refs. Each text digest uses UTF-8. The blob field is GitHub's object ID. Candidate matches for 16 and 19 came from searches for Scarlet video and NeonClipping. Neither name alone proves the intended publisher. No source files executed.",
+  "files": [
+    {
+      "id": 13,
+      "repo": "Comfy-Org/ComfyUI",
+      "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+      "path": "LICENSE",
+      "git_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "git_blob_reproduced": true,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "size": 35149
+    },
+    {
+      "id": 13,
+      "repo": "Comfy-Org/ComfyUI",
+      "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+      "path": "README.md",
+      "git_blob": "74f3d6cde8ebfa6d0d735f58902a9d30ba56ffb5",
+      "git_blob_reproduced": true,
+      "sha256": "1b874b1ab25c31ebb1ef8e3b7cee31388e23b3560ea6bde8537d27ee4d2a3121",
+      "size": 11324
+    },
+    {
+      "id": 13,
+      "repo": "Comfy-Org/ComfyUI",
+      "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+      "path": "comfy/cli_args.py",
+      "git_blob": "2c1a4235bb2fdf411fc892070a54b4a413bb56a9",
+      "git_blob_reproduced": true,
+      "sha256": "4fd82ea48f790a9f43306d361c7d16c0553c0d106333c912ceb0f2e8300c3651",
+      "size": 24248
+    },
+    {
+      "id": 13,
+      "repo": "Comfy-Org/ComfyUI",
+      "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+      "path": "main.py",
+      "git_blob": "d2a91ef3e6406d8df6d6850d9d21b7edcc1a2b24",
+      "git_blob_reproduced": true,
+      "sha256": "cba888018d4538e87f7bd5ba6884ae8740f1fc1624550f27ef49a3dcb6072336",
+      "size": 32241
+    },
+    {
+      "id": 13,
+      "repo": "Comfy-Org/ComfyUI",
+      "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+      "path": "pyproject.toml",
+      "git_blob": "234e715997b0c2d0959534b2bdc5ca71e76c76cf",
+      "git_blob_reproduced": true,
+      "sha256": "04e901ce7f8eb26a1e4d662cabc56720b0cb2207179e214258930d99929b8aa9",
+      "size": 2017
+    },
+    {
+      "id": 13,
+      "repo": "Comfy-Org/ComfyUI",
+      "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+      "path": "requirements.txt",
+      "git_blob": "dc75fc2d33f45b6d102912c7fec1815e467b5322",
+      "git_blob_reproduced": true,
+      "sha256": "7063950a5402ed696e2527c661e6663bab1c389fb70a677175f8810704dd120d",
+      "size": 529
+    },
+    {
+      "id": 19,
+      "repo": "iamajmeena/neonclipping",
+      "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+      "path": "README.md",
+      "git_blob": "e1c3260bf34110a0eb04251660d924dd1f446ece",
+      "git_blob_reproduced": true,
+      "sha256": "382e1555030af7a38f6f8296806540b9672625becf5c181b9d35c2bff18c8daf",
+      "size": 34751
+    },
+    {
+      "id": 19,
+      "repo": "iamajmeena/neonclipping",
+      "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+      "path": "app.py",
+      "git_blob": "587b99a8861de67f7c22e564eb853aee01a9ef96",
+      "git_blob_reproduced": true,
+      "sha256": "4b79c6e8f4a372a81cce3a4f8f353d31a639c52502f580f4c52de0db8872d9b8",
+      "size": 65358
+    },
+    {
+      "id": 19,
+      "repo": "iamajmeena/neonclipping",
+      "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+      "path": "install.sh",
+      "git_blob": "83267428e8f99f992ecc20ca34bae5646b897be2",
+      "git_blob_reproduced": true,
+      "sha256": "ed7d1a679372ed32bc6c39acf62318b4d7facd70e149be0e3998d9edec860c11",
+      "size": 3384
+    },
+    {
+      "id": 19,
+      "repo": "iamajmeena/neonclipping",
+      "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+      "path": "requirements.txt",
+      "git_blob": "50adc1e324354bbe10baeef72c71e8af906cd1be",
+      "git_blob_reproduced": true,
+      "sha256": "e31cbbce4f7a838102b1243ca5160c17fbf0c55d2c5ffbd009052c185bfa0d89",
+      "size": 250
+    },
+    {
+      "id": 19,
+      "repo": "iamajmeena/neonclipping",
+      "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+      "path": "ytdl.py",
+      "git_blob": "2d9d72451d73899314d1b6912c26f28858fee4d9",
+      "git_blob_reproduced": true,
+      "sha256": "b0cc47d23eb7c045b09509e7fd452f8a8874a7a66b0a95b85013a5ae67212612",
+      "size": 5939
+    },
+    {
+      "id": 20,
+      "repo": "FFmpeg/FFmpeg",
+      "revision": "n7.1.5",
+      "path": "LICENSE.md",
+      "git_blob": "613070e1b631a919a74c862f2a75a0f249a631ff",
+      "git_blob_reproduced": true,
+      "sha256": "cb48bf09a11f5fb576cddb0431c8f5ed0a60157a9ec942adffc13907cbe083f2",
+      "size": 4376
+    },
+    {
+      "id": 20,
+      "repo": "FFmpeg/FFmpeg",
+      "revision": "n7.1.5",
+      "path": "README.md",
+      "git_blob": "f8c23f28700b342f13f553234929e68eb5c7aed2",
+      "git_blob_reproduced": true,
+      "sha256": "05ba4b92c96605434b1aaae3eedf5a2c280c9607bf78ffca9a5b536d9af2dc6a",
+      "size": 1810
+    },
+    {
+      "id": 20,
+      "repo": "FFmpeg/FFmpeg",
+      "revision": "n7.1.5",
+      "path": "RELEASE",
+      "git_blob": "69adf3456f81f66dbf635e4241f9e57336f2bc01",
+      "git_blob_reproduced": true,
+      "sha256": "5932b71c37b75e1ef8358883d9db1fc48b1f9f923d1bee1842b0b7549a89ed30",
+      "size": 6
+    },
+    {
+      "id": 20,
+      "repo": "FFmpeg/FFmpeg",
+      "revision": "n7.1.5",
+      "path": "doc/protocols.texi",
+      "git_blob": "ed70af4b33c9630d25a3f5df22c585feea96b8fb",
+      "git_blob_reproduced": true,
+      "sha256": "1b819caa9a2f751f0ec4c8ff367db5522d29e2f12ccf17b953de9b02c6715ca3",
+      "size": 68223
+    },
+    {
+      "id": 14,
+      "repo": "jamiepine/voicebox",
+      "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+      "path": "LICENSE",
+      "git_blob": "5eea3a019b19e982ba15fada1d245d65db2365c7",
+      "git_blob_reproduced": true,
+      "sha256": "5d515f5a28ec4b8028c2b7410ad3bb338b9d3a73dd187f9c0fc720e01e387547",
+      "size": 1078
+    },
+    {
+      "id": 14,
+      "repo": "jamiepine/voicebox",
+      "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+      "path": "README.md",
+      "git_blob": "42c8199b467b89f2f6f5b00a40e229ab189850cb",
+      "git_blob_reproduced": true,
+      "sha256": "e464d39a6fd7ddda1911e01eb937eee0c335efedf44cf8d6475bb0a8fa8e498c",
+      "size": 33741
+    },
+    {
+      "id": 14,
+      "repo": "jamiepine/voicebox",
+      "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+      "path": "backend/requirements.txt",
+      "git_blob": "a64f4e743c17208d93afebe9db195d3b66cc9225",
+      "git_blob_reproduced": true,
+      "sha256": "7d711e5aabe9ba693d336db8e382a792ae5b95e0deb3439dbafe440e31645b69",
+      "size": 5664
+    },
+    {
+      "id": 14,
+      "repo": "jamiepine/voicebox",
+      "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+      "path": "package.json",
+      "git_blob": "63ffaad1a9dd969e4d6e4679523ff26064df9648",
+      "git_blob_reproduced": true,
+      "sha256": "1b9dc27b8895b663f030ca105e0d2400f046c19df66666f0e629a7678d4a6cea",
+      "size": 1626
+    },
+    {
+      "id": 14,
+      "repo": "jamiepine/voicebox",
+      "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+      "path": "scripts/fetch_ffmpeg.py",
+      "git_blob": "c82c9e8f3d01cbf6b604c4cb2c266e2014e1a5c3",
+      "git_blob_reproduced": true,
+      "sha256": "b870988153f376c863177c3d1d8e7eb03d99b3f5640bd00eb3d34e3dbd3264a7",
+      "size": 27280
+    },
+    {
+      "id": 15,
+      "repo": "ACE-Music/ACE-Step",
+      "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+      "path": "LICENSE",
+      "git_blob": "beb1e19b94ac9a15ae10c36cb544478684016d5a",
+      "git_blob_reproduced": true,
+      "sha256": "1402dd74e3b2fecdfc7cd4427a924b93cbd134eb96f09d0df80dcd01fc29102a",
+      "size": 11359
+    },
+    {
+      "id": 15,
+      "repo": "ACE-Music/ACE-Step",
+      "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+      "path": "README.md",
+      "git_blob": "ac1ce83f9ccd73137f4182ce9b0e4608a1909523",
+      "git_blob_reproduced": true,
+      "sha256": "80f98662203cc302d19d68d53fab5d880a2dca38fa45a6b2fdad10b8971e9c55",
+      "size": 19092
+    },
+    {
+      "id": 15,
+      "repo": "ACE-Music/ACE-Step",
+      "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+      "path": "acestep/gui.py",
+      "git_blob": "1165507b5f77001e0fa246dd91b43866b5109e0e",
+      "git_blob_reproduced": true,
+      "sha256": "b19fb60cb3a66d2f87afe0ce7d5c6b693dbe3885e1cf7e6cb2bf748180f83f43",
+      "size": 2315
+    },
+    {
+      "id": 15,
+      "repo": "ACE-Music/ACE-Step",
+      "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+      "path": "acestep/pipeline_ace_step.py",
+      "git_blob": "a734d1a60048e2e88acd9d2f5c248247c7705899",
+      "git_blob_reproduced": true,
+      "sha256": "2f6982dcf331bbe92bdb51d2bb9e657dc76cfca4437335d4388a992ec0652ba2",
+      "size": 70207
+    },
+    {
+      "id": 15,
+      "repo": "ACE-Music/ACE-Step",
+      "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+      "path": "requirements.txt",
+      "git_blob": "15d61cd8d7e386c98fc823351d602e28a84abad2",
+      "git_blob_reproduced": true,
+      "sha256": "d3ef6b4c6d6ce3a0213310f685054132882015cccf07b2cea265f036b9db55cf",
+      "size": 363
+    },
+    {
+      "id": 15,
+      "repo": "ACE-Music/ACE-Step",
+      "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+      "path": "setup.py",
+      "git_blob": "b58461b56d6dbc80fe61609c9be2efcc6f256ed5",
+      "git_blob_reproduced": true,
+      "sha256": "e8ac2bb250a743540734ba5764808fa43db49cc9a824886e07e0b640b65057f6",
+      "size": 1089
+    },
+    {
+      "id": 16,
+      "repo": "Forward-Future/scarlet",
+      "revision": "e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce",
+      "path": "LICENSE",
+      "git_blob": "53dc4e744ad0ad5a4291feb9e62da0beb6ca6919",
+      "git_blob_reproduced": true,
+      "sha256": "f07a1d8fd5bb4f367946fa36001450b5844fa5290ed89830c292042d98035446",
+      "size": 1096
+    },
+    {
+      "id": 16,
+      "repo": "Forward-Future/scarlet",
+      "revision": "e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce",
+      "path": "README.md",
+      "git_blob": "faaa12d8b125debc84dca3d241d72cf02b5d5733",
+      "git_blob_reproduced": true,
+      "sha256": "56aec0cdbaf6cc2d0e421afa832a4d38c60f8b73b2512688461212da5ee6f41e",
+      "size": 32145
+    },
+    {
+      "id": 16,
+      "repo": "Forward-Future/scarlet",
+      "revision": "e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce",
+      "path": "docs/privacy.md",
+      "git_blob": "dc9825674fc566f48b5b5bda1b6f4cfc4f569a76",
+      "git_blob_reproduced": true,
+      "sha256": "4a912e828598ceb31ef09a66c468a6af2a847199d62255dd72f017ab9d18b489",
+      "size": 5843
+    },
+    {
+      "id": 16,
+      "repo": "Forward-Future/scarlet",
+      "revision": "e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce",
+      "path": "docs/telemetry.md",
+      "git_blob": "cc1f2fdcd32d49be028aae0d313ad39463bd28b9",
+      "git_blob_reproduced": true,
+      "sha256": "4f62b77296ba50375ce2368dfac1aa2ac6ad8110f66be466d2b1d1b288c3f073",
+      "size": 19425
+    },
+    {
+      "id": 16,
+      "repo": "Forward-Future/scarlet",
+      "revision": "e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce",
+      "path": "package.json",
+      "git_blob": "70b3495c3db6543e331379c5350f9a82672e9c77",
+      "git_blob_reproduced": true,
+      "sha256": "5335098efd05d90634003ba9754399679f39ed8809d79d3600743266be8e1a1d",
+      "size": 1672
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": ".agents/plugins/marketplace.json",
+      "git_blob": "c60b5c448f5372eca00270adc264264af18e40f1",
+      "git_blob_reproduced": true,
+      "sha256": "b2c71e2369e8c8a7aef9938703411dfc6c4e88bc5fe168364c8ca7e456a09d06",
+      "size": 353
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "LICENSE",
+      "git_blob": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+      "git_blob_reproduced": true,
+      "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "size": 10763
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "README.md",
+      "git_blob": "889aa140f10517f68cf6272d1731cf5d1d1605ca",
+      "git_blob_reproduced": true,
+      "sha256": "73336268227a965b54ce5b702aba42e82af18ddfdecb032adc3ebcf7e3d2d077",
+      "size": 39113
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "SECURITY.md",
+      "git_blob": "6b9b8fba72f29dbbe9ae5ba0a486f8374da75184",
+      "git_blob_reproduced": true,
+      "sha256": "dc0f0eb37c7976a928ede24f608f75b36802907340f882b53e967219b6b5a760",
+      "size": 739
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "package.json",
+      "git_blob": "4e2e9fd286cee5106a0d97bf80970ed5dcd7c2aa",
+      "git_blob_reproduced": true,
+      "sha256": "51e16bf37f375bc8e3fe24693e7408d26591e1dba4b75e4de615a76ea84f8223",
+      "size": 11114
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "packages/cli/package.json",
+      "git_blob": "0574f742de280f9c54ac79b89b0a8e92e6976743",
+      "git_blob_reproduced": true,
+      "sha256": "9b4866df1d9945e6e960cd81d09a5f9094028085b8a0b07254d9dc58504102e3",
+      "size": 3317
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "packages/cli/src/commands/events.ts",
+      "git_blob": "013219c9a73b7ec59020ec619372bb5305d660e7",
+      "git_blob_reproduced": true,
+      "sha256": "6307ec1bd1e3c8867c87813d4f9f0f60a0fa578ab0073ce423b9328cd069226d",
+      "size": 2536
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "packages/cli/src/telemetry/client.ts",
+      "git_blob": "52faf8409feb2a4ac0bbff090504b57f2493ddce",
+      "git_blob_reproduced": true,
+      "sha256": "615c5e371f8cd411ed3728b6eed521119ee8286c835480db73c2c29a87e3b144",
+      "size": 9044
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "packages/cli/src/telemetry/policy.ts",
+      "git_blob": "32f526d3c5eeb34287972f38937ef58eb7ae8564",
+      "git_blob_reproduced": true,
+      "sha256": "4c24d59bb5444ca5d522096f5159142dba9055e9cfc32c3874334ecd894fdc02",
+      "size": 2457
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "skills/hyperframes/SKILL.md",
+      "git_blob": "bcc66d0529b5247e78399c28d427bf8af8f52895",
+      "git_blob_reproduced": true,
+      "sha256": "2c7f4ce0ca70e22d768f4108dacdbd50697b1f1779111dba4ac50934981b405a",
+      "size": 8562
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "skills/hyperframes/references/plugin-installation.md",
+      "git_blob": "9558c2c465c843cb7e597b4c597084b1a84822ae",
+      "git_blob_reproduced": true,
+      "sha256": "09700a124449e000b8699648f033d15c6793c828dea352f86c4e1096724aeb2a",
+      "size": 5112
+    },
+    {
+      "id": 17,
+      "repo": "heygen-com/hyperframes",
+      "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+      "path": "skills/hyperframes/scripts/plugin-cli.mjs",
+      "git_blob": "c407e7adb16ac7c1b31675b7d8154ccc0b91e341",
+      "git_blob_reproduced": true,
+      "sha256": "66bb9a63f4d3e613db278a61e8b5410ed4654f692e16fc7fa13635786dc26919",
+      "size": 9467
+    },
+    {
+      "id": 18,
+      "repo": "remotion-dev/remotion",
+      "revision": "753fb049b988e44bca962368405091b98b039134",
+      "path": "LICENSE.md",
+      "git_blob": "b0ad889f2b3eaee020de507ca6e98f1f1b664c9d",
+      "git_blob_reproduced": true,
+      "sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
+      "size": 2849
+    },
+    {
+      "id": 18,
+      "repo": "remotion-dev/remotion",
+      "revision": "753fb049b988e44bca962368405091b98b039134",
+      "path": "README.md",
+      "git_blob": "c4dd5889f895d470fd78caad1d73f6b524f724e6",
+      "git_blob_reproduced": true,
+      "sha256": "a791cb434972978790d0aa9245fa4c6df5fb8977f5c45a77f6b07ab8b5904278",
+      "size": 4626
+    },
+    {
+      "id": 18,
+      "repo": "remotion-dev/remotion",
+      "revision": "753fb049b988e44bca962368405091b98b039134",
+      "path": "package.json",
+      "git_blob": "01b791fe6b7b51a2f41c4490d29254ef36d7b0ed",
+      "git_blob_reproduced": true,
+      "sha256": "f4b661794b83a1627bf8088ca9cbc86b795f8bf9a98ec055b4f573842505fcdc",
+      "size": 8576
+    },
+    {
+      "id": 18,
+      "repo": "remotion-dev/remotion",
+      "revision": "753fb049b988e44bca962368405091b98b039134",
+      "path": "packages/renderer/package.json",
+      "git_blob": "9bc49bd4ad90253c396697f72006c6f4132b2fea",
+      "git_blob_reproduced": true,
+      "sha256": "b8d94f83b835a3f901467137c14e301e1f8fb4dcb9f9bfb62bcd750d1803f7dd",
+      "size": 2929
+    },
+    {
+      "id": 18,
+      "repo": "remotion-dev/remotion",
+      "revision": "753fb049b988e44bca962368405091b98b039134",
+      "path": "packages/renderer/src/ensure-browser.ts",
+      "git_blob": "1971ec26acf62ac0900ba40c63e89458eb18cd9c",
+      "git_blob_reproduced": true,
+      "sha256": "5ce8bf791aa5c7debec084a20418cf6089bcf2e590f7d8d0f2d318c1e57222a5",
+      "size": 3742
+    },
+    {
+      "id": 18,
+      "repo": "remotion-dev/remotion",
+      "revision": "753fb049b988e44bca962368405091b98b039134",
+      "path": "packages/renderer/src/open-browser.ts",
+      "git_blob": "4980aee8402b99a1abe43667dbe12b7da3827f4b",
+      "git_blob_reproduced": true,
+      "sha256": "87ea11eaab922752e873c07739382d9938da0e986b62305063821bc51bbd3483",
+      "size": 11493
+    },
+    {
+      "id": 19,
+      "repo": "iamajmeena/neonclipping",
+      "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+      "path": "LICENSE",
+      "git_blob": "cf28224eccd263caa4b6610cadf77d9f4b26640c",
+      "git_blob_reproduced": true,
+      "sha256": "b6fe1fa7fd3f263b968c10513992bfe50e583dd8788a69eea4ecd66a8dff802c",
+      "size": 34507
+    }
+  ]
+}

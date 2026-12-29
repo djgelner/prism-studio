@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "name": "Rea Video",
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "revision": "ce560917a7df95ecef8435d7da338b0afe8ad55c",
+    "kind": "Python CLI and agent skill",
+    "license": "Apache-2.0",
+    "decision": "isolate",
+    "why": "The installer tries the current Python environment first and can uninstall OpenCV to resolve conflicts. Audio separation can download models on first use. Optional visual analysis can send material to a provider.",
+    "use": "Medium effort. For footage you control, lock Python dependencies and model hashes in a disposable environment. Start with local shot analysis and keep remote analysis off.",
+    "impact": 7,
+    "certainty": 4,
+    "evidence": "The project documents shot breakdowns and calls its pilot benchmark AI-graded. Compare shot boundaries against a hand-cut sample before relying on results. Never treat a production-method guess as proof.",
+    "sources": [
+      "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/README.md#L60-L69",
+      "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/scripts/install_skill.sh#L63-L93",
+      "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/pyproject.toml#L10-L29",
+      "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/skills/rea-video/SKILL.md#L23-L33",
+      "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/LICENSE"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Popost",
+    "url": "https://github.com/PopostAI/popost",
+    "revision": "8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef",
+    "kind": "Agent skill, CLI and editor",
+    "license": "Custom Popost terms based on Apache-2.0",
+    "decision": "hold",
+    "why": "The installer discovers agent folders and can write to shared skills. The workflow promotes its own services and some actions use credits. The license permits internal and client work while restricting resale and hosted access for others.",
+    "use": "Low effort to study hook, structure and payoff on authorized examples. Keep accounts and paid processing off. Review provider data terms and any distribution plan before installing.",
+    "impact": 5,
+    "certainty": 3,
+    "evidence": "The examples show several adaptation formats. A controlled comparison on original scripts could show whether this improves retention.",
+    "sources": [
+      "https://github.com/PopostAI/popost/blob/8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef/README.md#L114-L120",
+      "https://github.com/PopostAI/popost/blob/8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef/skills/popost/SKILL.md#L48-L69",
+      "https://github.com/PopostAI/popost/blob/8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef/skills/popost/package.json",
+      "https://github.com/PopostAI/popost/blob/8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef/LICENSE"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cinecode",
+    "url": "",
+    "revision": "unresolved",
+    "kind": "Ambiguous project name",
+    "license": "Unresolved. Both candidates list MIT.",
+    "decision": "hold",
+    "why": "The post omits an owner and link. Both sarpstar/cinecode and zakariaf/cinecode fit the description. One describes agent hooks and optional voice services. The other uses a native canvas package and can send speech text to Gemini.",
+    "use": "First match the post to an owner and exact release, then inspect that build. Keep both candidates disabled in the meantime.",
+    "impact": 6,
+    "certainty": 2,
+    "evidence": "Both document film workflows. A source link from the author and one private storyboard-to-draft test would narrow the uncertainty.",
+    "sources": [
+      "https://github.com/sarpstar/cinecode/blob/610a8504f8348475ba788082deb576d3ea28348b/README.en.md#L150-L181",
+      "https://github.com/sarpstar/cinecode/blob/610a8504f8348475ba788082deb576d3ea28348b/LICENSE",
+      "https://github.com/zakariaf/cinecode/blob/ccf34912f89242e3a77dcd7129217d9a048f0d49/README.md#L70-L86",
+      "https://github.com/zakariaf/cinecode/blob/ccf34912f89242e3a77dcd7129217d9a048f0d49/package.json",
+      "https://github.com/zakariaf/cinecode/blob/ccf34912f89242e3a77dcd7129217d9a048f0d49/LICENSE"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Explainer Video",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+    "kind": "Animation templates and agent skill",
+    "license": "MIT",
+    "decision": "reference",
+    "why": "Codex is listed. Rendering can start a local server, run scene code and call FFmpeg. Its default Edge TTS path streams script text to an online service even though it needs no key.",
+    "use": "Low effort. Apply the timing, safe areas and single focal point per beat in original scenes. Leave bundled scripts and speech services off.",
+    "impact": 8,
+    "certainty": 5,
+    "evidence": "Counted 133 distinct style-guide links in the README. This checks catalog breadth only. A short readability test at phone size could confirm the value of its layout rules.",
+    "sources": [
+      "https://github.com/doorlessai/explainer-video/blob/342e7a0d4ec2924d45d6bac742a09133706b5198/README.md#L220-L230",
+      "https://github.com/doorlessai/explainer-video/blob/342e7a0d4ec2924d45d6bac742a09133706b5198/skills/explainer-video/SKILL.md#L40-L73",
+      "https://github.com/doorlessai/explainer-video/blob/342e7a0d4ec2924d45d6bac742a09133706b5198/core/audio/tts_align.py#L55-L63",
+      "https://github.com/doorlessai/explainer-video/blob/342e7a0d4ec2924d45d6bac742a09133706b5198/core/render/render-video.mjs#L30-L38",
+      "https://github.com/doorlessai/explainer-video/blob/342e7a0d4ec2924d45d6bac742a09133706b5198/package.json",
+      "https://github.com/doorlessai/explainer-video/blob/342e7a0d4ec2924d45d6bac742a09133706b5198/LICENSE"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "C++ 3D Styles",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+    "kind": "Native rendering recipes and skill",
+    "license": "MIT with third-party exclusions",
+    "decision": "reference",
+    "why": "The kit can unpack C++ source for compilation and execution. The README excludes third-party footage and audio from the MIT grant. Downloading the full library also costs about 1.1 GB.",
+    "use": "Low effort to borrow lighting and movement ideas. For native rendering, review the source and build commands first and use an isolated compiler with resource limits.",
+    "impact": 7,
+    "certainty": 4,
+    "evidence": "Verified two recipes, including number 630. The full count is the publisher’s claim. A moving reflection test on an original subject would check how well a technique transfers.",
+    "sources": [
+      "https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/README.md#L51-L62",
+      "https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/skills/code-to-video-cpp/library/recipes/503.json",
+      "https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/skills/code-to-video-cpp/library/recipes/630.json",
+      "https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/skills/code-to-video-cpp/scripts/styles.py#L734-L737",
+      "https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/LICENSE"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "MCP for Blender",
+    "url": "https://github.com/ahujasid/mcp-for-blender",
+    "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+    "kind": "Blender add-on and MCP server",
+    "license": "GPL-3.0-or-later per package metadata",
+    "decision": "hold",
+    "why": "The add-on listens locally by default. Its socket has no authentication or encryption, and the bridge can execute arbitrary Python in Blender. Optional safe mode checks scripts. The quick installer can edit client settings.",
+    "use": "Skip this bridge. For a specific scene, use a reviewed Blender script in a disposable workspace with no secrets or network access. A separate interactive setup would require substantial review.",
+    "impact": 7,
+    "certainty": 4,
+    "evidence": "Scene control is documented. Measure time saved over direct rendering on repeated revisions before reconsidering the bridge.",
+    "sources": [
+      "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/README.md#L48-L68",
+      "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/README.md#L418-L425",
+      "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/addon.py#L2672-L2687",
+      "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/pyproject.toml#L1-L16",
+      "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/LICENSE"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Three.js",
+    "url": "https://github.com/mrdoob/three.js",
+    "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+    "kind": "JavaScript 3D library",
+    "license": "MIT",
+    "decision": "candidate",
+    "why": "The pinned three package has no runtime dependencies or install hooks. Its manifest, license and three main build files match upstream r188 Git blobs. Loaders still accept network URLs and third-party scene scripts run as code.",
+    "use": "Low setup effort. Keep three@0.188.0 project-local with its lockfile and install scripts disabled. Use authored geometry and local assets. Retain the MIT notice when distributing the library.",
+    "impact": 10,
+    "certainty": 6,
+    "evidence": "The package and its documented scene, camera and render APIs fit the project. Confirm quality and frame time on several completed exports before increasing certainty further.",
+    "sources": [
+      "https://github.com/mrdoob/three.js/blob/ef8cc6431ec0caea30aa9326dcf5d55d83f77391/package.json",
+      "https://github.com/mrdoob/three.js/blob/ef8cc6431ec0caea30aa9326dcf5d55d83f77391/README.md",
+      "https://github.com/mrdoob/three.js/blob/ef8cc6431ec0caea30aa9326dcf5d55d83f77391/build/three.module.js",
+      "https://github.com/mrdoob/three.js/blob/ef8cc6431ec0caea30aa9326dcf5d55d83f77391/build/three.core.js#L45796-L45817",
+      "https://github.com/mrdoob/three.js/blob/ef8cc6431ec0caea30aa9326dcf5d55d83f77391/LICENSE"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Papercraft",
+    "url": "https://github.com/xikhar/papercraft",
+    "revision": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+    "kind": "Pop-up scene skill and templates",
+    "license": "MIT",
+    "decision": "reference",
+    "why": "The guide explicitly supports Codex. The capture helper serves a project folder on loopback and accepts tokenized frame uploads. External generation is optional and could expose references.",
+    "use": "Low effort for art direction. Build original layered shapes with hinged rises, lit edges and tinted contact shadows. Keep the capture server and external media integrations off.",
+    "impact": 8,
+    "certainty": 5,
+    "evidence": "The guide quantifies lens, lighting and movement. Check a close-up and a wide shot for convincing edge thickness, grounded shadows and a clean settle.",
+    "sources": [
+      "https://github.com/xikhar/papercraft/blob/d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b/README.md",
+      "https://github.com/xikhar/papercraft/blob/d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b/skills/papercraft/SKILL.md#L50-L77",
+      "https://github.com/xikhar/papercraft/blob/d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b/skills/papercraft/SKILL.md#L110-L118",
+      "https://github.com/xikhar/papercraft/blob/d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b/skills/papercraft/scripts/capture.py#L105-L161",
+      "https://github.com/xikhar/papercraft/blob/d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b/skills/papercraft/references/media-generation.md#L20-L42",
+      "https://github.com/xikhar/papercraft/blob/d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b/LICENSE"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "ManimGL",
+    "url": "https://github.com/3b1b/manim",
+    "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+    "kind": "Python animation engine",
+    "license": "MIT",
+    "decision": "isolate",
+    "why": "The linked 3b1b project installs as manimgl. The manim package is a separate community edition. The loader executes Python scene modules, and the environment has many graphics and numerical dependencies.",
+    "use": "Medium effort. Reserve for math-heavy work in a dedicated locked environment with suitable graphics support. Use reviewed scenes, adding TeX only if needed.",
+    "impact": 6,
+    "certainty": 5,
+    "evidence": "The official examples and loader support programmatic math animation. Benchmark a formula-heavy scene on this machine before adopting it.",
+    "sources": [
+      "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/README.md#L15-L37",
+      "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/setup.cfg#L25-L66",
+      "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/manimlib/module_loader.py#L38-L53",
+      "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/LICENSE.md"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Claude Animation Skills",
+    "url": "https://github.com/artemnovitckii/claude-animation-skills",
+    "revision": "e225238a715e5533c0c8f1579eb159a2b849760a",
+    "kind": "Claude command collection",
+    "license": "MIT",
+    "decision": "reference",
+    "why": "The installer links every skill into the Claude skills directory by default and can replace existing links. It then runs npm and downloads browser tooling. Some visual styles also rely on third-party properties.",
+    "use": "Low effort to adapt the contact-sheet and safe-area checks for original characters. Skip the shell installer. Porting any individual kit needs a separate dependency review.",
+    "impact": 5,
+    "certainty": 4,
+    "evidence": "The README describes automated checks on vertical scenes. Compare review time and missed overlays on a sample short.",
+    "sources": [
+      "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/README.md#L43-L58",
+      "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/install.sh",
+      "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/kit/setup.sh#L49-L80",
+      "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/LICENSE"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Line Art Animation",
+    "url": "https://github.com/JDhruv14/line-art-animation",
+    "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+    "kind": "SVG and TypeScript kit with optional MCP",
+    "license": "MIT",
+    "decision": "reference",
+    "why": "The drawing modules have no declared runtime dependencies. The plugin adds an MCP file reader restricted to a list of kit paths. Its capture script starts headless Chrome with a debugging port.",
+    "use": "Low effort. Use planted-foot timing, controlled line weight and palette shifts as drawing guidance. Skip plugin registration, preview dependencies and browser automation from this kit.",
+    "impact": 7,
+    "certainty": 5,
+    "evidence": "The published examples and palette logic address day-to-night contrast. Check silhouettes through twilight and frame-step any walking cycle for sliding feet.",
+    "sources": [
+      "https://github.com/JDhruv14/line-art-animation/blob/f9be468823ce9efa763be038dca1a90077d2404e/skills/line-art-animation/SKILL.md#L62-L76",
+      "https://github.com/JDhruv14/line-art-animation/blob/f9be468823ce9efa763be038dca1a90077d2404e/lib/daynight.ts",
+      "https://github.com/JDhruv14/line-art-animation/blob/f9be468823ce9efa763be038dca1a90077d2404e/package.json",
+      "https://github.com/JDhruv14/line-art-animation/blob/f9be468823ce9efa763be038dca1a90077d2404e/mcp/server.mjs#L77-L88",
+      "https://github.com/JDhruv14/line-art-animation/blob/f9be468823ce9efa763be038dca1a90077d2404e/scripts/capture.ts#L35-L49",
+      "https://github.com/JDhruv14/line-art-animation/blob/f9be468823ce9efa763be038dca1a90077d2404e/LICENSE"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Shorts Studio Skills",
+    "url": "https://github.com/fahniazz/shorts-studio-skills",
+    "revision": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+    "kind": "Vertical video skills and engine",
+    "license": "MIT for the repository, separate asset and renderer terms",
+    "decision": "reference",
+    "why": "The shared installer copies four skills under the user’s home directory. The full video workflow adds Remotion, other tooling and potentially external providers. The featured game textures are excluded.",
+    "use": "Low effort to apply caption timing and mobile overlay checks to original work. Leave game assets and installers out. Review Remotion’s terms before adopting its engine.",
+    "impact": 7,
+    "certainty": 4,
+    "evidence": "The caption guide gives measurable safe areas. The 1.8M number is a showcase claim and says little about expected performance. Validate with an actual phone preview.",
+    "sources": [
+      "https://github.com/fahniazz/shorts-studio-skills/blob/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee/README.md#L17-L20",
+      "https://github.com/fahniazz/shorts-studio-skills/blob/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee/README.md#L58-L87",
+      "https://github.com/fahniazz/shorts-studio-skills/blob/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee/install.mjs#L14-L42",
+      "https://github.com/fahniazz/shorts-studio-skills/blob/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee/skills/captions/SKILL.md#L24-L33",
+      "https://github.com/fahniazz/shorts-studio-skills/blob/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee/LICENSE"
+    ]
+  }
+]

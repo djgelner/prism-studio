@@ -1,0 +1,35 @@
+{
+  "package": "three@0.188.0",
+  "upstream": "https://github.com/mrdoob/three.js/commit/ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+  "tag": "r188",
+  "local_files_matching_upstream": {
+    "build/three.cjs": {
+      "git_blob": "5a5f6ecd062fb1b9b08f6c110e5b97a92f7fc4b1",
+      "sha256": "b326d5a8b9639e18e3d8debae1c331eaaf426ec703bf218c5ab72b9d6bfa1e94"
+    },
+    "build/three.core.js": {
+      "git_blob": "0fe012844df2f5f3a93dd95fbf7be9f8b550a991",
+      "sha256": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+    },
+    "build/three.module.js": {
+      "git_blob": "7d4937d72b2db021752f11579e904d98704e1fc4",
+      "sha256": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+    },
+    "LICENSE": {
+      "git_blob": "8ada2a5f982916b0ba4b7a0aa7de347587e745d7",
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "package.json": {
+      "git_blob": "5fa31dbe0ed1d357f811ec73b1d83eee09066509",
+      "sha256": "6595de72a88438f4ce1798ec9ac5b668eb9b0ba5a10d444b1b5af08e8f171196"
+    },
+    "README.md": {
+      "git_blob": "7237aa514f305d2e3011a984673c07921076e2b6",
+      "sha256": "d553d824625a07d7690de93af6f8daf13d6aaed42700929d7ce4e725fa5ef10d"
+    }
+  },
+  "package_lock_sha256": "7c340a3e6a0d7f8e00e363059ee5e97488a777c583b40a9f8af5a798ed24e16e",
+  "runtime_dependencies": [],
+  "install_hooks": [],
+  "scope": "Local file identity checks cover the listed paths. They do not evaluate every execution path, other add-ons or future releases."
+}

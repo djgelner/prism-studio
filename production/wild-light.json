@@ -1,0 +1,11 @@
+{
+  "scene": "bloom",
+  "petals": 9,
+  "title": "Wild light",
+  "lines": [
+    "One line.",
+    "A rose drawn in light."
+  ],
+  "accent": "#ff654f",
+  "seed": 137
+}

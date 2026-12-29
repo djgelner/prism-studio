@@ -1,0 +1,254 @@
+{
+  "scope": "Synthetic one-second test patterns with stereo silence, encoded and fully decoded using the installed Debian 7.1.5 tools. These fixtures establish basic export compatibility only.",
+  "tests": [
+    {
+      "result": "PASS",
+      "render": [
+        "/usr/bin/ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=1280x720:rate=24:d=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "anullsrc=channel_layout=stereo:sample_rate=48000:d=1",
+        "-threads",
+        "2",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-preset",
+        "ultrafast",
+        "-c:a",
+        "aac",
+        "-movflags",
+        "+faststart",
+        "-n",
+        "bars-1280x720.mp4"
+      ],
+      "probe": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-protocol_whitelist",
+        "file",
+        "-count_frames",
+        "-show_entries",
+        "format=duration:stream=codec_name,width,height,pix_fmt,nb_read_frames,sample_rate,channels",
+        "-of",
+        "json",
+        "bars-1280x720.mp4"
+      ],
+      "decode": [
+        "/usr/bin/ffmpeg",
+        "-nostdin",
+        "-xerror",
+        "-v",
+        "error",
+        "-threads",
+        "2",
+        "-protocol_whitelist",
+        "file",
+        "-i",
+        "bars-1280x720.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "sha256": "1b13c3762e8926dbe42d00ac6cd6b5876f7f182e9ebc5c56d0b54b8e0ab8fa96",
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p",
+            "nb_read_frames": "24"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2,
+            "nb_read_frames": "47"
+          }
+        ],
+        "format": {
+          "duration": "1.000000"
+        }
+      }
+    },
+    {
+      "result": "PASS",
+      "render": [
+        "/usr/bin/ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=720x1280:rate=24:d=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "anullsrc=channel_layout=stereo:sample_rate=48000:d=1",
+        "-threads",
+        "2",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-preset",
+        "ultrafast",
+        "-c:a",
+        "aac",
+        "-movflags",
+        "+faststart",
+        "-n",
+        "bars-720x1280.mp4"
+      ],
+      "probe": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-protocol_whitelist",
+        "file",
+        "-count_frames",
+        "-show_entries",
+        "format=duration:stream=codec_name,width,height,pix_fmt,nb_read_frames,sample_rate,channels",
+        "-of",
+        "json",
+        "bars-720x1280.mp4"
+      ],
+      "decode": [
+        "/usr/bin/ffmpeg",
+        "-nostdin",
+        "-xerror",
+        "-v",
+        "error",
+        "-threads",
+        "2",
+        "-protocol_whitelist",
+        "file",
+        "-i",
+        "bars-720x1280.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "sha256": "86f705f5aad51ff7f08a4d64563a5957e85af79530324eaaba670f744ab4e8c4",
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "nb_read_frames": "24"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2,
+            "nb_read_frames": "47"
+          }
+        ],
+        "format": {
+          "duration": "1.000000"
+        }
+      }
+    },
+    {
+      "result": "PASS",
+      "render": [
+        "/usr/bin/ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=1920x1080:rate=24:d=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "anullsrc=channel_layout=stereo:sample_rate=48000:d=1",
+        "-threads",
+        "2",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-preset",
+        "ultrafast",
+        "-c:a",
+        "aac",
+        "-movflags",
+        "+faststart",
+        "-n",
+        "bars-1920x1080.mp4"
+      ],
+      "probe": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-protocol_whitelist",
+        "file",
+        "-count_frames",
+        "-show_entries",
+        "format=duration:stream=codec_name,width,height,pix_fmt,nb_read_frames,sample_rate,channels",
+        "-of",
+        "json",
+        "bars-1920x1080.mp4"
+      ],
+      "decode": [
+        "/usr/bin/ffmpeg",
+        "-nostdin",
+        "-xerror",
+        "-v",
+        "error",
+        "-threads",
+        "2",
+        "-protocol_whitelist",
+        "file",
+        "-i",
+        "bars-1920x1080.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "sha256": "3efaee3b20826987a96398f7a30414df677bea3d902ad0c4d570f642c37c878a",
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "nb_read_frames": "24"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2,
+            "nb_read_frames": "47"
+          }
+        ],
+        "format": {
+          "duration": "1.000000"
+        }
+      }
+    }
+  ]
+}

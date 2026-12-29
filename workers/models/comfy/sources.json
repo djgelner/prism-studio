@@ -1,0 +1,16 @@
+{
+  "repo": "Comfy-Org/ComfyUI",
+  "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+  "files": [
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/comfy_extras/nodes_post_processing.py",
+      "github_blob": "deb668e1e78c63ca11277c13c577bce29a7f69e3",
+      "selection": "2-6,119,136-186"
+    },
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/LICENSE",
+      "github_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "selection": "full"
+    }
+  ]
+}

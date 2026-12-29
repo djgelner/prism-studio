@@ -1,0 +1,67 @@
+{
+  "probe_sha256": "2485ae521ca3c739f292a2aac7ff0439249ec89e18566af898f956d2762b42e3",
+  "runner_sha256": "486740bef199eb7178de2562e88ceb497d8080f4a5b916e99fb27b7d8a5b13e2",
+  "scope": "Linux cgroup v2, same run flags with a fixed local Python probe in place of each task.",
+  "results": {
+    "comfy": {
+      "image": "sha256:d9d38eff691754ddd6cc0e9dfc537aa3cd06b7ee66d9c1b87bd7f73e12b8a222",
+      "observed": {
+        "cgroup": {
+          "memory.max": "1610612736",
+          "cpu.max": "100000 100000",
+          "pids.max": "64"
+        },
+        "uid": 65532,
+        "cap_eff": "0000000000000000",
+        "no_new_privs": "1",
+        "seccomp": "2",
+        "interfaces": [
+          "lo"
+        ],
+        "readonly": true,
+        "proxy_keys": []
+      },
+      "result": "PASS"
+    },
+    "voicebox": {
+      "image": "sha256:b37bf33b74905f446d505d27d9c2393a4798d423a1d785b94995f38f4dd1d80d",
+      "observed": {
+        "cgroup": {
+          "memory.max": "1610612736",
+          "cpu.max": "100000 100000",
+          "pids.max": "64"
+        },
+        "uid": 65532,
+        "cap_eff": "0000000000000000",
+        "no_new_privs": "1",
+        "seccomp": "2",
+        "interfaces": [
+          "lo"
+        ],
+        "readonly": true,
+        "proxy_keys": []
+      },
+      "result": "PASS"
+    },
+    "ace": {
+      "image": "sha256:df5e070a3ca7a5972b2130dc7043bebfadf9aadc9e936c0c065e3d3de1386bb9",
+      "observed": {
+        "cgroup": {
+          "memory.max": "1610612736",
+          "cpu.max": "100000 100000",
+          "pids.max": "64"
+        },
+        "uid": 65532,
+        "cap_eff": "0000000000000000",
+        "no_new_privs": "1",
+        "seccomp": "2",
+        "interfaces": [
+          "lo"
+        ],
+        "readonly": true,
+        "proxy_keys": []
+      },
+      "result": "PASS"
+    }
+  }
+}

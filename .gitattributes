@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.wav binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.aac binary
+workers/**/vendor/** -text
+workers/**/vendor.py.txt -text

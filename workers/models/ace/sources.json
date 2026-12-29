@@ -1,0 +1,31 @@
+{
+  "repo": "ACE-Music/ACE-Step",
+  "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+  "files": [
+    {
+      "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/acestep/data_sampler.py",
+      "github_blob": "f80d5b9e08a0b3564d2323178091dd47ce4b2780",
+      "selection": "full"
+    },
+    {
+      "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/acestep/gui.py",
+      "github_blob": "1165507b5f77001e0fa246dd91b43866b5109e0e",
+      "selection": "1-7,10-50"
+    },
+    {
+      "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/acestep/ui/components.py",
+      "github_blob": "fc56b298078b91c50b95d87232c063c5d0a96071",
+      "selection": "112-122,195-211,238-251 (constraints used only)"
+    },
+    {
+      "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/acestep/pipeline_ace_step.py",
+      "github_blob": "a734d1a60048e2e88acd9d2f5c248247c7705899",
+      "selection": "890"
+    },
+    {
+      "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/LICENSE",
+      "github_blob": "beb1e19b94ac9a15ae10c36cb544478684016d5a",
+      "selection": "full"
+    }
+  ]
+}

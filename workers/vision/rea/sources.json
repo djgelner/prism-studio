@@ -1,0 +1,34 @@
+[
+  {
+    "path": "LICENSE",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/LICENSE",
+    "sha": "48d71e69dd25a513cdf96663c666cc3385cf0743",
+    "sha256": "2beb280b855389587b12dfda5f61a7baf09d1c4a20aac833b1c96f9569c5e458",
+    "stored": "LICENSE",
+    "stored_sha256": "2beb280b855389587b12dfda5f61a7baf09d1c4a20aac833b1c96f9569c5e458"
+  },
+  {
+    "path": "NOTICE",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/NOTICE",
+    "sha": "e0d50aa90756bae258da59540b35e41c9bfe2ec4",
+    "sha256": "abffceeef67cb20d0fd6cf997eec7c7ac4b2de19f389a08b67a1f75bc7dd025b",
+    "stored": "NOTICE",
+    "stored_sha256": "abffceeef67cb20d0fd6cf997eec7c7ac4b2de19f389a08b67a1f75bc7dd025b"
+  },
+  {
+    "path": "rea_video/shots.py",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/rea_video/shots.py",
+    "sha": "642126accc955671d5f4daa0863027be7dec246a",
+    "sha256": "cb5076479fbb8f82e1e733550b5a7d701287f2d2fa0497d8c900c6a5e6b51945",
+    "stored": "rea_video/shots.py.txt",
+    "stored_sha256": "cb5076479fbb8f82e1e733550b5a7d701287f2d2fa0497d8c900c6a5e6b51945"
+  },
+  {
+    "path": "rea_video/transitions.py",
+    "url": "https://github.com/JuneYaooo/rea-video/blob/ce560917a7df95ecef8435d7da338b0afe8ad55c/rea_video/transitions.py",
+    "sha": "c792387710edf9ddf12af24be77e0ff7b7ca2fc9",
+    "sha256": "f869eff2e0aa72c38dd8b803ad42771321c0a3846e9aa47dc3b23186f07e4b14",
+    "stored": "rea_video/transitions.py.txt",
+    "stored_sha256": "f869eff2e0aa72c38dd8b803ad42771321c0a3846e9aa47dc3b23186f07e4b14"
+  }
+]

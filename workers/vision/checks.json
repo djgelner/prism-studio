@@ -1,0 +1,54 @@
+{
+  "images": {
+    "rea": "sha256:56c30e6fb716c3d1cdb92c44e5545086692ab1af6919482e97633360a0585977",
+    "manim": "sha256:967d55a3a1b9c52003a1613a64686698c8e16f1f4c363210b9728ef4c919fb03"
+  },
+  "manim": {
+    "geometry_sha256": "a3ba83bf6673235132d95dc764218dcb9900d868709ac2c1a846d1f8eb937c69",
+    "png_sha256": "1e813bb2ad2e472fb655d63ac8b54748ff99c234d3bc362ed530f4b14816c58b",
+    "points": 3073,
+    "max_coordinate_distance": 1.4661886360332088e-08,
+    "partial_endpoint_distance": 1.3100535231994731e-06,
+    "png_opaque_pixels": 12838,
+    "rejected": [
+      "even petals",
+      "phase > 1",
+      "4097 bytes"
+    ]
+  },
+  "rea": {
+    "fixture_sha256": "086fe3c5040cc1405183737852d2804bd48cb3dbb137b45a49d838f51087aca2",
+    "cuts_sha256": "9d3cde09e54b49fa379a0d887165b21f93cadb43c0049cfe3e5537571db2852e",
+    "frames": 72,
+    "start_frames": [
+      0,
+      24,
+      48
+    ],
+    "rejected": [
+      "invalid header",
+      "64 MiB plus one byte"
+    ]
+  },
+  "inputs": {
+    "Dockerfile": "b69051d854a53d1a408638f23ae73fc0303ed32d21a1b38959567b457d6ba761",
+    "build.py": "4909b4c5303c7fca59104b06cf200c1dd2ac424f2e73bdaed8f758000ff56df4",
+    "check.py": "ccb7e1e26fa0518fe127445509534c6853558705cd5e185f40432fa0f5a0eac0",
+    "manim/main.py": "de25c3cc4096e80ac6dc14b679ac0a21baf9e7e32284a069c567956a514b6b62",
+    "manim/requirements.txt": "2be76961ee740070d7419fd85273cda5b5b9c93c3e68c958bd455eb5eca5d12e",
+    "manim/sources.json": "6f739fa420266999cb8fb0a736cafa8679f86b61e1b513f2b7241064a0259ac3",
+    "manim/vendor/LICENSE.md": "fe450f4b69c56c80e4ba2f3226174d1af417e7c1728362ed81a8f6c0b909eb43",
+    "manim/vendor/manimlib/utils/bezier.py.txt": "6a4f684eb8138407ea16c6c850096630125a14ff8ca770a0fb9efbf35f0bca31",
+    "manim/vendor/manimlib/utils/rate_functions.py.txt": "08e1cb99d97efe53820507adfcdd7fb7501af0c9eee9a9c28ac68f9a7edb2b4c",
+    "manim/vendor/manimlib/utils/simple_functions.py.txt": "6c1216044f389d61e141321c55cf420e573c3eba6c44b8c0e050796a19a4c817",
+    "rea/main.py": "759996dfedc7fd366f9fd3952d6969710bd2044534dcee44573b3962122185dd",
+    "rea/media.py": "215a09684eda6c9b27366ebe052a5c4cda3b5d048716a5bc07149fd5d6cdb693",
+    "rea/requirements.txt": "1d471db658dc32e6b174cf5b052bdd202d81bdde06502485ef4feb3c62216960",
+    "rea/sources.json": "49aef9e80a539284e7fa99c5ecc855a51f550ec26886528d7b187c7404a7f9d3",
+    "rea/vendor/LICENSE": "2beb280b855389587b12dfda5f61a7baf09d1c4a20aac833b1c96f9569c5e458",
+    "rea/vendor/NOTICE": "abffceeef67cb20d0fd6cf997eec7c7ac4b2de19f389a08b67a1f75bc7dd025b",
+    "rea/vendor/rea_video/shots.py.txt": "cb5076479fbb8f82e1e733550b5a7d701287f2d2fa0497d8c900c6a5e6b51945",
+    "rea/vendor/rea_video/transitions.py.txt": "f869eff2e0aa72c38dd8b803ad42771321c0a3846e9aa47dc3b23186f07e4b14"
+  },
+  "status": "PASS"
+}

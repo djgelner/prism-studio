@@ -1,0 +1,62 @@
+{
+  "master": "films/umbra.mp4",
+  "input_sha256": "d39723eeef8314a21f20eaa5da15a262fa6fb1574fc2f3151c0491fb7455126d",
+  "image": "sha256:56c30e6fb716c3d1cdb92c44e5545086692ab1af6919482e97633360a0585977",
+  "stdout_sha256": "8c5e731872f1685cd6d31cb0b12b77dc25c05e719b2f91e70fcc24c0dd3f38e7",
+  "observed": {
+    "duration": 16.0,
+    "fps": 24.0,
+    "frames": 384,
+    "timebase": "constant",
+    "shots": [
+      {
+        "index": 1,
+        "start": 0.0,
+        "end": 4.125,
+        "duration": 4.125,
+        "start_frame": 0,
+        "end_frame": 99,
+        "transition_in": "start",
+        "boundary_score": 0.0,
+        "beats": []
+      },
+      {
+        "index": 2,
+        "start": 4.125,
+        "end": 16.0,
+        "duration": 11.875,
+        "start_frame": 99,
+        "end_frame": 384,
+        "transition_in": "zoom",
+        "boundary_score": 0.763,
+        "beats": [
+          6.208,
+          10.625
+        ],
+        "transition": {
+          "type": "zoom",
+          "start": 3.375,
+          "end": 4.875,
+          "duration": 1.5
+        }
+      }
+    ]
+  },
+  "opencv_video_build_info": {
+    "ffmpeg": true,
+    "avcodec": "62.28.102",
+    "avformat": "62.12.102",
+    "avutil": "60.26.102",
+    "swscale": "9.5.102"
+  },
+  "fresh_consumer": {
+    "scope": "Isolated copy of the studio CLI with the two verified image IDs. Used all three examples in the vision worker guide. The shot report and full curve matched direct runs byte for byte. FFprobe confirmed the partial seven-petal PNG is RGBA at 1280 \u00d7 720.",
+    "sha256": {
+      "bench.py": "79e038185e9e96f3349b65d40ec2946ab93d6787fed23ae10b296ebb8ac891f4",
+      "toolchain.py": "4e6f4afa4b2c19a78fe614343bcaf2667142caef231fe726499a827c56fb1b2f",
+      "cuts.json": "8c5e731872f1685cd6d31cb0b12b77dc25c05e719b2f91e70fcc24c0dd3f38e7",
+      "curve.json": "a3ba83bf6673235132d95dc764218dcb9900d868709ac2c1a846d1f8eb937c69",
+      "rose.png": "fcad873b676337f43c9c70ea4b794c97a9d08cb2bafaee280d32314672f5f420"
+    }
+  }
+}

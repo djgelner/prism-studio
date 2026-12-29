@@ -1,0 +1,338 @@
+{
+  "format": 1,
+  "status": "PASS",
+  "source_checksums": {
+    "run.py": "486740bef199eb7178de2562e88ceb497d8080f4a5b916e99fb27b7d8a5b13e2",
+    "verify.py": "b261bf431a0eb759987a99e7e7ef3644e6289ea7d41ac761de30a3f412d49d0c"
+  },
+  "workers": {
+    "ace": {
+      "tag": "prism-ace:1",
+      "source_signature": "265ba5d598e23a0c431f367613f1b6d2b50c260c0124f682b05fbd0e99d2f76e",
+      "docker": {
+        "id": "sha256:df5e070a3ca7a5972b2130dc7043bebfadf9aadc9e936c0c065e3d3de1386bb9",
+        "user": "65532:65532",
+        "entrypoint": [
+          "/usr/bin/env",
+          "-i",
+          "HOME=/tmp",
+          "PATH=/usr/local/bin:/usr/bin:/bin",
+          "OMP_NUM_THREADS=1",
+          "OPENBLAS_NUM_THREADS=1",
+          "MKL_NUM_THREADS=1",
+          "HF_HUB_OFFLINE=1",
+          "/usr/local/bin/python",
+          "-EsB",
+          "/app/task.py"
+        ],
+        "settings": {
+          "NetworkMode": "none",
+          "ReadonlyRootfs": true,
+          "Privileged": false,
+          "CapDrop": [
+            "ALL"
+          ],
+          "SecurityOpt": [
+            "no-new-privileges:true"
+          ],
+          "PidsLimit": 64,
+          "NanoCpus": 1000000000,
+          "Memory": 1610612736,
+          "MemorySwap": 1610612736,
+          "Tmpfs": {
+            "/tmp": "rw,nosuid,noexec,nodev,size=32m,mode=1777"
+          },
+          "PortBindings": {},
+          "Devices": []
+        }
+      },
+      "tests": [
+        {
+          "args": [],
+          "exit": 0,
+          "stdin_sha256": "d948abb6f5a44082b2b0d65e4e4d3719dc5a0caee6c513970588bd71c2c571e1",
+          "stdout_sha256": "10647ef22737f92deda0c394b7a1e45b7b491fc58b993c6043ed8c9fd23056a5",
+          "stdout_bytes": 234,
+          "validation": {
+            "valid": true,
+            "settings": {
+              "audio_duration": 0.1,
+              "format": "wav",
+              "infer_step": 60,
+              "guidance_scale": 15.0,
+              "scheduler_type": "euler",
+              "cfg_type": "apg"
+            },
+            "latent_frames": 1,
+            "mode": "configuration only",
+            "audio_generated": false
+          }
+        },
+        {
+          "args": [],
+          "exit": 0,
+          "stdin_sha256": "a56f28de06b011b0cc5042332b5efe25cee2d2d9fafa70701dedc9706dc3eee1",
+          "stdout_sha256": "b4776d00f8205a0b1c4f940908b8f11aa04d2c511217b18957ef19828e8a36e7",
+          "stdout_bytes": 235,
+          "validation": {
+            "valid": true,
+            "settings": {
+              "audio_duration": 12,
+              "format": "wav",
+              "infer_step": 60,
+              "guidance_scale": 15.0,
+              "scheduler_type": "euler",
+              "cfg_type": "apg"
+            },
+            "latent_frames": 129,
+            "mode": "configuration only",
+            "audio_generated": false
+          }
+        },
+        {
+          "args": [],
+          "exit": 0,
+          "stdin_sha256": "838a6c0e87cf2e12eb17af8e47704305d5be84078b21850c212e37c0ebc5f8e2",
+          "stdout_sha256": "56cf1f81a0ec0bbbe490fa4e19f918f257b01a68bb2b67b63735e26894843493",
+          "stdout_bytes": 237,
+          "validation": {
+            "valid": true,
+            "settings": {
+              "audio_duration": 240,
+              "format": "wav",
+              "infer_step": 60,
+              "guidance_scale": 15.0,
+              "scheduler_type": "euler",
+              "cfg_type": "apg"
+            },
+            "latent_frames": 2583,
+            "mode": "configuration only",
+            "audio_generated": false
+          }
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "503f3338acf4cdf7d8eff7418b76ece92725aa3fdce2bb7698108c6db5ec5eed",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "32c2c63dd7d0c324f4ac573740f00855066e32bc423e6912772fd6dbdb9d9c16",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "00a9b7c25b0039ff1b402558d6bdf4856370a6b9d3f6f001b0b47326de1d2b6c",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "330ee9fafd3892fd2b708df4e7e289e01ecb98f7185a41d35476fc6a2efd1d89",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "2f05d4b689d270cafb02285f35f44866f7dc8a2d368a3f9d1124373eeab31fb1",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        }
+      ]
+    },
+    "voicebox": {
+      "tag": "prism-voicebox:1",
+      "source_signature": "2686ac4dcf6698e4bf5df819efe15c749730f7fcf96b408cc165d086bcc81ad8",
+      "docker": {
+        "id": "sha256:b37bf33b74905f446d505d27d9c2393a4798d423a1d785b94995f38f4dd1d80d",
+        "user": "65532:65532",
+        "entrypoint": [
+          "/usr/bin/env",
+          "-i",
+          "HOME=/tmp",
+          "PATH=/usr/local/bin:/usr/bin:/bin",
+          "OMP_NUM_THREADS=1",
+          "OPENBLAS_NUM_THREADS=1",
+          "MKL_NUM_THREADS=1",
+          "HF_HUB_OFFLINE=1",
+          "/usr/local/bin/python",
+          "-EsB",
+          "/app/task.py"
+        ],
+        "settings": {
+          "NetworkMode": "none",
+          "ReadonlyRootfs": true,
+          "Privileged": false,
+          "CapDrop": [
+            "ALL"
+          ],
+          "SecurityOpt": [
+            "no-new-privileges:true"
+          ],
+          "PidsLimit": 64,
+          "NanoCpus": 1000000000,
+          "Memory": 1610612736,
+          "MemorySwap": 1610612736,
+          "Tmpfs": {
+            "/tmp": "rw,nosuid,noexec,nodev,size=32m,mode=1777"
+          },
+          "PortBindings": {},
+          "Devices": []
+        }
+      },
+      "tests": [
+        {
+          "args": [],
+          "exit": 0,
+          "stdin_sha256": "dac4b33172e2f276b2dce8f8988a75000bbb28dbf79405d4d4b812208d42421d",
+          "stdout_sha256": "083c51f84ea5ec50f80db197a5a4d95ce98288d509433f8b869b4fd613d16f61",
+          "stdout_bytes": 32044,
+          "rms": 0.09999853902360493,
+          "channels": 2,
+          "samples_per_channel": 8000
+        },
+        {
+          "args": [
+            "inspect"
+          ],
+          "exit": 0,
+          "stdin_sha256": "e08cb8f92096f9ce3c6e70db61e9db2024d6adce0692863e9c8641b74403db9a",
+          "stdout_sha256": "6fd9f91770ab9d8fe98cfbf7058e70d2db9a0793dc4f65bd4b599fd92dfced59",
+          "stdout_bytes": 165,
+          "analysis": {
+            "sample_rate": 8000,
+            "channels": 1,
+            "seconds": 14.0,
+            "peak": 0.06103515625,
+            "rms": 0.024468496441841125,
+            "internal_gap_2s": true,
+            "suggested_cut_seconds": [
+              10.55
+            ]
+          }
+        },
+        {
+          "args": [
+            "trim"
+          ],
+          "exit": 0,
+          "stdin_sha256": "e08cb8f92096f9ce3c6e70db61e9db2024d6adce0692863e9c8641b74403db9a",
+          "stdout_sha256": "d88e131c64e9e243d8010a2bb9d6d0e3fec4a2ae8abf85b86d44b12b934513a9",
+          "stdout_bytes": 211244,
+          "trimmed_samples": 105600
+        },
+        {
+          "args": [
+            "-2"
+          ],
+          "exit": 1,
+          "stdin_sha256": "dac4b33172e2f276b2dce8f8988a75000bbb28dbf79405d4d4b812208d42421d",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "2f05d4b689d270cafb02285f35f44866f7dc8a2d368a3f9d1124373eeab31fb1",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        }
+      ]
+    },
+    "comfy": {
+      "tag": "prism-comfy:1",
+      "source_signature": "d0c7ff61fc2535c3853f47648cafb3e317146afb1037badd4fc8ab7a59d339fc",
+      "docker": {
+        "id": "sha256:d9d38eff691754ddd6cc0e9dfc537aa3cd06b7ee66d9c1b87bd7f73e12b8a222",
+        "user": "65532:65532",
+        "entrypoint": [
+          "/usr/bin/env",
+          "-i",
+          "HOME=/tmp",
+          "PATH=/usr/local/bin:/usr/bin:/bin",
+          "OMP_NUM_THREADS=1",
+          "OPENBLAS_NUM_THREADS=1",
+          "MKL_NUM_THREADS=1",
+          "HF_HUB_OFFLINE=1",
+          "/usr/local/bin/python",
+          "-EsB",
+          "/app/task.py"
+        ],
+        "settings": {
+          "NetworkMode": "none",
+          "ReadonlyRootfs": true,
+          "Privileged": false,
+          "CapDrop": [
+            "ALL"
+          ],
+          "SecurityOpt": [
+            "no-new-privileges:true"
+          ],
+          "PidsLimit": 64,
+          "NanoCpus": 1000000000,
+          "Memory": 1610612736,
+          "MemorySwap": 1610612736,
+          "Tmpfs": {
+            "/tmp": "rw,nosuid,noexec,nodev,size=32m,mode=1777"
+          },
+          "PortBindings": {},
+          "Devices": []
+        }
+      },
+      "tests": [
+        {
+          "args": [],
+          "exit": 0,
+          "stdin_sha256": "cf3080759e41284644a50a2a3eb14d567e450dcaed7e3b14b400c2f43f4b111d",
+          "stdout_sha256": "1b05cdfe23eb077da69aff9c64df94a415982f0cad85765417cb50ffcfc62db9",
+          "stdout_bytes": 3275,
+          "rgb_colors": 16,
+          "size": [
+            160,
+            96
+          ],
+          "alpha_preserved": true
+        },
+        {
+          "args": [
+            "8",
+            "floyd-steinberg"
+          ],
+          "exit": 0,
+          "stdin_sha256": "cf3080759e41284644a50a2a3eb14d567e450dcaed7e3b14b400c2f43f4b111d",
+          "stdout_sha256": "a45fcb67fa9cd7c793303a6f91efb1da07e83d2bb32e97fdd426990f0754b4f2",
+          "stdout_bytes": 5708,
+          "rgb_colors": 8,
+          "size": [
+            160,
+            96
+          ],
+          "alpha_preserved": true
+        },
+        {
+          "args": [
+            "257"
+          ],
+          "exit": 1,
+          "stdin_sha256": "cf3080759e41284644a50a2a3eb14d567e450dcaed7e3b14b400c2f43f4b111d",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        },
+        {
+          "args": [],
+          "exit": 1,
+          "stdin_sha256": "2f05d4b689d270cafb02285f35f44866f7dc8a2d368a3f9d1124373eeab31fb1",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0
+        }
+      ]
+    }
+  }
+}

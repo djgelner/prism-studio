@@ -1,0 +1,32 @@
+{
+  "rea": {
+    "image": "sha256:56c30e6fb716c3d1cdb92c44e5545086692ab1af6919482e97633360a0585977",
+    "limits": "user=1000 network=lo pids=96 memory=1342177280 cpu=200000 100000",
+    "checks": "PASS"
+  },
+  "manim": {
+    "image": "sha256:967d55a3a1b9c52003a1613a64686698c8e16f1f4c363210b9728ef4c919fb03",
+    "limits": "user=1000 network=lo pids=96 memory=671088640 cpu=200000 100000",
+    "checks": "PASS"
+  },
+  "comfy": {
+    "image": "sha256:d9d38eff691754ddd6cc0e9dfc537aa3cd06b7ee66d9c1b87bd7f73e12b8a222",
+    "limits": "user=1000 network=lo pids=96 memory=2147483648 cpu=200000 100000",
+    "checks": "PASS"
+  },
+  "voicebox": {
+    "image": "sha256:b37bf33b74905f446d505d27d9c2393a4798d423a1d785b94995f38f4dd1d80d",
+    "limits": "user=1000 network=lo pids=96 memory=671088640 cpu=200000 100000",
+    "checks": "PASS"
+  },
+  "ace": {
+    "image": "sha256:df5e070a3ca7a5972b2130dc7043bebfadf9aadc9e936c0c065e3d3de1386bb9",
+    "limits": "user=1000 network=lo pids=96 memory=671088640 cpu=200000 100000",
+    "checks": "PASS"
+  },
+  "remotion": {
+    "image": "sha256:a84d43623882a513f8eb4f2c862cd6153acbd397a180b3d61dc880f280ebbe4b",
+    "limits": "user=1000 network=lo pids=96 memory=671088640 cpu=200000 100000",
+    "checks": "PASS"
+  }
+}

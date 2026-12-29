@@ -1,0 +1,685 @@
+{
+  "method": "GitHub file reads at explicit revisions. Recomputed Git object IDs and SHA-256 over UTF-8 text. For Three.js build files used the matching locally installed bytes and compared to the GitHub connector blob IDs. Candidate identities for 03 came from a repository name search for cinecode. No upstream code was executed in this source review.",
+  "files": [
+    {
+      "id": 1,
+      "repo": "JuneYaooo/rea-video",
+      "revision": "ce560917a7df95ecef8435d7da338b0afe8ad55c",
+      "path": "LICENSE",
+      "git_blob": "48d71e69dd25a513cdf96663c666cc3385cf0743",
+      "git_blob_reproduced": true,
+      "size": 11340,
+      "sha256": "2beb280b855389587b12dfda5f61a7baf09d1c4a20aac833b1c96f9569c5e458"
+    },
+    {
+      "id": 1,
+      "repo": "JuneYaooo/rea-video",
+      "revision": "ce560917a7df95ecef8435d7da338b0afe8ad55c",
+      "path": "pyproject.toml",
+      "git_blob": "f5e77dcda12c54ba4a1af8d6018df585ccb1cf1a",
+      "git_blob_reproduced": true,
+      "size": 1873,
+      "sha256": "488f397eb3bb42152e52154d4575a934e989005ce854dc3c4128eac76c2a5cf8"
+    },
+    {
+      "id": 1,
+      "repo": "JuneYaooo/rea-video",
+      "revision": "ce560917a7df95ecef8435d7da338b0afe8ad55c",
+      "path": "README.md",
+      "git_blob": "88ecec85cacfbb14e00b0481949d282e26fa075a",
+      "git_blob_reproduced": true,
+      "size": 20459,
+      "sha256": "e3a24841aa4310d78deb9bdcd6d5feef5ed5f17c4f649438c3012523da07a281"
+    },
+    {
+      "id": 1,
+      "repo": "JuneYaooo/rea-video",
+      "revision": "ce560917a7df95ecef8435d7da338b0afe8ad55c",
+      "path": "scripts/install_skill.sh",
+      "git_blob": "8a7455428792d85798df4033d0ff86f5ead60a7d",
+      "git_blob_reproduced": true,
+      "size": 6171,
+      "sha256": "1f57cec121b1778d74edc5c162ce46ff4b2e602a84fdd2a1bac06fc9c956ffd9"
+    },
+    {
+      "id": 1,
+      "repo": "JuneYaooo/rea-video",
+      "revision": "ce560917a7df95ecef8435d7da338b0afe8ad55c",
+      "path": "skills/rea-video/SKILL.md",
+      "git_blob": "fd85b249d81ab54b6c8db30914bcdc269394285a",
+      "git_blob_reproduced": true,
+      "size": 25402,
+      "sha256": "6105e3e4e1bad2e20779c02aca01b8f22a606bc73c4dbeaf7083e4252f433d06"
+    },
+    {
+      "id": 2,
+      "repo": "PopostAI/popost",
+      "revision": "8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef",
+      "path": "LICENSE",
+      "git_blob": "8d4eaf2f6deb26a188c19211354d17cf31233557",
+      "git_blob_reproduced": true,
+      "size": 3132,
+      "sha256": "4f085bd27ac840a924ad22e5271245069bee09a9b8fc53ba222a12e734b3a9d1"
+    },
+    {
+      "id": 2,
+      "repo": "PopostAI/popost",
+      "revision": "8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef",
+      "path": "package.json",
+      "git_blob": "7aba8190a7310dc7135fadbb39186aaa4306cc7a",
+      "git_blob_reproduced": true,
+      "size": 1818,
+      "sha256": "bce0c8e025a92efcaab32dd687b2afb6cee435f4eabecf45c8121cb2d4c14bc3"
+    },
+    {
+      "id": 2,
+      "repo": "PopostAI/popost",
+      "revision": "8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef",
+      "path": "README.md",
+      "git_blob": "10bf84c6a1b2351475e0f7c7dfea1aa8c4aed5d7",
+      "git_blob_reproduced": true,
+      "size": 40766,
+      "sha256": "2121c0f51fdfb6c8ea5630b7857f178b541a158dc45dd00994c2d3f2c1fdd4dd"
+    },
+    {
+      "id": 2,
+      "repo": "PopostAI/popost",
+      "revision": "8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef",
+      "path": "skills/popost/package.json",
+      "git_blob": "7318d0f79b5a8cfd55b6edf8cc9b0544ac498b5e",
+      "git_blob_reproduced": true,
+      "size": 2033,
+      "sha256": "4602a835bbaac1c043ef83ac327c85de35ee7fcd04c6d2b24f634c3bf19af4b8"
+    },
+    {
+      "id": 2,
+      "repo": "PopostAI/popost",
+      "revision": "8c04777fce18e90ffbf8f6dc8de2f8db41d2b0ef",
+      "path": "skills/popost/SKILL.md",
+      "git_blob": "1b14f0aa454f6d58a8cfbdcca36b86a2110821bc",
+      "git_blob_reproduced": true,
+      "size": 27253,
+      "sha256": "6624275fb697054cf15538542d037bb61a7aaffb56fb030d1afc1aa261c5fe2f"
+    },
+    {
+      "id": 3,
+      "repo": "sarpstar/cinecode",
+      "revision": "610a8504f8348475ba788082deb576d3ea28348b",
+      "path": "LICENSE",
+      "git_blob": "a83c0fb81d768b6cc066891de01e5fc79159cd3d",
+      "git_blob_reproduced": true,
+      "size": 1082,
+      "sha256": "a27dda60518acb8211ccc3181914539556117cd00930d1adbae504ef63b793c9"
+    },
+    {
+      "id": 3,
+      "repo": "sarpstar/cinecode",
+      "revision": "610a8504f8348475ba788082deb576d3ea28348b",
+      "path": "README.en.md",
+      "git_blob": "ad048fb83f46ddbf2a67d21f1b7caaaee988ae86",
+      "git_blob_reproduced": true,
+      "size": 42306,
+      "sha256": "c936efd5b64306d10f84b6cbf8e4b3bcc169f6d1d6483bc086ffd97dce2ddd4c"
+    },
+    {
+      "id": 3,
+      "repo": "sarpstar/cinecode",
+      "revision": "610a8504f8348475ba788082deb576d3ea28348b",
+      "path": "README.md",
+      "git_blob": "a1fe100d21206fde4023c1d08a4f9a478c940c3c",
+      "git_blob_reproduced": true,
+      "size": 45368,
+      "sha256": "2c6a0e3490199dd42cf02347b913cd09ce78f342cd50cba3a7d8b3a352d7fb97"
+    },
+    {
+      "id": 3,
+      "repo": "sarpstar/cinecode",
+      "revision": "610a8504f8348475ba788082deb576d3ea28348b",
+      "path": "SKILL.md",
+      "git_blob": "91093176a55205627484c443827fc46a2dd62089",
+      "git_blob_reproduced": true,
+      "size": 32786,
+      "sha256": "55d3e01fcce0fc5943cea850c1680cbe99bfc5eb45876b511a7d695fd89b6cae"
+    },
+    {
+      "id": 3,
+      "repo": "zakariaf/cinecode",
+      "revision": "ccf34912f89242e3a77dcd7129217d9a048f0d49",
+      "path": "LICENSE",
+      "git_blob": "28622ac0ef18fb52ec3f3fa285e01dc91b129a4c",
+      "git_blob_reproduced": true,
+      "size": 1071,
+      "sha256": "6121cac1ce5c598e847cc0130a1b6f64ce200946b2f7a19e0282469d97855d0f"
+    },
+    {
+      "id": 3,
+      "repo": "zakariaf/cinecode",
+      "revision": "ccf34912f89242e3a77dcd7129217d9a048f0d49",
+      "path": "package.json",
+      "git_blob": "51e6caab84c660be3e328ea0eaad9a4d2c16fbb9",
+      "git_blob_reproduced": true,
+      "size": 773,
+      "sha256": "8a5cb3a07a376d49ab922e216efc5c32defe48ca2c5c700341423eb191eed0b4"
+    },
+    {
+      "id": 3,
+      "repo": "zakariaf/cinecode",
+      "revision": "ccf34912f89242e3a77dcd7129217d9a048f0d49",
+      "path": "README.md",
+      "git_blob": "6cd1eb42d75f5485bb4a342e219598d655a2f27b",
+      "git_blob_reproduced": true,
+      "size": 14203,
+      "sha256": "3d588a681b2e3e1c5c2f7392a53683b19a2964e0c57bffac0d2f8d1694a68018"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "core/audio/tts_align.py",
+      "git_blob": "4f7c2f8e8c518671b87008385dddb3de8b19a149",
+      "git_blob_reproduced": true,
+      "size": 15237,
+      "sha256": "edcc3ab8aabe51df1710abc2128884034d15d3685347d456ad3b890e5a2392da"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "core/render/render-video.mjs",
+      "git_blob": "b6c406ff3e8f3fdaae20e7425c9a46ebc8a4b48d",
+      "git_blob_reproduced": true,
+      "size": 10582,
+      "sha256": "b51661fe617d63e114e2c398b1b2e062f19d51d57be23e5c5556bec5bf1b056c"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "core/runtime/stage.js",
+      "git_blob": "1807f3f95550919ec2a199e00ddbea05f028ae59",
+      "git_blob_reproduced": true,
+      "size": 21021,
+      "sha256": "b68bbe5c59822c8e22529506bde939ab22f83d74961ff3e9a2ea04ed4a08b520"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "LICENSE",
+      "git_blob": "9f31015804175604dcb05ac00c39d6dc7d450854",
+      "git_blob_reproduced": true,
+      "size": 1101,
+      "sha256": "9bfd90cd031a80c5f09dc32ca79f8a8c94061fcbc88900d48763f2de8f020ca2"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "package.json",
+      "git_blob": "20affc2a61cd0b9cd6d4a978f16d396ce2a83fa1",
+      "git_blob_reproduced": true,
+      "size": 1811,
+      "sha256": "38d20ce1139c49e6e530108dfc5810d25eae0a1325315b68a889fe24ea0c4832"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "README.md",
+      "git_blob": "ed070d742d8412e902fe17cee767066a01c35a36",
+      "git_blob_reproduced": true,
+      "size": 95951,
+      "sha256": "dbc64004c17a2a6ec32140555eed0a51d919920ff33329e005719280c287a187"
+    },
+    {
+      "id": 4,
+      "repo": "doorlessai/explainer-video",
+      "revision": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "path": "skills/explainer-video/SKILL.md",
+      "git_blob": "89f7b99e107a364da3d0cbd850fa5d7b79f8dea6",
+      "git_blob_reproduced": true,
+      "size": 11841,
+      "sha256": "0a7afeb32de843576d735d7983070328d44781aee23a61ebdee22fd2e2ec31a9"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "LICENSE",
+      "git_blob": "ed520028e553ddb398ea8874541a048c77c960db",
+      "git_blob_reproduced": true,
+      "size": 1082,
+      "sha256": "a83f1e703e5aeb569f5007e82a9e0d1cbe546911ae983b3b42a5bf20ce06b351"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "README.md",
+      "git_blob": "ddb6c91b869586f5c74e1a3a28bdb11079c5c2ad",
+      "git_blob_reproduced": true,
+      "size": 5850,
+      "sha256": "4661e512eed752a6b8a96958b8bb965a2fb49b6eb8535a924ec4061e1d0c5a6a"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "skills/code-to-video-cpp/library/recipes/503.json",
+      "git_blob": "bd4d69931fa59e1108272d7f51b9a07d98f70dea",
+      "git_blob_reproduced": true,
+      "size": 4244,
+      "sha256": "eafcb1861dfa731248055c6220a5ce84c9d2eac5fc06b7d750b6c5ed306daeb8"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "skills/code-to-video-cpp/library/recipes/630.json",
+      "git_blob": "113901ece270853f28635bb8fbd001678ddfca8a",
+      "git_blob_reproduced": true,
+      "size": 3782,
+      "sha256": "0f508fcf9698e3f9d63c914b97c22505b4f3e819836410b53fc35603e651ed68"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "skills/code-to-video-cpp/references/filmmaking.md",
+      "git_blob": "efbea3d31e16d20d8acc16dae11a69d2becdb129",
+      "git_blob_reproduced": true,
+      "size": 11853,
+      "sha256": "0df69434f00cd86e5563df77bc15ce0515b2ef25fe0849c8a81d91cb0d4c29fd"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "skills/code-to-video-cpp/scripts/styles.py",
+      "git_blob": "a875ea5e0be2257d19aa786c7fb22eb4e652e91a",
+      "git_blob_reproduced": true,
+      "size": 32850,
+      "sha256": "1748c4d7a005d915d94039b17920ee67b308057ae25160b7bc18e741797f4196"
+    },
+    {
+      "id": 5,
+      "repo": "petergpt/cpp-3d-styles",
+      "revision": "21d98c164488e72c8a36d21b4824247d39ea9118",
+      "path": "skills/code-to-video-cpp/SKILL.md",
+      "git_blob": "4ded53bd28582fe6538fd63ff5a4325cd91ef173",
+      "git_blob_reproduced": true,
+      "size": 1644,
+      "sha256": "fd826e3a0bcfc0e4e701a7559f351e45fd558945ce308772eee99b87950225ea"
+    },
+    {
+      "id": 6,
+      "repo": "ahujasid/mcp-for-blender",
+      "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "path": "addon.py",
+      "git_blob": "e19ab5c8a3aacc969d3842f392daf100cfc74600",
+      "git_blob_reproduced": true,
+      "size": 493329,
+      "sha256": "cf957619f04998be726da94d8b6407f6ff0802715b7302b85cfd13b96938c6eb"
+    },
+    {
+      "id": 6,
+      "repo": "ahujasid/mcp-for-blender",
+      "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "path": "LICENSE",
+      "git_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "git_blob_reproduced": true,
+      "size": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "id": 6,
+      "repo": "ahujasid/mcp-for-blender",
+      "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "path": "pyproject.toml",
+      "git_blob": "ca9d9e86f9b319f0e9ea942675821ce98f3f6e97",
+      "git_blob_reproduced": true,
+      "size": 1054,
+      "sha256": "f3c5ec17e841c0ec6ec028a2ea9e049ab91a3779f015a4e011525d41b8c40146"
+    },
+    {
+      "id": 6,
+      "repo": "ahujasid/mcp-for-blender",
+      "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "path": "README.md",
+      "git_blob": "83576526bcdcf1535cef432baa02b2676a11ba19",
+      "git_blob_reproduced": true,
+      "size": 46940,
+      "sha256": "60456bab455ed528406f69b9e19a7a99c2782d2ec1f6dda0d54ca64ad34037c6"
+    },
+    {
+      "id": 7,
+      "repo": "mrdoob/three.js",
+      "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+      "path": "build/three.cjs",
+      "git_blob": "5a5f6ecd062fb1b9b08f6c110e5b97a92f7fc4b1",
+      "git_blob_reproduced": true,
+      "size": 631,
+      "sha256": "b326d5a8b9639e18e3d8debae1c331eaaf426ec703bf218c5ab72b9d6bfa1e94"
+    },
+    {
+      "id": 7,
+      "repo": "mrdoob/three.js",
+      "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+      "path": "build/three.core.js",
+      "git_blob": "0fe012844df2f5f3a93dd95fbf7be9f8b550a991",
+      "git_blob_reproduced": true,
+      "size": 1500994,
+      "sha256": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+    },
+    {
+      "id": 7,
+      "repo": "mrdoob/three.js",
+      "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+      "path": "build/three.module.js",
+      "git_blob": "7d4937d72b2db021752f11579e904d98704e1fc4",
+      "git_blob_reproduced": true,
+      "size": 675006,
+      "sha256": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+    },
+    {
+      "id": 7,
+      "repo": "mrdoob/three.js",
+      "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+      "path": "LICENSE",
+      "git_blob": "8ada2a5f982916b0ba4b7a0aa7de347587e745d7",
+      "git_blob_reproduced": true,
+      "size": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "id": 7,
+      "repo": "mrdoob/three.js",
+      "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+      "path": "package.json",
+      "git_blob": "5fa31dbe0ed1d357f811ec73b1d83eee09066509",
+      "git_blob_reproduced": true,
+      "size": 3818,
+      "sha256": "6595de72a88438f4ce1798ec9ac5b668eb9b0ba5a10d444b1b5af08e8f171196"
+    },
+    {
+      "id": 7,
+      "repo": "mrdoob/three.js",
+      "revision": "ef8cc6431ec0caea30aa9326dcf5d55d83f77391",
+      "path": "README.md",
+      "git_blob": "7237aa514f305d2e3011a984673c07921076e2b6",
+      "git_blob_reproduced": true,
+      "size": 2969,
+      "sha256": "d553d824625a07d7690de93af6f8daf13d6aaed42700929d7ce4e725fa5ef10d"
+    },
+    {
+      "id": 8,
+      "repo": "xikhar/papercraft",
+      "revision": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+      "path": "LICENSE",
+      "git_blob": "a0b2f2f7eb52d4d2a2986421fc64eca54a433b01",
+      "git_blob_reproduced": true,
+      "size": 1064,
+      "sha256": "af6de1c2f8b64543f158327a80eb008c195825b4400331296b51e1f9f686506c"
+    },
+    {
+      "id": 8,
+      "repo": "xikhar/papercraft",
+      "revision": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+      "path": "README.md",
+      "git_blob": "fbbd9f46ec6eec29f9fcdefe6cbee727e1ce4849",
+      "git_blob_reproduced": true,
+      "size": 11705,
+      "sha256": "ce11b5248c4ddd0690daad9b01952c20e58eced9dd989579abc1bd3057e57bc1"
+    },
+    {
+      "id": 8,
+      "repo": "xikhar/papercraft",
+      "revision": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+      "path": "skills/papercraft/references/media-generation.md",
+      "git_blob": "0dfc9322bccfb0b31fa5e50db85c9a71dfd50c0b",
+      "git_blob_reproduced": true,
+      "size": 7233,
+      "sha256": "33c0fa71da96cf09113862929eb50673d53c56460cd43d496e20a91dcdfe0cc3"
+    },
+    {
+      "id": 8,
+      "repo": "xikhar/papercraft",
+      "revision": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+      "path": "skills/papercraft/scripts/capture.py",
+      "git_blob": "e84f23b84d8e1964cd6190972216eaec3c4a87ce",
+      "git_blob_reproduced": true,
+      "size": 48200,
+      "sha256": "6bc3f5e9ea348f4e9d0b326097584b6cbe5e6d2872051780329083344adb5d9c"
+    },
+    {
+      "id": 8,
+      "repo": "xikhar/papercraft",
+      "revision": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+      "path": "skills/papercraft/SKILL.md",
+      "git_blob": "1f5c59a473512e2dd9849b082e690ca3a1f8d72a",
+      "git_blob_reproduced": true,
+      "size": 33671,
+      "sha256": "087b63be429c6fa42a4351759cbb39738377eb4f39e786c64df5cbfcffde4904"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "LICENSE.md",
+      "git_blob": "8a472c0f3b7773aa93c40c96a469bb30b60cd187",
+      "git_blob_reproduced": true,
+      "size": 1077,
+      "sha256": "fe450f4b69c56c80e4ba2f3226174d1af417e7c1728362ed81a8f6c0b909eb43"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "manimlib/extract_scene.py",
+      "git_blob": "28e22256ee22061b702f824fa84863f0d3fd8933",
+      "git_blob_reproduced": true,
+      "size": 6722,
+      "sha256": "45231907721340a7b73d5f0e7cc060f397ad54a2c9b27a9003cece32e59872b6"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "manimlib/module_loader.py",
+      "git_blob": "fc5e70764ca79274728cddad27cc9780d2ef5418",
+      "git_blob_reproduced": true,
+      "size": 6411,
+      "sha256": "8e5be6e792c3095f510a23135491f551bdec776124a2154078ad8a6c4a208723"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "pyproject.toml",
+      "git_blob": "c9538153fde09bb712f1a2d9f97232c06d346e3d",
+      "git_blob_reproduced": true,
+      "size": 49,
+      "sha256": "2b6cd7b72fd049d0845badae386f56d6a7487f54bef28e70a18f106903addd44"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "README.md",
+      "git_blob": "fdbcfd7d98b9a9d99a885a24c1f8755d9ef17898",
+      "git_blob_reproduced": true,
+      "size": 8330,
+      "sha256": "c691ca2c4eea1303d9a56dbf970840ed9a424fdae222ce2e244937969c267b00"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "setup.cfg",
+      "git_blob": "fb8e806c1c6b0885dada707430905cc08c761c91",
+      "git_blob_reproduced": true,
+      "size": 1615,
+      "sha256": "25a00dc7e49352b227a6cbb66adeafd350b5dce5d552f8bce6c3e7bd8d82d928"
+    },
+    {
+      "id": 9,
+      "repo": "3b1b/manim",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "path": "setup.py",
+      "git_blob": "864b617c60c20a643114f3851fa2ba1739a17b26",
+      "git_blob_reproduced": true,
+      "size": 36,
+      "sha256": "3583c1fed77da3abdcf60779a4a209d7bc14a318d842ccfd83fb5daa5d36fede"
+    },
+    {
+      "id": 10,
+      "repo": "artemnovitckii/claude-animation-skills",
+      "revision": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "path": "install.sh",
+      "git_blob": "1846a1e2faa0c73aaeb496eb61d3bb64f947bb9e",
+      "git_blob_reproduced": true,
+      "size": 639,
+      "sha256": "4d85128dc372385b6fed7b5d03d3ab9e169f20bfc7f6a754541397bf1889fdf3"
+    },
+    {
+      "id": 10,
+      "repo": "artemnovitckii/claude-animation-skills",
+      "revision": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "path": "kit/setup.sh",
+      "git_blob": "13fab171bfd2fb08dfa946fc374bc3613f1f956a",
+      "git_blob_reproduced": true,
+      "size": 6703,
+      "sha256": "1b83059cbaf00da182b3c2cbe35b328a3ad35e53c93980ceee3f4966b20edbef"
+    },
+    {
+      "id": 10,
+      "repo": "artemnovitckii/claude-animation-skills",
+      "revision": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "path": "LICENSE",
+      "git_blob": "4941cadb8ad2ccccccc6016c7d157a1fb6a2c88c",
+      "git_blob_reproduced": true,
+      "size": 1072,
+      "sha256": "657b29541a91fe86079cfab018559d1c0bf6595ec30a5383f877f034928b21f7"
+    },
+    {
+      "id": 10,
+      "repo": "artemnovitckii/claude-animation-skills",
+      "revision": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "path": "README.md",
+      "git_blob": "cd81cbc4cf4a5cc9acace97914176250d351915f",
+      "git_blob_reproduced": true,
+      "size": 6779,
+      "sha256": "9a53da2c0e390e12eaef97ba5808c496cf7ffc17ddf31648c0e237fdcdce6cf3"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "lib/daynight.ts",
+      "git_blob": "bbe9980a79545fd1e0ef6be505e2addb38d42614",
+      "git_blob_reproduced": true,
+      "size": 3598,
+      "sha256": "ea5f883475146b79188d30cc1cfb70971c5f2db7e910b1d547f38e8a0ed3863a"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "LICENSE",
+      "git_blob": "ab4bb8daa90d028fb9a9f0a7a46e0a3475840b0d",
+      "git_blob_reproduced": true,
+      "size": 1065,
+      "sha256": "46a7890b47e4734ce4a0d2b83ef3cf6ca5e155f0068f1b284c088aa49c152b45"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "mcp/server.mjs",
+      "git_blob": "782749e5faf860287e206a8bf86c9e8e725ef890",
+      "git_blob_reproduced": true,
+      "size": 3716,
+      "sha256": "3f66d909df9d46bde66902b23654af893321ddbd3e1c307a8678e3b175bbe245"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "package.json",
+      "git_blob": "e83b1c80350ab1a6027870d5b08c2a6fa21771e3",
+      "git_blob_reproduced": true,
+      "size": 507,
+      "sha256": "1c9afd8661eede5932ce1d7a464109fcdc6d286ebbb5ae0b5e2309d8d7c12304"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "README.md",
+      "git_blob": "2e13f82b46863daf4e4336b4c1d9d9667f08b740",
+      "git_blob_reproduced": true,
+      "size": 7999,
+      "sha256": "a983faaa76278cf24fb4ddedd69941e0048b8fee5c83cecde5963bd2455f7765"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "scripts/capture.ts",
+      "git_blob": "4b1a77676d57ad972ac96a69ce39521b5cc6b605",
+      "git_blob_reproduced": true,
+      "size": 5942,
+      "sha256": "c27da23edfed94ec1f7876c90006a89a480f34a4c04f549d3c448240dccef8d3"
+    },
+    {
+      "id": 11,
+      "repo": "JDhruv14/line-art-animation",
+      "revision": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "path": "skills/line-art-animation/SKILL.md",
+      "git_blob": "b0a6e02cf08fe2a6fa89b97db0ab1d8cc5c5e72f",
+      "git_blob_reproduced": true,
+      "size": 7039,
+      "sha256": "96d33753b4c06685b964ee33194943ef2dfc74302bb2c1120cf3da9d9f92b14b"
+    },
+    {
+      "id": 12,
+      "repo": "fahniazz/shorts-studio-skills",
+      "revision": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+      "path": "install.mjs",
+      "git_blob": "206dd6dc7a590e8ec02852a0f80170fc12dd752d",
+      "git_blob_reproduced": true,
+      "size": 2059,
+      "sha256": "6aa15bbf7a15b65fe32edb81c05961d353147ced49b65ddba788538e2bfd3b4e"
+    },
+    {
+      "id": 12,
+      "repo": "fahniazz/shorts-studio-skills",
+      "revision": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+      "path": "LICENSE",
+      "git_blob": "ac324ceb4922637213ce27057edc253e88a3655f",
+      "git_blob_reproduced": true,
+      "size": 1062,
+      "sha256": "82b00b0b3ece51cfba3f9a8275364f68865bc80f581242e5de33e3167163c9bc"
+    },
+    {
+      "id": 12,
+      "repo": "fahniazz/shorts-studio-skills",
+      "revision": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+      "path": "README.md",
+      "git_blob": "e93d3962c9835bd272cedd1e94038d271f1fe976",
+      "git_blob_reproduced": true,
+      "size": 15661,
+      "sha256": "c82b26a567ffce917e49f4333cbfe257fb3b7684fced40fe32b770444df0ba82"
+    },
+    {
+      "id": 12,
+      "repo": "fahniazz/shorts-studio-skills",
+      "revision": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+      "path": "skills/captions/SKILL.md",
+      "git_blob": "360c819c778566c798c1a4b4faf4f43efe4d103c",
+      "git_blob_reproduced": true,
+      "size": 4862,
+      "sha256": "0e0aaf182f9cf22ae8b709abf93a35f8a8e0dc4a8990144c29f3bad7632578bf"
+    }
+  ]
+}

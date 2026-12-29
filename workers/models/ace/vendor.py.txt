@@ -1,0 +1,88 @@
+# Modified for Prism, 2026-12-28. ACE-Step, Apache-2.0.
+# Keep the CLI option parser and DataSampler. Replace the launcher with a refusal.
+"""
+ACE-Step: A Step Towards Music Generation Foundation Model
+
+https://github.com/ace-step/ACE-Step
+
+Apache 2.0 License
+"""
+import click
+
+@click.command()
+@click.option(
+    "--checkpoint_path",
+    type=str,
+    default="",
+    help="Path to the checkpoint directory. Downloads automatically if empty.",
+)
+@click.option(
+    "--server_name",
+    type=str,
+    default="127.0.0.1",
+    help="The server name to use for the Gradio app.",
+)
+@click.option(
+    "--port", type=int, default=7865, help="The port to use for the Gradio app."
+)
+@click.option("--device_id", type=int, default=0, help="The CUDA device ID to use.")
+@click.option(
+    "--share",
+    type=click.BOOL,
+    default=False,
+    help="Whether to create a public, shareable link for the Gradio app.",
+)
+@click.option(
+    "--bf16",
+    type=click.BOOL,
+    default=True,
+    help="Whether to use bfloat16 precision. Turn off if using MPS.",
+)
+@click.option(
+    "--torch_compile", type=click.BOOL, default=False, help="Whether to use torch.compile."
+)
+@click.option(
+    "--cpu_offload", type=bool, default=False, help="Whether to use CPU offloading (only load current stage's model to GPU)"
+)
+@click.option(
+    "--overlapped_decode", type=bool, default=False, help="Whether to use overlapped decoding (run dcae and vocoder using sliding windows)"
+)
+def main(checkpoint_path, server_name, port, device_id, share, bf16, torch_compile, cpu_offload, overlapped_decode):
+    raise RuntimeError("Model serving is disabled")
+
+
+import json
+from pathlib import Path
+import random
+
+
+DEFAULT_ROOT_DIR = "examples/default/input_params"
+ZH_RAP_LORA_ROOT_DIR = "examples/zh_rap_lora/input_params"
+
+class DataSampler:
+    def __init__(self, root_dir=DEFAULT_ROOT_DIR):
+        self.root_dir = root_dir
+        self.input_params_files = list(Path(self.root_dir).glob("*.json"))
+        self.zh_rap_lora_input_params_files = list(Path(ZH_RAP_LORA_ROOT_DIR).glob("*.json"))
+        self.zh_rap_lora_input_params_files += list(Path(ZH_RAP_LORA_ROOT_DIR).glob("*.json"))
+
+    def load_json(self, file_path):
+        with open(file_path, "r", encoding="utf-8") as f:
+            return json.load(f)
+
+    def sample(self, lora_name_or_path=None):
+        if lora_name_or_path is None or lora_name_or_path == "none":
+            json_path = random.choice(self.input_params_files)
+            json_data = self.load_json(json_path)
+        else:
+            json_path = random.choice(self.zh_rap_lora_input_params_files)
+            json_data = self.load_json(json_path)
+            # Update the lora_name in the json_data
+            json_data["lora_name_or_path"] = lora_name_or_path
+
+        return json_data
+
+
+def frame_count(duration):
+    frame_length = int(duration * 44100 / 512 / 8)
+    return frame_length

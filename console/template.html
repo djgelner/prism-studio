@@ -1,0 +1,125 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline' blob:; media-src data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Prism • Motion studio</title>
+<style>
+@font-face{font-family:Space;src:url(@SPACE@);font-weight:700}
+@font-face{font-family:DM;src:url(@DM@)}
+@font-face{font-family:DM;src:url(@BOLD@);font-weight:700}
+*{box-sizing:border-box}
+:root{--paper:#f6f4ed;--ink:#1c1c1a;--line:#d5d3ca;--hot:#f94b2b;--muted:#68665f}
+body{margin:auto;padding:0 4.5vw 20px;max-width:1740px;background:var(--paper);color:var(--ink);font:16px/1.4 DM,Arial,sans-serif}
+button,select,input,a{color:inherit;font:inherit}
+button,a,select{cursor:pointer}
+button,select,.btn{border:1px solid var(--line);border-radius:7px;background:none;padding:10px 16px;font-size:14px;font-weight:bold;transition:background .2s;text-decoration:none}
+button:not(.on):hover,.btn:hover{background:#e7e5dc}
+button:disabled{opacity:.65;cursor:wait}
+[hidden]{display:none!important}
+header,.row,footer,.head,.panelhead{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{height:86px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font:700 25px Space;letter-spacing:-1px}
+nav{display:flex;gap:3px}
+nav button{border:0}
+nav .on{background:#24241f;color:white}
+.mono,.no{font:12px/1.55 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.no{color:var(--muted)}
+h1,h2,h3,p{margin:0}
+h1{font:700 clamp(34px,4.1vw,72px)/1 Space;letter-spacing:-.064em}
+h2{font:700 30px/1.1 Space;letter-spacing:-1px}
+.head{margin:38px 0 26px;align-items:end}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,28%);gap:3vw}
+.player{display:grid;place-items:center;position:relative;aspect-ratio:16/9;width:100%;background:#0a0b11;border-radius:12px;overflow:hidden}
+video,#live,canvas{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+#live canvas{position:absolute}
+#play{position:absolute;z-index:1;background:#f6f4ed;color:#161617;border:0;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;box-shadow:0 4px 24px #0002}
+#play:hover,.hot:hover{background:#ff794a}
+#play svg{margin-left:4px}
+#bar{display:flex;gap:12px;align-items:center;margin:13px 0}
+#bar input{flex:1;accent-color:var(--hot)}
+#bar span{min-width:98px;text-align:right}
+.panelhead{border-bottom:1px solid var(--line);padding:0 0 11px}
+.choice{border:0;border-bottom:1px solid var(--line);border-radius:0;width:100%;display:flex;align-items:center;padding:14px 0;text-align:left;gap:14px}
+.choice img{width:31%;aspect-ratio:1.34;border-radius:6px;object-fit:cover;object-position:center 44%}
+.choice b{display:block;font:700 clamp(17px,1.45vw,26px)/1.1 Space;letter-spacing:-.04em;margin-bottom:6px}
+.choice span span{font-size:13px;color:var(--muted);font-weight:400}
+.choice:after{content:'↗';margin-left:auto;font-size:20px}
+.choice.active:after{content:'';width:11px;height:11px;border-radius:99px;background:var(--hot)}
+.choice.active img{outline:2px solid var(--hot);outline-offset:3px}
+.tip{font-size:14px;color:var(--muted);line-height:1.5;margin-top:15px}
+.hot{background:var(--hot);border-color:transparent;color:#110e0a;font-weight:700}
+.action{display:flex;flex-wrap:wrap;gap:8px}
+.under{margin:22px 0 14px;flex-wrap:wrap}
+.description{max-width:780px;color:#54524f;font-size:16px;line-height:1.55}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:17px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+footer button,.small{padding:5px 9px;font-size:13px}
+label{display:block;font-size:13px;font-weight:bold;margin:10px 0}
+input{display:block;margin-top:4px;background:white;border:1px solid var(--line);border-radius:5px;width:100%;padding:9px;font-size:14px;font-weight:400}
+input[type=color]{height:38px;padding:2px}
+input:invalid{border-color:#bd2606}
+#edit .row label{flex:1}
+#info{margin-top:12px;font-size:14px;color:#92321b}
+#review{max-width:1150px;margin:auto}
+#review .row{flex-wrap:wrap;gap:8px;margin:24px 0}
+#filters{display:flex;flex-wrap:wrap;gap:6px}
+.on{background:var(--ink);color:white}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details{border-top:1px solid var(--line)}
+summary{display:grid;grid-template-columns:35px 1fr 135px 115px 24px;gap:12px;align-items:center;padding:17px 0}
+summary b{font:700 22px Space;letter-spacing:-.65px}
+summary:after{content:'+';font-size:22px}
+details[open] summary:after{content:'−'}
+.status{font:700 13px DM;color:#795226}
+.status.candidate{color:#106640}.status.hold{color:#9f2e28}.status.reference{color:#2746a1}
+.entry{padding:0 35px 30px 48px;max-width:910px}
+.entry p{margin:10px 0}
+.entry a{display:inline-block;margin:4px 12px 4px 0;font-size:14px}
+dialog{max-width:min(90%,830px);max-height:80vh;background:var(--paper);border-radius:14px;padding:30px;border:none}
+dialog::backdrop{background:#0009}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.45 monospace}
+#toolshelf,#cuts,#print{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#toolshelf{margin-top:20px;border-top:1px solid var(--line);padding-top:15px;justify-content:space-between;gap:14px}
+#cuts span{font-size:11px;letter-spacing:1px}
+#print{font-weight:700;font-size:14px;text-decoration:none}
+#print:hover{text-decoration:underline}
+#swatch{height:38px;width:60px;object-fit:cover;border-radius:4px}
+.status.worker{color:#7340a0}
+@media(max-width:860px){
+.main{grid-template-columns:minmax(0,1fr);gap:30px}.choice img{max-width:135px}.choice b{font-size:21px}
+.choice{padding:15px 0}header{height:68px}.head{margin:28px 0 19px}.head .mono{display:none}
+.player.tall{aspect-ratio:3/4.2;max-height:70vh}header .mono{display:none}nav button{padding:8px 10px}.logo{font-size:21px}.logo svg{width:29px}
+h2{font-size:26px}summary{grid-template-columns:22px 1fr 85px 14px;gap:8px}summary b{font-size:17px}
+summary .score{display:none}.entry{padding:0 0 15px 5px}#play{width:52px;height:52px}footer{margin-top:26px}
+}
+</style>
+<header><div class="logo"><svg width="36" height="34" viewBox="0 0 38 34" fill="none" aria-hidden="true"><path d="M0 32 18 1l4 7L8 32Z" fill="#fa4a23"/><path d="m11 32 12.5-21.5 4 7L19 32Z" fill="#111"/><path d="m22 32 7-12 7 12Z" fill="#fa4a23"/></svg>PRISM</div>
+<nav><button id="filmsTab" class="on">Films</button><button id="reviewTab">Tool review</button></nav><span class="mono">Motion studio &nbsp; / &nbsp; 02</span></header>
+<main id="films">
+<div class="head"><h1 id="heading">Screening room</h1><span class="mono" id="meta"></span></div>
+<div class="main">
+<section>
+<div class="player"><video id="video" playsinline controls preload="metadata"></video><button id="play" aria-label="Play selected film"><svg width="25" height="25" viewBox="0 0 25 25"><path d="M4 1L24 12.5 4 24Z" fill="currentColor"/></svg></button><div hidden id="live"></div></div>
+<div id="bar" hidden><label for="time">Frame</label><input type="range" min="0" step="1" id="time"><span class="mono" id="timer"></span></div>
+<p id="info" role="status"></p><div class="row under"><h2 id="name"></h2><div class="action" id="watchbuttons"><a id="save" class="btn">Save MP4 ↓</a><button class="hot" id="remix">Remix film ↗</button></div></div>
+<p id="description" class="description"></p>
+<div id="toolshelf"><div id="cuts"></div><a id="print" download><img id="swatch" alt="">24-color print ↓</a></div>
+</section>
+<aside>
+<section id="library"><div class="panelhead"><span class="mono">The collection</span><button class="small" id="import">Open brief ↑</button><input id="upload" type="file" hidden accept=".json"></div><div id="choices"></div>
+<p class="tip">Each film has an original score. Remix a scene to change its text, accent color or details, then export a new cut.</p></section>
+<form id="edit" hidden><div class="panelhead"><b>Scene settings</b><button id="back" type="button" class="small">Back to films</button></div>
+<fieldset style="border:0;margin:0;padding:0" id="settings"><label id="titleWrap">Title<input required id="title"></label><div id="copy"></div>
+<label hidden id="petalField">Rose shape <select id="petals"><option value="3">3 petals</option><option value="5">5 petals</option><option value="7">7 petals</option><option value="9">9 petals</option></select></label>
+<div class="row"><label>Accent<input type="color" id="accent"></label><label>Seed<input required type="number" id="seed" min="0" max="999999"></label></div>
+<div class="action"><button class="hot" type="submit">Render MP4</button><button type="button" id="brief">Save brief</button><button type="button" id="reset">Reset</button></div></fieldset>
+<p class="tip">Scrub to see your edits. The score and timing stay fixed. Save a brief to keep the changes after closing. MP4 export uses your browser’s H.264 encoder.</p>
+</form></aside>
+</div>
+</main>
+<main id="review" hidden><div class="head"><h1>Tool review</h1><span class="mono">20 projects</span></div>
+<p class="description">Prism uses two tools directly and runs selected features from six more in isolated containers. Seven supply guidance and five remain on hold. Open a row for the source evidence, license and practical next step.</p>
+<p class="tip">Priority multiplies expected creative impact by strength of evidence, each scored 1–10. These scores do not measure safety. The review covers selected versions and files. The project uses FFmpeg 7.1.6 for trusted media. Model inference is disabled.</p>
+<div class="row"><div id="filters"></div><select id="sort" aria-label="Order projects"><option value="priority">By priority</option><option value="id">Post order</option></select></div><div id="tools"></div></main>
+<footer><span>Prism &nbsp; / &nbsp; Local production toolkit</span><button id="notice">Credits &amp; licenses</button></footer>
+<dialog id="licenses"><div class="row"><h2>Credits &amp; licenses</h2><button onclick="this.closest('dialog').close()">Close</button></div><pre id="credits"></pre></dialog>
+<script>const data=@@DATA@@;@@EXPORT@@
+@@APP@@</script></html>

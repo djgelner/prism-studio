@@ -1,0 +1,19 @@
+{
+  "method": "PyPI version metadata and SHA-256 checks of downloaded wheels. Empty advisory lists apply only to this metadata snapshot. They do not cover native libraries embedded in wheels or the base system.",
+  "wheels": [
+    {
+      "source": "https://pypi.org/pypi/opencv-python-headless/4.14.0.94/json",
+      "filename": "opencv_python_headless-4.14.0.94-cp37-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "211e581f5a4670acbbe08fff36a35e9946039d2eea28b80394632d036d1be527",
+      "yanked": false,
+      "vulnerabilities": []
+    },
+    {
+      "source": "https://pypi.org/pypi/numpy/2.5.5/json",
+      "filename": "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507",
+      "yanked": false,
+      "vulnerabilities": []
+    }
+  ]
+}

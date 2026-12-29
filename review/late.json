@@ -1,0 +1,173 @@
+[
+  {
+    "id": 13,
+    "name": "ComfyUI",
+    "url": "https://github.com/Comfy-Org/ComfyUI",
+    "revision": "f0c5e28f8d8e083bff003c144175964b94e40eaf",
+    "kind": "Generative workflow application",
+    "license": "GPL-3.0 text. Check each model and node separately.",
+    "decision": "isolate",
+    "why": "Installed custom nodes can run Python before the server starts. Several packages float. Offline mode limits the front end and partner nodes but does not sandbox Python.",
+    "use": "High effort. Use a separate GPU worker with no credentials, local-only access, reviewed weights and locked dependencies. Disable custom nodes and block outbound traffic. Hand back only rendered media.",
+    "impact": 8,
+    "certainty": 5,
+    "evidence": "The node library documents reusable image and video workflows. A timed render with a licensed model on the target hardware would establish cost and quality.",
+    "sources": [
+      "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/README.md#L30-L47",
+      "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/main.py#L185-L230",
+      "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/comfy/cli_args.py#L220-L225",
+      "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/requirements.txt",
+      "https://github.com/Comfy-Org/ComfyUI/blob/f0c5e28f8d8e083bff003c144175964b94e40eaf/LICENSE"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Voicebox",
+    "url": "https://github.com/jamiepine/voicebox",
+    "revision": "3448b18eb769349bf64a1e54737aa368a1446678",
+    "kind": "Speech synthesis and capture application",
+    "license": "MIT code. Optional OmniVoice weights are noncommercial.",
+    "decision": "isolate",
+    "why": "The backend references two Git dependencies without commit pins. Desktop dictation may need input permissions. Its optional MCP tools expose captures and voice profiles.",
+    "use": "High effort. Lock the backend and one licensed model in an isolated worker. Use a preset voice or documented consent, skip dictation permissions and expose no remote API. Export WAV.",
+    "impact": 7,
+    "certainty": 5,
+    "evidence": "The project documents several local speech engines and preset voices. An intelligibility and timing check on a real script would change this score.",
+    "sources": [
+      "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md#L143-L157",
+      "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/backend/requirements.txt#L19-L32",
+      "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md#L230-L240",
+      "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md#L387-L392",
+      "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/LICENSE"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "ACE-Step",
+    "url": "https://github.com/ACE-Music/ACE-Step",
+    "revision": "2571b814cadfee592e10db0daa14a629148981e9",
+    "kind": "Music generation model and Gradio app",
+    "license": "Apache-2.0 code. Check model terms independently.",
+    "decision": "isolate",
+    "why": "Missing checkpoints trigger model downloads without a specific revision. Gradio starts on loopback by default. The sharing example would create a public link.",
+    "use": "High effort. Leave disabled. Any future test needs an explicit model choice, reviewed weights and rights, locked packages, sufficient compute and a private offline worker.",
+    "impact": 5,
+    "certainty": 4,
+    "evidence": "The text-to-music interface is documented. No model was downloaded or auditioned. Benchmark original cue quality and render time before adoption.",
+    "sources": [
+      "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md#L278-L305",
+      "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md#L317-L327",
+      "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/acestep/gui.py#L13-L34",
+      "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/acestep/pipeline_ace_step.py#L157-L180",
+      "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/requirements.txt",
+      "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/LICENSE"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Scarlet",
+    "url": "https://github.com/Forward-Future/scarlet",
+    "revision": "e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce",
+    "kind": "Desktop video editor, possible match",
+    "license": "MIT for the candidate repository.",
+    "decision": "hold",
+    "why": "The post omits a link. Forward-Future’s editor matches the description. Packaged releases report usage to PostHog by default. Remote AI choices may send transcripts or frames. Optional connectors can grant upload access.",
+    "use": "Medium effort after publisher confirmation. Disable reporting, leave accounts disconnected and test local transcription on a disposable recording before considering an edit list.",
+    "impact": 6,
+    "certainty": 4,
+    "evidence": "The candidate shows retake and pause review. Confirm the intended repository and compare suggested cuts with a human edit on the same interview.",
+    "sources": [
+      "https://github.com/Forward-Future/scarlet/blob/e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce/README.md#L28-L36",
+      "https://github.com/Forward-Future/scarlet/blob/e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce/README.md#L66-L71",
+      "https://github.com/Forward-Future/scarlet/blob/e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce/docs/privacy.md#L5-L40",
+      "https://github.com/Forward-Future/scarlet/blob/e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce/package.json",
+      "https://github.com/Forward-Future/scarlet/blob/e7bbd3cb070ea2e5858653a25d7e27082ec6a0ce/LICENSE"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "HyperFrames",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "revision": "15f14933108dae49dc7bb3985a9189cd938aee26",
+    "kind": "HTML video framework, CLI and agent skills",
+    "license": "Apache-2.0",
+    "decision": "reference",
+    "why": "Codex is supported. The standalone skill launcher can run the latest CLI. The skill requests a usage event. Opt-outs and consent checks exist, and sign-in can link events to an account.",
+    "use": "Low effort for reference use. Borrow time-based frames, editable copy and title margins. Keep the plugin and launcher off. A future runtime trial needs a pinned CLI, telemetry disabled and an isolated browser.",
+    "impact": 8,
+    "certainty": 6,
+    "evidence": "The skill defines a concrete frame and layout contract. A repeat render after a copy change would test its editing value. No HyperFrames CLI was run.",
+    "sources": [
+      "https://github.com/heygen-com/hyperframes/blob/15f14933108dae49dc7bb3985a9189cd938aee26/README.md#L89-L103",
+      "https://github.com/heygen-com/hyperframes/blob/15f14933108dae49dc7bb3985a9189cd938aee26/skills/hyperframes/SKILL.md#L6-L43",
+      "https://github.com/heygen-com/hyperframes/blob/15f14933108dae49dc7bb3985a9189cd938aee26/skills/hyperframes/scripts/plugin-cli.mjs#L1-L4",
+      "https://github.com/heygen-com/hyperframes/blob/15f14933108dae49dc7bb3985a9189cd938aee26/packages/cli/src/telemetry/client.ts#L121-L153",
+      "https://github.com/heygen-com/hyperframes/blob/15f14933108dae49dc7bb3985a9189cd938aee26/packages/cli/src/telemetry/policy.ts#L28-L53",
+      "https://github.com/heygen-com/hyperframes/blob/15f14933108dae49dc7bb3985a9189cd938aee26/LICENSE"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "revision": "753fb049b988e44bca962368405091b98b039134",
+    "kind": "React video framework",
+    "license": "Custom. Free for individuals, nonprofits, for-profits up to three employees and qualifying evaluations. Other use needs a company license.",
+    "decision": "isolate",
+    "why": "The renderer can download a browser automatically. Its Chrome launch arguments disable the browser sandbox. Compositions execute JavaScript. License eligibility depends on the entity.",
+    "use": "Medium effort. Confirm the license first. Lock compatible versions, supply a trusted browser and render reviewed compositions in a disposable, network-restricted worker with no secrets.",
+    "impact": 7,
+    "certainty": 5,
+    "evidence": "The renderer and React integration support batch jobs. Compare three copy variants against the current render workflow before adding another runtime.",
+    "sources": [
+      "https://github.com/remotion-dev/remotion/blob/753fb049b988e44bca962368405091b98b039134/README.md#L23-L28",
+      "https://github.com/remotion-dev/remotion/blob/753fb049b988e44bca962368405091b98b039134/LICENSE.md#L16-L43",
+      "https://github.com/remotion-dev/remotion/blob/753fb049b988e44bca962368405091b98b039134/packages/renderer/package.json#L5-L34",
+      "https://github.com/remotion-dev/remotion/blob/753fb049b988e44bca962368405091b98b039134/packages/renderer/src/ensure-browser.ts#L64-L102",
+      "https://github.com/remotion-dev/remotion/blob/753fb049b988e44bca962368405091b98b039134/packages/renderer/src/open-browser.ts#L248-L267"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "NeonClipping",
+    "url": "https://github.com/iamajmeena/neonclipping",
+    "revision": "e9732583995c924378c3e64bcd3567e19e0bfdf2",
+    "kind": "Automatic vertical clipper, possible match",
+    "license": "AGPL-3.0 for the candidate. Review source-sharing duties before hosting modifications.",
+    "decision": "hold",
+    "why": "The post omits a link and several repositories match. This candidate’s installer downloads the changing main branch. Its helper can upgrade yt-dlp daily and use configured browser cookies.",
+    "use": "Medium to high effort after publisher confirmation. Skip the installer, freeze dependencies, disable updates and test only owned local files in isolation with no browser profile or publishing credentials.",
+    "impact": 6,
+    "certainty": 4,
+    "evidence": "The candidate documents vertical crops and captions. Confirm the owner, then measure caption errors and subject framing on one rights-cleared interview.",
+    "sources": [
+      "https://github.com/iamajmeena/neonclipping/blob/e9732583995c924378c3e64bcd3567e19e0bfdf2/README.md#L1-L11",
+      "https://github.com/iamajmeena/neonclipping/blob/e9732583995c924378c3e64bcd3567e19e0bfdf2/install.sh#L6-L46",
+      "https://github.com/iamajmeena/neonclipping/blob/e9732583995c924378c3e64bcd3567e19e0bfdf2/ytdl.py#L8-L37",
+      "https://github.com/iamajmeena/neonclipping/blob/e9732583995c924378c3e64bcd3567e19e0bfdf2/requirements.txt",
+      "https://github.com/iamajmeena/neonclipping/blob/e9732583995c924378c3e64bcd3567e19e0bfdf2/README.md#L280-L282",
+      "https://github.com/iamajmeena/neonclipping/blob/e9732583995c924378c3e64bcd3567e19e0bfdf2/LICENSE"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "FFmpeg",
+    "url": "https://github.com/FFmpeg/FFmpeg",
+    "revision": "n7.1.5",
+    "kind": "Encoder, mixer and media inspector",
+    "license": "Debian build GPL-2.0-or-later. Upstream licensing varies with build options.",
+    "decision": "candidate",
+    "why": "FFmpeg, ffprobe and eight libraries matched signed Debian stable package hashes. The 7.1.5 build accepts network inputs and trails security release 7.1.6. Provenance cannot establish decoder safety.",
+    "use": "Low effort for generated frames and trusted local audio. Restrict input protocols. Apply current security updates to FFmpeg and its libraries and isolate decoding before accepting outside footage.",
+    "impact": 10,
+    "certainty": 9,
+    "evidence": "Three generated test clips passed H.264/AAC encode, probe and full decode in landscape and portrait. Recheck after updates or a format change. See review/late/debian.json and roundtrip.json.",
+    "sources": [
+      "https://github.com/FFmpeg/FFmpeg/blob/n7.1.5/RELEASE",
+      "https://github.com/FFmpeg/FFmpeg/blob/n7.1.5/LICENSE.md#L1-L11",
+      "https://github.com/FFmpeg/FFmpeg/blob/n7.1.5/doc/protocols.texi#L16-L23",
+      "https://deb.debian.org/debian/dists/trixie/InRelease",
+      "https://deb.debian.org/debian-security/dists/trixie-security/InRelease"
+    ]
+  }
+]

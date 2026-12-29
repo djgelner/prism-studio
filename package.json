@@ -1,0 +1,15 @@
+{
+  "name": "prism-film-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local motion studio with four editable scenes and a Codex skill",
+  "type": "module",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djgelner/prism-studio.git"
+  }
+}
