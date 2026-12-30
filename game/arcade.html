@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10121c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';font-src 'self';img-src 'self';media-src 'self';base-uri 'none'">
+<title>Prism Studio · Arcade</title>
+<style>
+@font-face{font-family:Space;src:url('space.woff2')}@font-face{font-family:Anton;src:url('anton.woff2')}
+*{box-sizing:border-box}html{background:#10121c;color:#f9f7ee;font:16px/1.5 system-ui,sans-serif}body{max-width:1230px;margin:auto;padding:0 clamp(18px,4vw,58px)}
+header,footer,section,.actions,.name,.row{display:flex;align-items:center;justify-content:space-between;gap:1rem}a{color:inherit;text-underline-offset:5px}
+header,footer{padding:25px 0;color:#d5d5e2;font:15px Space}header{border-bottom:1px solid #353747}footer{border-top:1px solid #353747;margin-top:45px;color:#b2b3c6;font-size:13px}
+.name{font:18px Space;letter-spacing:-.04em;text-decoration:none;gap:9px;color:white}svg{width:27px;height:25px}
+h1,h2,h3,p{margin:0}h1{font:clamp(66px,9vw,124px)/1.06 Anton;letter-spacing:-.022em;padding:42px 0 32px}h1 em{font-style:normal;color:#b6ffa5}
+main{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,42px)}article{display:flex;flex-direction:column;min-width:0;--accent:#ffcf59}article+article{--accent:#f7a1cd}
+img{aspect-ratio:1.65;width:100%;object-fit:cover;display:block;border-radius:14px}article>a{display:block;border-radius:14px;transition:transform .18s ease}article>a:hover{transform:translateY(-4px)}
+.row{margin-top:23px}h2{font:clamp(32px,4vw,54px)/1 Space;letter-spacing:-.065em}
+.tag{color:var(--accent);font:12px Space;letter-spacing:.09em;text-transform:uppercase}p{color:#c6c7d6;max-width:47ch;margin:15px 0 23px}
+.actions{margin-top:auto;justify-content:flex-start;gap:20px;font:14px Space;flex-wrap:wrap}
+.play{padding:13px 21px;min-width:138px;text-align:center;background:var(--accent);color:#171526;border-radius:99px;text-decoration:none;font-size:16px}
+.play:hover{background:#fff}.actions a+a{color:#c6c7d6}a:focus-visible{outline:3px solid white;outline-offset:5px}
+section{margin-top:54px;padding:26px;gap:36px;border-radius:19px;background:#1b1e2e}video{width:48%;aspect-ratio:16/9;border-radius:9px;background:#111}
+h3{font:clamp(23px,3vw,36px)/1.1 Space;letter-spacing:-.05em}section a{color:#b6ffa5;font:15px Space}
+@media(max-width:730px){main{grid-template-columns:1fr;gap:42px}h1{padding:32px 0 24px;font-size:clamp(42px,12vw,80px)}section{align-items:start;flex-direction:column;gap:18px;padding:18px}video{width:100%}.actions{gap:16px}footer{flex-wrap:wrap;margin-top:32px}header{font-size:13px}.row{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){article>a:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><a class="name" href="https://github.com/djgelner/prism-studio"><svg aria-hidden="true" viewBox="0 0 30 26"><path fill="#b6ffa5" d="M0 26 15 0l4 7L8 26Z"/><path fill="#ffcf59" d="M11 26 20.5 9.5 24 16l-6 10Z"/><path fill="#f7a1cd" d="M21 26l4.5-7.5L30 26Z"/></svg>Prism Studio</a><a href="https://github.com/djgelner/prism-studio">View on GitHub ↗</a></header>
+<h1>Pick a game<em>.</em></h1>
+<main>
+<article><a href="sunwake/" aria-label="Fly Sunwake"><img src="sunwake.jpg" alt="A red seaplane above a tropical lagoon"></a>
+<div class="row"><h2>Sunwake</h2><span class="tag">Air racing</span></div>
+<p>Bank through seven of ten gates. Drag or use the arrow keys to steer. Press P to pause and R to restart.</p>
+<div class="actions"><a class="play" href="sunwake/">Play Sunwake</a><a href="sunwake/index.html" download="Sunwake.html">Download HTML ↓</a></div>
+</article>
+<article><a href="lumen/" aria-label="Play the Lumen puzzle"><img src="lumen.jpg" alt="A small robot among six golden beacons"></a>
+<div class="row"><h2>Lumen</h2><span class="tag">Route puzzle</span></div>
+<p>Six beacons. Just 48 energy. Tap a price to move the bot and light up the whole board before the battery runs out.</p>
+<div class="actions"><a class="play" href="lumen/">Play Lumen</a><a href="lumen/index.html" download="Lumen.html">Download HTML ↓</a></div>
+</article>
+</main>
+<section id="film"><video aria-label="Sunwake automated flight with an instrumental soundtrack and flight effects" playsinline controls preload="none" poster="replay.jpg" src="Sunwake-preview.mp4"></video>
+<div><h3>Turn your flight into a film</h3><p>Watch an automated run. Then fly your own, choose <strong>Save replay</strong> and render the JSON with Prism Studio to get a 24-second movie.</p><a href="https://github.com/djgelner/prism-studio#render-your-flight">See the render command ↗</a></div></section>
+<footer><span>Both games need WebGL 2. Each download plays offline.</span><a href="https://github.com/djgelner/prism-studio/blob/main/THIRD_PARTY.md">Credits and licenses</a></footer>
+</body></html>

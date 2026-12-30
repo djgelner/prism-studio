@@ -2,7 +2,7 @@
   "name": "prism-film-studio",
   "version": "1.0.0",
   "private": true,
-  "description": "A local motion studio with four editable scenes and a Codex skill",
+  "description": "Five short film scenes, two playable 3D games and three project skills for Codex",
   "type": "module",
   "dependencies": {
     "three": "0.188.0"

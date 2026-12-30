@@ -1,0 +1,12 @@
+{
+  "node": {
+    "states": [
+      "IDLE",
+      "WALK",
+      "RUN",
+      "JUMP_START",
+      "JUMP_FALL",
+      "JUMP_LAND"
+    ]
+  }
+}

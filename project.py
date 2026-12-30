@@ -2,7 +2,7 @@
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
 from toolchain import command as media_command
-from studio import ROOT,SCENES,read_recipe
+from studio import ROOT,SCENES,read_recipe,default_audio
 
 STAGES=[('Research and script',1,3),('Picture',4,13),('Audio',14,15),('Edit and deliver',16,20)]
 START={
@@ -26,7 +26,7 @@ def new(slug,scene):
  if recipe:(dest/'brief.json').write_text(json.dumps(recipe,ensure_ascii=False,indent=2)+'\n')
  with (dest/'assets.csv').open('x',newline='') as f:
   w=csv.writer(f);w.writerow(['file','creator or source','license or consent','permitted use','status'])
-  if recipe:w.writerow([f'media/{scene}.wav','OpenAI Sound','Generated for this cut','Score','In template'])
+  if recipe:w.writerow([str(default_audio(recipe).relative_to(ROOT)),'OpenAI Sound','Generated for this cut','Score','In template'])
  whole=[f'# {slug}','',f'Starting point — {scene}','', '## Creative brief','- Audience','- One takeaway','- Frame and running time','- Source checks','- Music or voice','- Delivery','', '## Shot list','| Time and beat | Picture | Words | Sound |','|---|---|---|---|']
  whole.extend(f'| {beat} | | | |' for beat in START[scene])
  whole.extend(['','## Tools by stage','Read [the evidence](../../REVIEW.md) before expanding the workflow. Entries here are a production checklist. No plugins are loaded.'])
@@ -71,7 +71,7 @@ def finish(args):
    print('Checking the four curves and title timing against the renderer',flush=True)
    if bench.geometry()!=(ROOT/'src/bloom-data.js').read_bytes():
     raise ValueError('Computed geometry differs from the reviewed scene data. Check source changes before rendering.')
-  audio=args.wav if args.wav else ROOT/'media'/(scene+'.wav')
+  audio=args.wav if args.wav else default_audio(spec)
   if not audio.is_file() or audio.stat().st_size>32*1024**2:raise ValueError('Use one local PCM16 WAV up to 32 MiB')
   data=audio.read_bytes()
   inspect=json.loads(bench.run('voicebox',data,params=['inspect']))

@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "1 good=0",
+    "1 bad=2"
+  ],
+  "malformedAsset": "FORMAT: assets/data/test.json is not valid JSON"
+}

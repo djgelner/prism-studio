@@ -2,13 +2,15 @@
 
 Two self-contained games share Three.js and a way to test input against the finished file. Sunwake also shares its simulation with a new Prism film scene. The [review](../review/game/README.md) identifies exactly which tools contributed.
 
+[Play Sunwake](https://djgelner.github.io/prism-studio/sunwake/) · [Play Lumen](https://djgelner.github.io/prism-studio/lumen/) · [Download the games or watch the film](https://djgelner.github.io/prism-studio/)
+
 ## Sunwake
 
 ![Sunwake title screen](proof/Sunwake.jpg)
 
 Choose a course and start the plane. Use A and D, the arrow keys, or drag left and right. Steer the yellow line toward green. Clear seven of ten gates. Perfect hits and streaks score more. P pauses, R restarts. A personal best stays in the browser when storage is available.
 
-Choose **Save replay** after a flight. The JSON includes a course, seed and run-length-encoded commands at 60 ticks per second. The 24-second timeline pads the finish with neutral input. The bundled movie uses autopilot. The [recorded browser run](proof/run.json) came from Playwright dragging the plane. Its [rendered result](proof/replay.jpg) independently shows 2,625 points. The film adds different cameras and a fixed mix timed for the first course. The later courses finish earlier and their gate sound timings will differ. Play mode produces its own gate sounds.
+Choose **Save replay** after a flight. The JSON includes a course, seed and run-length-encoded commands at 60 ticks per second. The 24-second timeline pads the finish with neutral input. The bundled movie uses autopilot. The [recorded browser run](proof/run.json) came from Playwright dragging the plane. Its [rendered result](proof/replay.jpg) independently shows 2,625 points. The film switches cameras and picks a mix for your course. Gate sounds mark passing a gate location, whether you hit or missed it. The three built-in WAVs use gate ticks from the same simulation. Play mode produces its own hit and miss sounds. An optional custom WAV overrides the entire mix. For a new 24-second stereo PCM16 score at 48 kHz, run `python3 game/foley.py YOUR_SCORE.wav work/mix-2.wav --stage 2` to add a motor, wind and timed gate sounds.
 
 ## Lumen
 
@@ -44,3 +46,9 @@ Substitute a saved game JSON in the two render commands for your own flight. Use
 ## Production record
 
 The [gate measurements](proof/bake.json), [flight](proof/check.json), [puzzle](proof/lumen.json), [trace parser comparison](proof/trace.json), [master](proof/movie.json) and [screening copy](proof/screening.json) record the tested build. Both games carry embedded licenses. See [third-party terms](../THIRD_PARTY.md) before distributing variants.
+
+## Release files
+
+The [arcade](https://djgelner.github.io/prism-studio/) is a static GitHub Pages site. The [gh-pages branch](https://github.com/djgelner/prism-studio/tree/gh-pages) contains the two standalone games, screening video, license texts, artwork and checksums. It has no analytics or external dependencies. The site is published separately from the source.
+
+To prepare a fresh site from a trusted checkout, obtain the [screening MP4](https://djgelner.github.io/prism-studio/Sunwake-preview.mp4) and run `python3 game/site.py work/arcade PATH_TO_MP4`. The builder verifies the video against the screening report and writes into a new directory. Review the generated files and test both HTML builds before deploying an update. For a replacement movie, regenerate the screening report after verifying the new cut.

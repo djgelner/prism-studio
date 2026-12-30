@@ -1,0 +1,6 @@
+{
+  "checks": [
+    "17 ['MeshRenderer', {'typeName': 'BoxCollider', 'properties': {'isTrigger': True}}]"
+  ],
+  "invalidComponentsRejected": 2
+}

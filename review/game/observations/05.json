@@ -1,0 +1,12 @@
+{
+  "node": {
+    "ecefDistanceMetres": 0,
+    "altitude": 120.00000000017887
+  },
+  "atmosphereWarning": [
+    "npm warn Could not resolve dependency:",
+    "npm warn peer three@\">= 0.168.0 < 0.188.0\" from postprocessing@6.39.6",
+    "npm warn node_modules/postprocessing",
+    "npm warn   peer postprocessing@\">=6.36.7\" from @takram/three-atmosphere@0.19.1"
+  ]
+}

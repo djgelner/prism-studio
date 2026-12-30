@@ -1,0 +1,64 @@
+{
+  "rendererProfiles": [
+    {
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "passIds": [
+        "beauty",
+        "alpha-silhouette",
+        "semantic-id",
+        "depth",
+        "normal",
+        "roughness-material-id"
+      ],
+      "regionIds": [
+        "nose",
+        "wing",
+        "float",
+        "gate"
+      ],
+      "feedbackGroups": [
+        "camera",
+        "silhouette",
+        "face",
+        "clothing",
+        "accessory",
+        "materials",
+        "lighting"
+      ],
+      "path": "/tmp/profile.json"
+    },
+    {
+      "passed": false,
+      "errors": [
+        "camera.far must be greater than camera.near",
+        "regions missing declared required IDs: gate"
+      ],
+      "warnings": [],
+      "passIds": [
+        "beauty",
+        "alpha-silhouette",
+        "semantic-id",
+        "depth",
+        "normal",
+        "roughness-material-id"
+      ],
+      "regionIds": [
+        "nose",
+        "wing",
+        "float"
+      ],
+      "feedbackGroups": [
+        "camera",
+        "silhouette",
+        "face",
+        "clothing",
+        "accessory",
+        "materials",
+        "lighting"
+      ],
+      "path": "/tmp/bad.json"
+    }
+  ]
+}

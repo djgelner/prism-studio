@@ -70,3 +70,30 @@ class GameTests(unittest.TestCase):
             proof.write_text('good')
             review['scope']='runtime'
             with self.assertRaises(ValueError):pack()
+
+    def test_shared_and_individual_evidence(self):
+        from unittest.mock import patch
+        folder=ROOT/'review/game'
+        s,r=[sp.load(folder/(k+'.json')) for k in ['sources','reviews']]
+        original=sp.fingerprints(s,r,ROOT)
+        read=sp.read
+        for target,expected in [('review/game/observations/15.json',[15]),
+                                ('game/proof/bake.json',[6,9,13])]:
+            def alter(base,path,limit):
+                return read(base,path,limit)+(b' ' if path==target else b'')
+            with patch.object(sp,'read',alter):
+                current=sp.fingerprints(s,r,ROOT)
+            self.assertEqual([i for i in original if original[i]!=current[i]],expected)
+
+    def test_course_specific_sound(self):
+        import hashlib
+        import wave
+        proof=sp.load(ROOT/'game/proof/course-audio.json')['results']
+        for i in (1,2,3):
+            recipe={**studio.read_recipe('sunwake'),'stage':i}
+            path=studio.default_audio(recipe)
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),proof[str(i)]['sha256'])
+            self.assertEqual(proof[str(i)]['within_one_frame'],10)
+            with wave.open(str(path)) as f:
+                self.assertEqual((f.getframerate(),f.getnframes(),f.getnchannels(),f.getsampwidth()),
+                                 (48000,48000*24,2,2))

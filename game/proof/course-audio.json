@@ -1,0 +1,59 @@
+{
+  "dry_sha256": "2ea3fd696af8e49e18f3ee0352a55330c3c3bc6824317419571a2ceeef006dfe",
+  "results": {
+    "1": {
+      "sha256": "80def564c59dc84a838396d592d188339cffb688607be52937951036cd8a79ba",
+      "observed_sec": [
+        2.51,
+        4.49,
+        6.51,
+        8.51,
+        10.51,
+        12.49,
+        14.47,
+        16.51,
+        18.49,
+        20.53
+      ],
+      "median_error_sec": 0.01,
+      "max_error_sec": 0.03,
+      "within_one_frame": 10
+    },
+    "2": {
+      "sha256": "2b95436d7167e5173b25cce3ee921e548da3386973a2886e9b51aa15ec031152",
+      "observed_sec": [
+        2.51,
+        4.21,
+        5.93,
+        7.65,
+        9.37,
+        11.07,
+        12.79,
+        14.51,
+        16.23,
+        17.97
+      ],
+      "median_error_sec": 0.0067,
+      "max_error_sec": 0.02,
+      "within_one_frame": 10
+    },
+    "3": {
+      "sha256": "917a7317165bbf4c3501ba1e34a0f2c6c5231213dc5551ad9d8b0a1430e1ba71",
+      "observed_sec": [
+        2.51,
+        3.99,
+        5.55,
+        7.07,
+        8.57,
+        10.11,
+        11.59,
+        13.11,
+        14.63,
+        16.15
+      ],
+      "median_error_sec": 0.01,
+      "max_error_sec": 0.0267,
+      "within_one_frame": 10
+    }
+  }
+}

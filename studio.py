@@ -33,6 +33,12 @@ def read_recipe(name):
     for v,n in zip([obj['title']]+obj['lines'],[8 if scene=='zest' else 26]+([18,6,6,12,12] if scene=='zest' else [56]*5)):
         if type(v)!=str or not 1<=len(v)<=n or not v.strip() or not v.isprintable(): raise ValueError(f'Use 1 to {n} printable characters for this field')
     return obj
+def default_audio(recipe):
+    name=recipe['scene']
+    if name=='sunwake' and recipe['stage']!=1:
+        name+='-'+str(recipe['stage'])
+    return ROOT/'media'/(name+'.wav')
+
 def files():
     out={'/':'<!doctype html><html><body style="margin:0"></body></html>'}
     for directory,files in [('src','*.js'),('media/fonts','*.woff2'),('node_modules/three/build','three.*js')]:
@@ -73,7 +79,7 @@ def render(args, *, soundtrack=None):
         else:
             start=time.time()
             gain=5 if scene=='umbra' and soundtrack is None else 0
-            score=soundtrack or ROOT/'media'/(scene+'.wav')
+            score=soundtrack or default_audio(recipe)
             command=[*media_command('ffmpeg'),'-nostdin','-loglevel','error','-xerror','-protocol_whitelist','pipe','-framerate','24','-f','image2pipe','-c:v','mjpeg','-i','pipe:0','-protocol_whitelist','file','-f','wav','-i',str(score),'-t',str(duration),'-af',f'volume={gain}dB,afade=t=in:d=0.015,afade=t=out:st={duration-.35}:d=0.35,aresample=48000','-c:a','aac','-b:a','192k','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709','-c:v','libx264','-crf','16','-preset','veryfast','-threads','3','-movflags','+faststart',str(tmp)]
             with subprocess.Popen(command,stdin=subprocess.PIPE) as pr:
                 for i in range(duration*24):
