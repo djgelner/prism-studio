@@ -9,6 +9,17 @@ Turn a short brief into an animated MP4 on your own machine. Prism pairs a [Code
   <img src="docs/umbra.jpg" width="48%" alt="The last point of sunlight at a solar eclipse">
 </p>
 
+## Play a game and render the replay
+
+This working branch includes [Prism Game](game/README.md), a [game design skill](.agents/skills/prism-game/SKILL.md), a [review of 20 game repositories](review/game/README.md) and a [repository-to-skill compiler](docs/skillpack.md). The main branch download above may differ. Keep this working copy for the games.
+
+<p align="center">
+  <img src="game/proof/Sunwake.jpg" width="48%" alt="Seaplane navigating a tropical strait">
+  <img src="game/proof/lumen.jpg" width="48%" alt="A robot planning a route to six beacons">
+</p>
+
+After setup, run `python3 game/build.py work/Sunwake.html` and `python3 game/lumen/build.py work/Lumen.html`. Open either HTML file in a WebGL 2 browser. Sunwake can save a flight as a Prism brief for a 24-second film.
+
 ## Use it in another Codex session
 
 Clone the repository or extract the project ZIP, then open the folder containing `studio.py` in Codex. Keep the hidden `.agents` directory. It contains the project skill. Paste this prompt into the session.
@@ -46,6 +57,7 @@ Open `work/first-cut/master.mp4`. The check decodes both tracks and reports form
 
 | Brief | Format | Length | What to try |
 | --- | --- | --- | --- |
+| [sunwake](production/sunwake.json) | Landscape | 24 s | Render an automated seaplane run or [save a flight](game/README.md). |
 | [nightpost](production/nightpost.json) | Landscape | 16 s | Follow an envelope through layered paper scenery. Change the seed to vary the snowfall. |
 | [umbra](production/umbra.json) | Landscape | 16 s | Edit the text around a time-compressed eclipse. |
 | [bloom](production/bloom.json) | Landscape | 16 s | Try 3, 5, 7 or 9 petals. See the [nine-petal brief](production/wild-light.json). |

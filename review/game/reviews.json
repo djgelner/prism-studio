@@ -1,0 +1,380 @@
+[
+  {
+    "number": 1,
+    "capability": "Asset validation",
+    "scope": "probe",
+    "license": "MIT",
+    "interface": "Validate a local JSON asset in a disposable project before browser testing.",
+    "tested": "The asset hook returned 0 for a valid level and 2 for malformed JSON.",
+    "limits": "Only the standalone hook ran. No persistent Claude hooks, agent permissions or project writes.",
+    "impact": 6,
+    "certainty": 6,
+    "evidence": [
+      "review/game/probes/probe-py.sh",
+      "review/game/observations.json"
+    ],
+    "approved": "d3b1efffdcd78dc5f48085606fd432ac5b4bacec168717b67782f5d6bcedf9b8"
+  },
+  {
+    "number": 2,
+    "capability": "WebGL scenes",
+    "scope": "runtime",
+    "license": "MIT",
+    "interface": "Share geometry and cameras across browser play and CLI rendering.",
+    "tested": "Three.js 0.188.0 rendered both games and 576 frames of Sunwake.",
+    "limits": "Existing Prism dependency. WebGL 2 required. Software-rendered checks give no device frame-rate guarantee.",
+    "impact": 10,
+    "certainty": 9,
+    "evidence": [
+      "package-lock.json",
+      "src/flight-world.js",
+      "game/lumen/play.js",
+      "game/proof/check.json",
+      "game/proof/movie.json"
+    ],
+    "approved": "7c27fe744be13d43470859bb5aed495303754b21c28a50fd483d18ea42a2ee76"
+  },
+  {
+    "number": 3,
+    "capability": "React scene authoring",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Create a scene tree offline and extract reusable geometry.",
+    "tested": "Fiber 9.8.2 moved a mesh from x 0 to 7. Its test renderer created the Lumen robot head.",
+    "limits": "Headless React updates only. The game consumes vertex arrays and runs without React.",
+    "impact": 6,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/node/exercises.mjs",
+      "review/game/probes/node/lumen.mjs",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/map.json",
+      "game/lumen/play.js",
+      "game/proof/lumen.json"
+    ],
+    "approved": "fffbc03e410af678fbc7715cbfc7ab819430da509659efce668a727650019b0c"
+  },
+  {
+    "number": 4,
+    "capability": "Rounded geometry",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Generate the Lumen robot shell with a rounded box.",
+    "tested": "Drei 10.7.9 produced a 3 by 2 by 1 box with 3,012 positions. The smaller shell is in the game.",
+    "limits": "Only the RoundedBox helper ran. Avoid remote asset presets and check mesh cost.",
+    "impact": 6,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/node/exercises.mjs",
+      "review/game/probes/node/lumen.mjs",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/map.json",
+      "game/lumen/play.js",
+      "game/proof/lumen.json"
+    ],
+    "approved": "f0f8cbe1e7cd7a94936bd19028747602a7b3a66108f4fb34f1280d8812f69b3a"
+  },
+  {
+    "number": 5,
+    "capability": "Local map coordinates",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Convert seven synthetic WGS84 points into a local playfield in metres.",
+    "tested": "Geospatial 0.9.1 round-tripped 120 m altitude within a micrometre. Lumen uses its local frame.",
+    "limits": "Atmosphere 0.19.1 stayed off. Its postprocessing 6.39.6 peer requires Three below 0.188. Sunwake uses an original shader.",
+    "impact": 7,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/node/exercises.mjs",
+      "review/game/probes/node/lumen.mjs",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/map.json",
+      "game/lumen/play.js",
+      "game/proof/lumen.json"
+    ],
+    "approved": "cc0b31c13493e804124549988bede17d33f172b735105fbe60a4c8c9bc6fb771"
+  },
+  {
+    "number": 6,
+    "capability": "Rigid body animation",
+    "scope": "build",
+    "license": "Apache-2.0",
+    "interface": "Bake reusable shard positions and rotations at 30 Hz.",
+    "tested": "Rapier 3D compat 0.21.0 simulated 20 pieces against a plane for 61 samples. First near-surface sample at 0.30 s, then rebound.",
+    "limits": "Static surface approximates water. No fluid simulation or general-purpose physics in the player.",
+    "impact": 9,
+    "certainty": 8,
+    "evidence": [
+      "game/bake/bake.mjs",
+      "game/bake/package-lock.json",
+      "game/proof/bake.json",
+      "src/flight-data.js"
+    ],
+    "approved": "cff87c26af278047dd9916a8a4a1bdae3fd3bcd5cff4e36339ea3bc25c52e6f8"
+  },
+  {
+    "number": 7,
+    "capability": "Character animation states",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Resolve ground, movement and jump flags into animation labels.",
+    "tested": "Ecctrl 2.0.2 matched six fixture states. Lumen uses a 64-entry lookup for idle, running and landing.",
+    "limits": "Resolver only. Lumen has its own path follower. A full third-person physics controller remains untested.",
+    "impact": 6,
+    "certainty": 6,
+    "evidence": [
+      "review/game/probes/node/exercises.mjs",
+      "review/game/probes/node/lumen.mjs",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/map.json",
+      "game/lumen/play.js",
+      "game/proof/lumen.json"
+    ],
+    "approved": "c5b597b1af2de065a97536eb60b5a27ba7bfe222204ec537709aa2ab8c3ab809"
+  },
+  {
+    "number": 8,
+    "capability": "Navigation around walls",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Bake every path between a set of reachable points.",
+    "tested": "Recast Navigation 0.44.0 detoured around a wall. All 42 directed routes passed sampled obstacle checks. Three of 720 visiting orders win.",
+    "limits": "Static map. Rebuild the navigation data when moving walls or stations. No live enemy pursuit.",
+    "impact": 9,
+    "certainty": 8,
+    "evidence": [
+      "review/game/probes/node/exercises.mjs",
+      "review/game/probes/node/lumen.mjs",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/map.json",
+      "game/lumen/play.js",
+      "game/proof/lumen.json",
+      "game/sim.test.mjs"
+    ],
+    "approved": "7e1f158f997770ad818e9e8144c42ab29c003a33200ee27423aa3038258c2d45"
+  },
+  {
+    "number": 9,
+    "capability": "Boolean mesh cuts",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Subtract a cylinder from a solid gate blank.",
+    "tested": "three-bvh-csg 0.0.19 left the centre open, intersected the rim and missed outside. Both engines read 540 triangles.",
+    "limits": "This geometry passed. Test each new cut for broken edges. No runtime demolition.",
+    "impact": 8,
+    "certainty": 8,
+    "evidence": [
+      "game/bake/bake.mjs",
+      "game/bake/package-lock.json",
+      "game/proof/bake.json",
+      "game/Gate.glb",
+      "review/game/observations.json"
+    ],
+    "approved": "f6aec6809bdcc574e61454416b3c8fc96262b9512278f3dcc7efc6c3bdc2e82e"
+  },
+  {
+    "number": 10,
+    "capability": "Render profile checks",
+    "scope": "probe",
+    "license": "Apache-2.0",
+    "interface": "Validate a planned browser render profile and its required regions.",
+    "tested": "The v2 validator accepted the Sunwake camera profile and rejected a missing gate region and an invalid far plane.",
+    "limits": "Schema validation only. No photo reconstruction, model calls or production of the six passes.",
+    "impact": 6,
+    "certainty": 5,
+    "evidence": [
+      "review/game/probes/profile.json",
+      "review/game/probes/check-profile.sh",
+      "review/game/observations.json"
+    ],
+    "approved": "47d35f43032d57e7101af36928bb6333740eb5124a377dcf9fae6389edfc77dd"
+  },
+  {
+    "number": 11,
+    "capability": "Mesh interchange",
+    "scope": "probe",
+    "license": "MIT",
+    "interface": "Export and read the baked gate geometry as binary PLY.",
+    "tested": "TRELLIS.2 mesh utilities round-tripped 589 vertices and 540 faces. Independently unpacked and compared every coordinate and index.",
+    "limits": "No image-to-3D inference. Upstream requires an NVIDIA GPU with at least 24 GB, unavailable here. Recheck model terms.",
+    "impact": 7,
+    "certainty": 4,
+    "evidence": [
+      "review/game/probes/pyslice.py",
+      "review/game/probes/probe-py.sh",
+      "review/game/observations.json",
+      "game/Gate.ply"
+    ],
+    "approved": "9b3b5f4779675dd540dd88b914fa1b265b93e7f6c5ba2b94fcc4d89b3e34dd82"
+  },
+  {
+    "number": 12,
+    "capability": "Bone ordering",
+    "scope": "probe",
+    "license": "MIT",
+    "interface": "Group named bones and recover a fallback name for an unknown part.",
+    "tested": "UniRig Order sorted a synthetic hierarchy into root, engine and prop. The missing part received a fallback name.",
+    "limits": "No automatic rigging, skinning or checkpoint loading. Generation calls for a CUDA GPU with at least 8 GB.",
+    "impact": 7,
+    "certainty": 3,
+    "evidence": [
+      "review/game/probes/pyslice.py",
+      "review/game/probes/probe-py.sh",
+      "review/game/observations.json"
+    ],
+    "approved": "c445fe958017aa222c46d8a5d77ea330a7c79b7b9744cf3f92186a78fe4e3581"
+  },
+  {
+    "number": 13,
+    "capability": "Compact GLB export",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Share identical vertex attributes, write an indexed GLB and read it back.",
+    "tested": "glTF Transform core 4.5.1 wrote a gate of 18,348 bytes versus 39,696 unindexed. Positions and normals matched exactly after expansion.",
+    "limits": "The 53.78 percent saving came from explicit indexing in this asset. No general compression ratio is implied.",
+    "impact": 9,
+    "certainty": 9,
+    "evidence": [
+      "game/bake/bake.mjs",
+      "game/bake/package-lock.json",
+      "game/proof/bake.json",
+      "game/Gate.glb"
+    ],
+    "approved": "4ff5457da2c12ae678b49ec8e6091d3ff8a90dca444eaeda92ca25844a83672f"
+  },
+  {
+    "number": 14,
+    "capability": "Particle bursts",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Sample a deterministic particle effect into playback frames.",
+    "tested": "three.quarks 0.18.0 peaked at 29 particles then expired. Lumen plays a separate baked 26-particle burst on arrival.",
+    "limits": "Fixed effect. No runtime emitter, external presets or textures.",
+    "impact": 8,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/node/exercises.mjs",
+      "review/game/probes/node/lumen.mjs",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/map.json",
+      "game/lumen/play.js",
+      "game/proof/lumen.json"
+    ],
+    "approved": "cfc41aedf0ddb3c541ad9dbd54d20fb783c5c2b350461b335eed34edc8929480"
+  },
+  {
+    "number": 15,
+    "capability": "Offline sound effects",
+    "scope": "build",
+    "license": "MIT",
+    "interface": "Render pink noise and shape a short mechanical switch effect.",
+    "tested": "Tone.js 15.1.22 rendered 11,025 samples with silent margins. Lumen uses a 4,410-sample effect.",
+    "limits": "Nonmusical sound only. Sunwake music came from Sound. Fresh noise samples may differ.",
+    "impact": 6,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/tone.py",
+      "review/game/probes/sound.py",
+      "review/game/probes/node/package-lock.json",
+      "review/game/observations.json",
+      "game/lumen/switch.wav"
+    ],
+    "approved": "215d0dda6738e7c6c0bcbc177271bff77ed9f9d9afc60e2df2b02ffe5ae92d28"
+  },
+  {
+    "number": 16,
+    "capability": "Blender geometry audit",
+    "scope": "probe",
+    "license": "GPL-3.0",
+    "interface": "Read the gate in a clean Blender process and measure its bounds.",
+    "tested": "The extracted Blender MCP bounds helper on Blender 4.3.2 measured 7.12 by 0.46 by 7.12 with 540 faces.",
+    "limits": "No add-on installation, socket or remote Python. The GPL helper stays outside the distributed source.",
+    "impact": 8,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/stage.py",
+      "review/game/probes/bounds.py",
+      "review/game/observations.json",
+      "game/Gate.glb"
+    ],
+    "approved": "d63c729656ea5dbec4f1e0f5c39512f27ae90459d9936a8bd5af4372753b2e2a"
+  },
+  {
+    "number": 17,
+    "capability": "Unity component requests",
+    "scope": "probe",
+    "license": "MIT",
+    "interface": "Check the component list before an editor request.",
+    "tested": "Unity MCP normalized MeshRenderer and a BoxCollider with trigger properties. It rejected two malformed requests.",
+    "limits": "Only request normalization ran. Unity Editor was unavailable. No bridge, scene write or Unity build.",
+    "impact": 5,
+    "certainty": 3,
+    "evidence": [
+      "review/game/probes/pyslice.py",
+      "review/game/probes/probe-py.sh",
+      "review/game/observations.json"
+    ],
+    "approved": "85701ef0c613cf453a7f62d369d80c4a14d0baa448cc50a0d3ee07789ccc7f87"
+  },
+  {
+    "number": 18,
+    "capability": "Godot scene handoff",
+    "scope": "probe",
+    "license": "MIT",
+    "interface": "Form a cylinder subtraction request and independently check GLB import.",
+    "tested": "Godot AI emitted the expected command to a stub. Native Godot 4.6.3 separately loaded 540 triangles at 7.12 by 7.12 by 0.46.",
+    "limits": "The importer is real. The plugin transport was simulated. No editor connection or plugin execution.",
+    "impact": 8,
+    "certainty": 6,
+    "evidence": [
+      "review/game/probes/pyslice.py",
+      "review/game/probes/probe-py.sh",
+      "review/game/observations.json",
+      "review/game/probes/check.gd",
+      "game/Gate.glb"
+    ],
+    "approved": "9170dd00bae63965d986dd080c24aac9b25ea62ce83075aed617f17776cbc13f"
+  },
+  {
+    "number": 19,
+    "capability": "Trace analysis",
+    "scope": "probe",
+    "license": "BSD-3-Clause",
+    "interface": "Parse a sanitized browser trace in small batches and compare every field.",
+    "tested": "The Chrome DevTools MCP parser matched all 2,824 events at 13 per batch and rejected a truncated document.",
+    "limits": "Parser only. No MCP server, personal profile or live remote debugging session. No performance benchmark.",
+    "impact": 7,
+    "certainty": 7,
+    "evidence": [
+      "review/game/probes/test-trace.mjs",
+      "game/check.py",
+      "game/proof/trace.json"
+    ],
+    "approved": "eb0f7705567350cebfc2da3ce0779f178b30dbba7fbadaa4065d62f18bd13b64"
+  },
+  {
+    "number": 20,
+    "capability": "Playable acceptance tests",
+    "scope": "test",
+    "license": "Apache-2.0",
+    "interface": "Drive the standalone HTML with a controlled clock and inspect downloads and results.",
+    "tested": "Playwright 1.62.0 drove a 2,625 point flight and its replay, two puzzle wins and a loss. No external page requests or JS exceptions.",
+    "limits": "Existing Prism dependency. Chromium used an intercepted local page. No actual mobile device or human playtest.",
+    "impact": 10,
+    "certainty": 9,
+    "evidence": [
+      "game/check.py",
+      "game/lumen/check.py",
+      "game/proof/check.json",
+      "game/proof/lumen.json",
+      "requirements.txt"
+    ],
+    "approved": "ba62a2c9ca584e8bcb8aac054381af6c1159aa0f7a1b814bf1ae05a3613f1de5"
+  }
+]

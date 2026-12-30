@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline' data:;font-src data:;media-src data:;connect-src 'none'">
+<title>Lumen • Night shift</title>
+<style>
+@font-face{font-family:Space;src:url(data:font/woff2;base64,@FONT@)}
+@font-face{font-family:Tall;src:url(data:font/woff2;base64,@TITLE@)}
+*{box-sizing:border-box}
+body{height:100vh;margin:0;background:radial-gradient(ellipse at 68% 41%,#533775,#191332 67%,#120f28);font:700 15px Space;color:#ffecd7;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+main{position:absolute;left:5vw;top:50%;transform:translateY(-50%);width:24vw;max-width:330px}
+h1{font:400 clamp(56px,7.9vw,122px)/1.15 Tall;letter-spacing:.018em;margin:10px 0}
+small{color:#ff8baa;font-size:11px;letter-spacing:.21em;text-transform:uppercase}
+p{line-height:1.45;max-width:270px;color:#ede0fb;margin:12px 0 24px}
+.readout{display:flex;align-items:baseline;gap:9px}strong{font-size:40px;color:#a5ffe2}.readout span{font-size:14px}
+meter{width:95%;height:13px;appearance:none;display:block;margin:0 0 12px;background:transparent}
+meter::-webkit-meter-bar{background:#4e4068;border:0;height:6px}
+meter::-webkit-meter-optimum-value{background:#8fffdc}
+#count{color:#ffda6c}
+button{cursor:pointer;font:inherit;color:inherit;border:1px solid #c1a7fa70;background:#221949;padding:12px 20px;border-radius:22px}
+button:hover,button:focus-visible{border-color:#ffedb8;color:white;box-shadow:0 0 20px #ee93ff60}
+button[data-n]{position:absolute;transform:translate(-50%,-50%);padding:0;min-width:49px;height:32px;border-radius:10px;color:#211532;background:#ffd765;border-color:#fff39b;box-shadow:0 3px #bd606d,0 0 19px #ffb52f53;font-size:14px}
+button[data-n]:hover{background:white}button[data-n].dim{background:#ffa5b0;border-color:#ffb599}
+#reset{margin-top:30px}#mute{position:absolute;right:3vw;top:4vh;font-size:12px;padding:9px 16px}
+#msg{position:fixed;bottom:4vh;left:64%;transform:translateX(-50%);text-align:center;white-space:nowrap;padding:8px 17px;border-radius:36px;background:#110b2ab5;font-size:14px}
+#msg.win{color:#1a1331;background:#acffe0;font-size:20px}#msg.loss{background:#ffadbc;color:#26122b;font-size:19px}
+@media(max-aspect-ratio:1/1){main{top:4vh;left:6%;width:88%;max-width:none;transform:none}h1{font-size:clamp(40px,7vh,66px);margin:4px 0}p{font-size:14px;margin:4px 0 8px;max-width:94%}.readout{position:absolute;right:0;top:18px}strong{font-size:28px}#count{position:absolute;right:0;top:54px}meter{display:none}small{font-size:9px}#reset,#mute{position:fixed;top:auto;bottom:3vh;margin:0;padding:9px 15px}#reset{left:5vw}#msg{left:50%;bottom:11vh;font-size:13px}}
+</style>
+<script type="importmap">@IMPORT@</script></head>
+<body><canvas id="yard"></canvas>
+<main><small>Night shift &nbsp; / &nbsp; 01</small><h1>LUMEN</h1>
+<p>Light all six beacons before your battery runs out. Tap a price to send your bot.</p>
+<div class="readout"><strong id="power">48</strong><span>/ 48 energy</span></div><meter min="0" max="48" value="48"></meter>
+<div id="count">0 / 6 online</div>
+<button id="reset">↻ &nbsp; Restart</button></main>
+<button id="mute" aria-pressed="true">Sound on</button>
+<div id="pads"></div><div id="msg" aria-live="polite">Preparing the yard…</div>
+<audio id="sfx" preload="auto" src="data:audio/wav;base64,@FX@"></audio>
+<pre hidden>@CREDITS@</pre>
+<script type="module">
+import * as T from 'three'
+const data=@MAP@;
+@PLAY@
+</script></body></html>

@@ -1,0 +1,10 @@
+{
+ "schemaVersion":"render-profile.v2","kind":"threejs-render-profile","authority":"browser-threejs",
+ "renderer":{"backend":"WebGLRenderer","colorManagementEnabled":true,"workingColorSpace":"Linear-sRGB","outputColorSpace":"SRGBColorSpace","toneMapping":"NoToneMapping","toneMappingExposure":1,"viewport":[1280,720],"devicePixelRatio":1,"antialias":true},
+ "camera":{"projection":"perspective","position":[0,6.19,9.08],"target":[0,3.43,-6.6],"near":0.12,"far":480,"fovDegrees":51},
+ "environment":{"kind":"none","source":"","intensity":0},"background":{"kind":"scene"},
+ "passes":[{"id":"beauty","required":true,"colorSpace":"SRGBColorSpace"},{"id":"alpha-silhouette","required":true,"colorSpace":"NoColorSpace"},{"id":"semantic-id","required":true,"colorSpace":"NoColorSpace"},{"id":"depth","required":true,"colorSpace":"NoColorSpace"},{"id":"normal","required":true,"colorSpace":"NoColorSpace"},{"id":"roughness-material-id","required":true,"colorSpace":"NoColorSpace"}],
+ "regions":[{"id":"nose"},{"id":"wing"},{"id":"float"},{"id":"gate"}],
+ "extensions":{"requiredSemanticRegions":["nose","wing","float","gate"]},
+ "feedbackGroups":[{"id":"camera","order":1},{"id":"silhouette","order":2},{"id":"face","order":3},{"id":"clothing","order":4},{"id":"accessory","order":5},{"id":"materials","order":6},{"id":"lighting","order":7}]
+}

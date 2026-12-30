@@ -5,14 +5,27 @@ from toolchain import command as media_command
 from urllib.parse import urlsplit
 from tempfile import TemporaryDirectory
 ROOT=Path(__file__).resolve().parent
-SCENES={'umbra':(16,5),'nightpost':(16,1),'zest':(12,5),'bloom':(16,2)}
+SCENES={'umbra':(16,5),'nightpost':(16,1),'zest':(12,5),'bloom':(16,2),'sunwake':(24,1)}
 def read_recipe(name):
     p=ROOT/'production'/f'{name}.json' if name in SCENES else Path(name)
-    if p.stat().st_size>8192: raise ValueError('Brief exceeds 8 KiB')
+    if p.stat().st_size>32768: raise ValueError('Brief exceeds 32 KiB')
     obj=json.loads(p.read_text())
-    if type(obj)!=dict or set(obj)!=({'scene','title','accent','seed','lines'}|({'petals'} if obj.get('scene')=='bloom' else set())): raise ValueError('Use exactly the fields of a production brief')
+    if type(obj)!=dict or type(obj.get('scene'))!=str:raise ValueError('Missing scene')
     scene=obj['scene']
+    fields={'scene','title','accent','seed','lines'}
+    if scene=='sunwake':
+        fields.add('stage')
+        if type(obj.get('stage'))!=int or obj['stage'] not in (1,2,3): raise ValueError('Bad course')
+        if 'tape' in obj:
+            fields.add('tape')
+            runs=obj['tape']
+            if type(runs)!=list or not 1<=len(runs)<=1440: raise ValueError('Invalid flight length')
+            if any(type(pair)!=list or len(pair)!=2 or any(type(x)!=int for x in pair) or not 1<=pair[0]<=1440 or abs(pair[1])>100 for pair in runs):raise ValueError('Invalid steering commands')
+            if sum(pair[0] for pair in runs)!=1440: raise ValueError('Expected 1440 flight ticks')
+    if scene=='bloom':fields.add('petals')
+    if set(obj)!=fields: raise ValueError('Use exactly the fields of a production brief')
     if type(scene)!=str or scene not in SCENES: raise ValueError('Unknown scene')
+    if scene!='sunwake' and p.stat().st_size>8192:raise ValueError('Brief exceeds 8 KiB')
     if scene=='bloom' and (type(obj['petals'])!=int or obj['petals'] not in (3,5,7,9)): raise ValueError('Choose 3, 5, 7 or 9 petals')
     if type(obj['lines'])!=list or len(obj['lines'])!=SCENES[scene][1]: raise ValueError('Keep the original number of lines')
     if type(obj['seed'])!=int or not 0<=obj['seed']<=999999: raise ValueError('Seed must be an integer from 0 to 999999')
@@ -73,7 +86,7 @@ def render(args, *, soundtrack=None):
         print(dest,hashlib.sha256(dest.read_bytes()).hexdigest())
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('brief',help='umbra, nightpost, zest, bloom or custom JSON path')
+    parser.add_argument('brief',help='umbra, nightpost, zest, bloom, sunwake or custom JSON path')
     parser.add_argument('-o','--output')
     parser.add_argument('--still',type=float,metavar='SECOND')
     parser.add_argument('--size',type=int,choices=(360,540,720,1080),default=1080,help='Short side in pixels')

@@ -1,0 +1,16 @@
+{
+  "bytesBefore": 39696,
+  "bytesAfter": 18348,
+  "percentSaved": 53.78,
+  "triangles": 540,
+  "vertices": 589,
+  "exactGLBRoundtrip": true,
+  "centerClear": true,
+  "rimHit": true,
+  "shards": 20,
+  "poses": 61,
+  "firstImpactSec": 0.3,
+  "minY": 0.08984573185443878,
+  "glb": "6b47f8533c81806eda038429aebaf615eda488141bff84c13e50f06f56287eb1",
+  "js": "f452bca8f55d2f5f27a693098a286daaa37d31ba9a034fe4df24f3afa215b186"
+}

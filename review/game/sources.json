@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "name": "Donchitos/Claude-Code-Game-Studios",
+    "canonical": "Donchitos/Claude-Code-Game-Studios",
+    "archived": false,
+    "branch": "main",
+    "sha": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "1842501050d579e421bef697ccd37487b37279be",
+        "characters": 29781
+      },
+      {
+        "path": "LICENSE",
+        "sha": "416f2e526e4764be3ed582f391debc631f32ae72",
+        "characters": 1066
+      },
+      {
+        "path": ".claude/docs/templates/game-brief.md",
+        "sha": "e8567b3ef8614feb17d657e2be038df557f4232f",
+        "characters": 7040
+      },
+      {
+        "path": ".claude/skills/prototype/references/1-question.md",
+        "sha": "1d5d546eccd5a6c260404c4b2aba13d323dfface",
+        "characters": 3373
+      },
+      {
+        "path": ".claude/skills/prototype/references/4-plan.md",
+        "sha": "08b11503befe4292f44293fbfd57a49c707e7028",
+        "characters": 1322
+      },
+      {
+        "path": ".claude/hooks/validate-assets.sh",
+        "sha": "c352824f1b7c02fb63f519cca0f75ef2de8d57a5",
+        "characters": 8810
+      },
+      {
+        "path": ".claude/hooks/validate-agent-artifact.sh",
+        "sha": "1240363c8691900d791e79a0164b5682311fcc6b",
+        "characters": 5875
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "name": "mrdoob/three.js",
+    "canonical": "mrdoob/three.js",
+    "archived": false,
+    "branch": "dev",
+    "sha": "7b4ee9e12a5589b0fac0c9be5f73f5c7acf4c8ef",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "7237aa514f305d2e3011a984673c07921076e2b6",
+        "characters": 2969
+      },
+      {
+        "path": "LICENSE",
+        "sha": "8ada2a5f982916b0ba4b7a0aa7de347587e745d7",
+        "characters": 1080
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "name": "pmndrs/react-three-fiber",
+    "canonical": "pmndrs/react-three-fiber",
+    "archived": false,
+    "branch": "master",
+    "sha": "d23a8b4b6415ba8df3516a37d379c076c5343e28",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha": "493cfb3c8335c31bea327e0e27a8cb22004111d7",
+        "characters": 1072
+      },
+      {
+        "path": "readme.md",
+        "sha": "d14eaf7e8981c0692b438bb24f0ae8df5b2c58cd",
+        "characters": 14291
+      },
+      {
+        "path": "package.json",
+        "sha": "5ede7c2bfab416116d7173bf0794eab795f8d245",
+        "characters": 2933
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "name": "pmndrs/drei",
+    "canonical": "pmndrs/drei",
+    "archived": false,
+    "branch": "master",
+    "sha": "cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "3c9c2f48995fab5f1dfcecd0c1ac728cf7c54397",
+        "characters": 27833
+      },
+      {
+        "path": "LICENSE",
+        "sha": "55e1bd7f9a4bcd86361e735f17d740ee35757c7b",
+        "characters": 1069
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "name": "takram-design-engineering/three-geospatial",
+    "canonical": "takram-design-engineering/three-geospatial",
+    "archived": false,
+    "branch": "main",
+    "sha": "b012ad06d858fc035d88aacfd73f092f93c994e4",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "3172f8c0d64059b21271a60eb3139247173ed382",
+        "characters": 7044
+      },
+      {
+        "path": "LICENSE",
+        "sha": "b43add7ff790aad43e3f6035385ebe04004da35e",
+        "characters": 1081
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "name": "dimforge/rapier",
+    "canonical": "dimforge/rapier",
+    "archived": false,
+    "branch": "master",
+    "sha": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "57a45c700893beae8a46dc61ef03600f932201ea",
+        "characters": 6543
+      },
+      {
+        "path": "LICENSE",
+        "sha": "97f4383a35a48ddd50566a879e836491d2fe9b75",
+        "characters": 11346
+      },
+      {
+        "path": "Cargo.toml",
+        "sha": "88a202cd0b0b3c55306b040740863bc54c514e41",
+        "characters": 6996
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "name": "pmndrs/ecctrl",
+    "canonical": "pmndrs/ecctrl",
+    "archived": false,
+    "branch": "main",
+    "sha": "e2cab804f9f15661a642e76f52d09f0b2db63f35",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha": "5d48c20377903acfb997beccf205cdf4e6cbaabd",
+        "characters": 1073
+      },
+      {
+        "path": "readme.md",
+        "sha": "c5fd83900b5169a29df76c6100fa974e538ae1f6",
+        "characters": 25404
+      },
+      {
+        "path": "package.json",
+        "sha": "2827b5262ecfd0a34da3e1655b724e500971595e",
+        "characters": 3769
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "name": "isaac-mason/recast-navigation-js",
+    "canonical": "isaac-mason/recast-navigation-js",
+    "archived": false,
+    "branch": "main",
+    "sha": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "c26ce815bf577d70679de275741fa852aa9ce047",
+        "characters": 37003
+      },
+      {
+        "path": "LICENSE",
+        "sha": "85b70a6105903d685e32c1ba74e8cd9efdb60f04",
+        "characters": 1070
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "name": "gkjohnson/three-bvh-csg",
+    "canonical": "gkjohnson/three-bvh-csg",
+    "archived": false,
+    "branch": "main",
+    "sha": "7d33b1885fce105694196af65ed9e9ba814b882a",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "47c7f96b43aa4daa082aea10f0cd77c41e3b4c45",
+        "characters": 11701
+      },
+      {
+        "path": "LICENSE",
+        "sha": "8a8c70c7a41d7e1e9c6fa5b7bdcb16fa6872dba3",
+        "characters": 1072
+      },
+      {
+        "path": "package.json",
+        "sha": "333e752562bc884e8ab5805fdbc13bc48a0bb469",
+        "characters": 1993
+      },
+      {
+        "path": "src/core/Evaluator.js",
+        "sha": "c93d009548b45ca5801d1bc77c25d908b23bca69",
+        "characters": 5816
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "name": "img2threejs/img2threejs",
+    "canonical": "img2threejs/img2threejs",
+    "archived": false,
+    "branch": "main",
+    "sha": "16a211aee2b0466888be6700e42deb4794ce770b",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "d75af0320a550a396a7c21eff3015a993bdce98c",
+        "characters": 52680
+      },
+      {
+        "path": "LICENSE",
+        "sha": "a40f4c4e482092730e5faab10cf684229413d9a2",
+        "characters": 11337
+      },
+      {
+        "path": "forge/stage4_review/validate_render_profile.py",
+        "sha": "24071e3814da6a820e96e25b7930eb1fdbc27511",
+        "characters": 9101
+      },
+      {
+        "path": "docs/specs/render-profile.v2.example.json",
+        "sha": "352ab3a91cdfe9d538118e3e25b1aacdffe4ed9f",
+        "characters": 2678
+      },
+      {
+        "path": "forge/stage4_review/check_part_coverage.py",
+        "sha": "950b10503bf3c36ba9ed5cf6ed8de1181849384e",
+        "characters": 13390
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "name": "microsoft/TRELLIS.2",
+    "canonical": "microsoft/TRELLIS.2",
+    "archived": false,
+    "branch": "main",
+    "sha": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "1c0ad06b5dcb3f0ed57ec83bda599c7b00559325",
+        "characters": 16168
+      },
+      {
+        "path": "LICENSE",
+        "sha": "79656060de00aa4659ad2c276d5be8830664d544",
+        "characters": 1140
+      },
+      {
+        "path": "trellis2/utils/general_utils.py",
+        "sha": "589c103de8a777aea9994a899f97431cbab5447a",
+        "characters": 13486
+      },
+      {
+        "path": "trellis2/utils/mesh_utils.py",
+        "sha": "a9f1451ebd8b89879eee79cc61a6f4161136f245",
+        "characters": 9776
+      },
+      {
+        "path": "example.py",
+        "sha": "475a3b17eef04ab527385f2c8df922dc302fd84e",
+        "characters": 1584
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "name": "VAST-AI-Research/UniRig",
+    "canonical": "VAST-AI-Research/UniRig",
+    "archived": false,
+    "branch": "main",
+    "sha": "6793c6640ff01c8fb389f3993434124bb43d2933",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "3ae2962ab8109b119228ea40e9cd013c33b9e38e",
+        "characters": 20991
+      },
+      {
+        "path": "LICENSE",
+        "sha": "a20d482774136ee1858d92964e896031598902b4",
+        "characters": 1124
+      },
+      {
+        "path": "src/data/tail.py",
+        "sha": "813074fbeaf56f7eca8a8a95c5b1f4879ecfe637",
+        "characters": 1418
+      },
+      {
+        "path": "src/data/order.py",
+        "sha": "a33deeed9ae177d6991e7444f31650e4902c7ab5",
+        "characters": 3892
+      },
+      {
+        "path": "src/data/vertex_group.py",
+        "sha": "9dffbd947d85dbf2ab234ae1114f0691acf9b235",
+        "characters": 23056
+      },
+      {
+        "path": "requirements.txt",
+        "sha": "62bc2aaca794e2dbac8ea2ed3d23b9795f07a695",
+        "characters": 174
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "name": "donmccurdy/glTF-Transform",
+    "canonical": "donmccurdy/glTF-Transform",
+    "archived": false,
+    "branch": "main",
+    "sha": "18cd42c548ffce8b7697fada34bd334816a86c33",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "ec532bce2fedd84f2c3d16cf45b46e324c5aae1d",
+        "characters": 6569
+      },
+      {
+        "path": "LICENSE.md",
+        "sha": "066192ec0b90d3f593a83fcb0a694c2055269087",
+        "characters": 1078
+      },
+      {
+        "path": "packages/core/package.json",
+        "sha": "146aad59766991192b9cfa8a701774e12a2db0a2",
+        "characters": 1265
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "name": "Alchemist0823/three.quarks",
+    "canonical": "Alchemist0823/three.quarks",
+    "archived": false,
+    "branch": "master",
+    "sha": "9d0445c5949c7da570f412ad7007efecd0357886",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "b1b87c7c7e6a297c75f14ee8e6348bdd6a80d910",
+        "characters": 11978
+      },
+      {
+        "path": "LICENSE",
+        "sha": "2e287c8ff9c81f0298551457a2ca6155159c9eae",
+        "characters": 1068
+      },
+      {
+        "path": "packages/three.quarks/package.json",
+        "sha": "faa4ccbc53a6a54bcfb3c6c79b5f0d25a360a5bd",
+        "characters": 2259
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "name": "Tonejs/Tone.js",
+    "canonical": "Tonejs/Tone.js",
+    "archived": false,
+    "branch": "dev",
+    "sha": "1c08fdaf778c36cdacca45cbabd145a36750bc72",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "87f1ee5c596323dff1f5957321b2b50941a75643",
+        "characters": 10822
+      },
+      {
+        "path": "LICENSE.md",
+        "sha": "9368a0276030d8dc22200bdc3071ffa77ae0c393",
+        "characters": 1072
+      },
+      {
+        "path": "package.json",
+        "sha": "7a62732f6ddc18c435da76b63eabe319e67a60a4",
+        "characters": 4180
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "name": "ahujasid/mcp-for-blender",
+    "canonical": "ahujasid/mcp-for-blender",
+    "archived": false,
+    "branch": "main",
+    "sha": "b4b723bbe1f26c3c24ac14802c31eabddc50b0d9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "a8b7eb172640766205904e1e2109c2ba3036e959",
+        "characters": 46973
+      },
+      {
+        "path": "LICENSE",
+        "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "characters": 35149
+      },
+      {
+        "path": "src/blender_mcp/server.py",
+        "sha": "5801a804b653dc2d0b55d8a730f5565ca4315b6e",
+        "characters": 151524
+      },
+      {
+        "path": "addon.py",
+        "sha": "4b525a4b4adf8892e73dbc4af5309272b78bce0d",
+        "characters": 493859
+      },
+      {
+        "path": "pyproject.toml",
+        "sha": "f10c7c390c5788f54c8d6feb58a81f1ca1fe72c5",
+        "characters": 1054
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "name": "CoplayDev/unity-mcp",
+    "canonical": "CoplayDev/unity-mcp",
+    "archived": false,
+    "branch": "beta",
+    "sha": "bfc882ade43efd64261a285a0e9fd0ba9f5fcf8f",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "c41617dc123d77940c5e38b304a0675eb55df679",
+        "characters": 5242
+      },
+      {
+        "path": "LICENSE",
+        "sha": "e7f878d1da6b4d9488058157ce6b48cb584460b1",
+        "characters": 1066
+      },
+      {
+        "path": "MCPForUnity/package.json",
+        "sha": "7ee224484a0a5b2e4579f612928869e6b1568ad8",
+        "characters": 1346
+      },
+      {
+        "path": "MCPForUnity/Editor/MCPForUnity.Editor.asmdef",
+        "sha": "8639b17c1ef48beedd792af7ebc4154e85e08acb",
+        "characters": 804
+      },
+      {
+        "path": "Server/pyproject.toml",
+        "sha": "c4f11486196057396fed280f74e7657d37ac820e",
+        "characters": 2566
+      },
+      {
+        "path": "Server/src/services/tools/find_gameobjects.py",
+        "sha": "606a45a12d124c4386a3812c297ce77f03fe6c25",
+        "characters": 4493
+      },
+      {
+        "path": "Server/src/services/tools/manage_gameobject.py",
+        "sha": "307a75adc4633adc13dac6693d6fe8445fd5c3ba",
+        "characters": 16939
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "name": "hi-godot/godot-ai",
+    "canonical": "hi-godot/godot-ai",
+    "archived": false,
+    "branch": "main",
+    "sha": "584e646cd614df0a50e2e69e4bae757d0951438f",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha": "7806d2217ecf773ab83bb8a1ec0b2a81c3cc8546",
+        "characters": 1078
+      },
+      {
+        "path": "pyproject.toml",
+        "sha": "b616203f2a5b6df54687299623f49b80bd653577",
+        "characters": 4302
+      },
+      {
+        "path": "AGENTS.md",
+        "sha": "a8ca9e602073f4cb46016ccad62df577867e0b49",
+        "characters": 25353
+      },
+      {
+        "path": "docs/README.md",
+        "sha": "5e1f521d8016e9d3e952d4e46927b2ab8e428900",
+        "characters": 8364
+      },
+      {
+        "path": "plugin/addons/godot_ai/plugin.cfg",
+        "sha": "df50cd5ed77f8bf6add0d31f214eac4d17f87ea0",
+        "characters": 198
+      },
+      {
+        "path": "src/godot_ai/tools/csg.py",
+        "sha": "dafb8c4ea5eb98749607947d23b8dcdd8d165bdf",
+        "characters": 2248
+      },
+      {
+        "path": "src/godot_ai/tools/camera.py",
+        "sha": "fc19e67f0f71d5139f4362983e73c971df6d6c8f",
+        "characters": 4009
+      },
+      {
+        "path": "src/godot_ai/handlers/csg.py",
+        "sha": "4c6972f67030ed0f5275bbc2b40e58ac3e67fc23",
+        "characters": 1871
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "canonical": "ChromeDevTools/chrome-devtools-mcp",
+    "archived": false,
+    "branch": "main",
+    "sha": "c8b74b6ef217e6471ead2cb8eeb490b365ad89ae",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "5860e9ae5dc6c25549e64b470ef70d6e34f28f79",
+        "characters": 10537
+      },
+      {
+        "path": "LICENSE",
+        "sha": "54656c4bc3946ccb47d8eabf670a75ae9513ee79",
+        "characters": 1537
+      },
+      {
+        "path": "package.json",
+        "sha": "9105d8bbae39fb0599f1f1d12f62592e7a679754",
+        "characters": 3941
+      },
+      {
+        "path": "src/tools/performance.ts",
+        "sha": "d69407cfaca3b899a19a145bea4a81c7d01aebfb",
+        "characters": 14296
+      },
+      {
+        "path": "src/processors/ChunkedTraceParser.ts",
+        "sha": "af78281c7725eeda6ac0d9d25048de76cfc1ce4e",
+        "characters": 14898
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "name": "microsoft/playwright",
+    "canonical": "microsoft/playwright",
+    "archived": false,
+    "branch": "main",
+    "sha": "610a3862786b886678c938ecef6cd3ede3372b97",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "aa50528c9fd359672ffa33df51e136c712468805",
+        "characters": 11154
+      },
+      {
+        "path": "LICENSE",
+        "sha": "df112373eb2e23e459bf93ec412be1764dc5a38b",
+        "characters": 11601
+      }
+    ]
+  }
+]

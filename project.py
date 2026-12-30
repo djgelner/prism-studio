@@ -10,6 +10,7 @@ START={
  'nightpost':['0–4 · open the set','4–9 · train crosses the bridge','9–13 · letter flies','13–16 · windows light'],
  'zest':['0–2 · can opens','2–4 · label detail','4–6 · spin','6–8 · low angle','8–12 · pack shot'],
  'bloom':['0–4 · trace one rose','4–8 · turn the curve','8–12 · unfold','12–16 · closing title'],
+ 'sunwake':['0–2 · open on the seaplane','2–21 · run the course','21–24 · land the score'],
  'original':['Opening image','Turn','Payoff']}
 def new(slug,scene):
  if not re.fullmatch('[a-z][a-z0-9-]{0,47}',slug):raise ValueError('Use a lowercase job name starting with a letter, up to 48 characters. Hyphens and digits are allowed.')
@@ -55,7 +56,7 @@ def finish(args):
  spec=read_recipe(args.brief)
  scene=spec['scene']
  duration=SCENES[scene][0]
- when=args.poster if args.poster is not None else dict(umbra=8.65,nightpost=10.5,zest=9.5,bloom=10.6)[scene]
+ when=args.poster if args.poster is not None else dict(umbra=8.65,nightpost=10.5,zest=9.5,bloom=10.6,sunwake=5.9)[scene]
  if not 0<=when<duration:raise ValueError('Poster time must fall within the scene')
  dest=args.folder.absolute()
  if dest.exists() or dest.is_symlink():raise ValueError('Choose a new delivery folder.')

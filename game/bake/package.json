@@ -1,0 +1,12 @@
+{
+  "name": "sunwake-bake",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@gltf-transform/core": "4.5.1",
+    "three": "0.188.0",
+    "three-bvh-csg": "0.0.19",
+    "three-mesh-bvh": "0.10.1"
+  }
+}

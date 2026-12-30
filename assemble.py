@@ -11,7 +11,7 @@ data=dict(fonts={},sources={},films={})
 for face,name in [('Space','space-grotesk'),('DM','dm-sans'),('Anton','anton'),('Fraunces','fraunces')]:
  for weight in [400,700] if face!='Anton' else [400]:
   data['fonts'][face+'.'+str(weight)]='data:font/woff2;base64,'+encode(f'media/fonts/{name}-{weight}.woff2')
-for s in [*SCENES,'base','bloom-data']:
+for s in ['umbra','nightpost','zest','bloom','base','bloom-data']:
  data['sources'][s]=read(f'src/{s}.js')
 checks=json.loads(read('review/early/three.json'))['local_files_matching_upstream']
 for m in ['three.core','three.module']:

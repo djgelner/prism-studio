@@ -22,3 +22,9 @@ The four starter WAV tracks were generated for Prism with OpenAI Sound. The prev
 - [Three.js](https://github.com/mrdoob/three.js/blob/r188/LICENSE) uses MIT. The optional HTML builder embeds the installed package's license alongside the font notices.
 - [Remotion](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md) has its own eligibility and commercial licensing rules. The optional [motion worker](workers/motion/README.md) installs it separately. Prism's license does not grant a Remotion license.
 - [FFmpeg](https://ffmpeg.org/legal.html), Chromium, Playwright, Docker base images and Python and npm dependencies retain their own licenses. This Git repository does not distribute their executables, images or dependency caches. Check the terms of the exact builds you distribute.
+
+## Game examples
+
+Sunwake includes an instrumental track generated with OpenAI Sound, with a separate flight mix adding procedural effects. Lumen includes a short rendered noise effect. The original game geometry, animation data and music accompany the examples. Check rights for any replacement media.
+
+The [game review](review/game/README.md) identifies upstream code licenses and the tested scopes. The npm lock files under game/bake and review/game/probes/node describe separately acquired build tools. The playable HTML embeds Three.js, font data and their license texts. The optional lab includes our own test fixtures and results. Upstream helper implementations, remote-control servers, editor plugins and model weights are excluded. The separately reviewed Blender helper is GPL-3.0. Preserve its own terms if copying it for private tests or redistribution.

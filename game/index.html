@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#103648">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; font-src data:; img-src data:; media-src data:; object-src 'none'; connect-src 'none'; base-uri 'none'">
+<title>Sunwake • Prism Air Racing</title>
+<style>
+@font-face{font-family:Display;src:url(data:font/woff2;base64,@ANTON@)}
+@font-face{font-family:Text;src:url(data:font/woff2;base64,@SPACE@)}
+:root{--cream:#fff9df;--navy:#092d44;--sun:#ffd34b;--mint:#7cf9dc}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#087b92;color:var(--cream);font:700 16px Text,system-ui;overflow:hidden;overscroll-behavior:none;user-select:none;-webkit-user-select:none;touch-action:none}
+[hidden]{display:none!important}canvas,.cover,#flight{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cover{pointer-events:none;background:linear-gradient(90deg,#001f36bf 0,#00374673 29%,transparent 66%),linear-gradient(0deg,#03243f77,transparent 44%)}
+header{position:absolute;inset:4.7vh 4.2vw auto;display:flex;align-items:center;gap:10px;z-index:3;pointer-events:none}
+.brand{display:flex;gap:12px;align-items:center;letter-spacing:2.5px;font-size:13px;text-shadow:0 1px 4px #00283f8c}
+.brand svg{width:45px;height:36px}header>div:first-child{margin-right:auto}
+button{color:var(--cream);background:#092d44bd;outline:0;border:1px solid #ffffff4a;font:inherit;padding:0;cursor:pointer;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:12px;transition:background .15s,transform .15s;pointer-events:auto;touch-action:manipulation}
+button:focus-visible{outline:3px solid white;outline-offset:4px}
+button:hover{background:var(--navy);transform:translateY(-2px)}button:active{transform:translateY(2px)}svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.ico{width:45px;height:45px;border-radius:50%;backdrop-filter:blur(14px)}
+#home{position:absolute;left:7.4vw;top:50%;width:min(40vw,62vh);transform:translateY(-46%);pointer-events:none}
+.tag{letter-spacing:.19em;font-size:clamp(11px,1vw,15px);text-transform:uppercase;display:flex;align-items:center;gap:10px;color:var(--mint)}
+.tag:before{content:'';width:26px;height:4px;transform:skew(-20deg);background:currentColor}
+h1,h2{font-family:Display,sans-serif;font-weight:400;letter-spacing:-.017em;margin:0;line-height:1.15;transform:skew(-10deg);text-shadow:0 .055em #05304b,0 .12em .16em #072c4666}
+h1{font-size:min(10.34vw,15.7vh);margin:1.4vh 0 2.1vh -.012em}
+.lead{font-size:clamp(15px,1.33vw,23px);text-shadow:0 1px 5px #052535;margin:0 0 5.4vh;line-height:1.4}
+.track{display:flex;align-items:center;gap:10px;width:min(365px,100%);margin-bottom:17px;border-bottom:1px solid #dffeff75;padding-bottom:16px}
+.track button{border-radius:50%;width:36px;height:36px;flex-shrink:0}
+.track button svg{width:18px}
+.track div{flex:1}
+small{display:block;letter-spacing:.14em;font-size:11px;text-transform:uppercase;color:var(--mint)}
+#place{font-size:clamp(18px,1.5vw,24px);margin-top:3px;display:block}
+.primary{min-height:58px;width:min(365px,100%);color:var(--navy);background:var(--sun);border:0;box-shadow:0 4px 0 #b97020,0 10px 24px #001e3438;font-size:19px;letter-spacing:.02em;border-radius:12px}
+.primary:hover{background:#ffe285}
+#keys{position:absolute;bottom:4.8vh;left:7.4vw;font-size:13px;display:flex;align-items:center;gap:7px;color:#fff8e7}
+kbd{background:#09273c99;border:1px solid #fff7;border-radius:6px;min-width:28px;height:26px;display:inline-flex;align-items:center;justify-content:center;font:700 14px Text}
+#keys i{display:block;border-left:1px solid #fff7;height:15px;margin:0 7px}
+#record{position:absolute;bottom:4.6vh;right:4.5vw;text-align:right;text-shadow:0 1px 6px #092d44}
+#record b{font-size:24px;letter-spacing:.035em}
+#flight{pointer-events:none;text-shadow:0 2px 4px #062941a1}
+#hud{position:absolute;top:4.4vh;left:4vw;font-size:21px;display:flex;gap:25px;line-height:1.32}
+#hud b{font-family:Display,sans-serif;font-weight:400;font-size:32px;letter-spacing:.03em}
+#radar{position:absolute;left:50%;bottom:5vh;transform:translateX(-50%);width:clamp(240px,34vw,500px);height:11px;background:#032339bf;border-radius:14px;border:1px solid #fff6}
+#pilot,#mark{position:absolute;transform:translate(-50%,-50%);top:50%;display:block}
+#mark{background:#79ffdfbd;border-radius:10px;width:16.24%;height:16px;box-shadow:0 0 15px #80ffdb50}#pilot{height:27px;border-radius:5px;border:2px solid #092d44;background:var(--sun);width:10px}
+#feedback{position:absolute;top:16%;width:100%;text-align:center;font-family:Display,sans-serif;letter-spacing:.045em;font-size:clamp(25px,3vw,56px);color:var(--sun);transform:skew(-8deg)}
+#tip{position:absolute;width:100%;text-align:center;bottom:calc(5vh + 23px);font-size:14px;text-transform:uppercase;letter-spacing:.09em}
+#panel{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;padding:clamp(20px,4vh,42px);width:min(92vw,420px);border-radius:24px;background:#052a40e8;border:1px solid #fff5;box-shadow:0 15px 75px #00142055;backdrop-filter:blur(16px)}
+#panel h2{font-size:clamp(39px,7.5vh,64px);margin:10px 0 16px}
+#panel p{line-height:1.6;font-size:16px;margin:0 auto 23px}
+#panel .primary{width:100%}#panel .row{margin-top:16px;display:flex;gap:10px}
+.row button{min-height:44px;font-size:14px;flex:1}
+#home b,#home small{filter:drop-shadow(0 1px 3px #0d3244aa)}
+#fault{position:absolute;inset:0;background:#082c43;display:grid;place-content:center;text-align:center;padding:30px;z-index:10}
+@media(max-aspect-ratio:1/1){
+ .cover{background:linear-gradient(#01223fb0 0%,transparent 52%,#03283fc9 80%)}
+ #home{inset:14vh 7vw 6.6vh;width:auto;transform:none;display:flex;flex-direction:column;align-items:center;text-align:center}
+ h1{font-size:min(22vw,11vh);margin:.9vh 0 1vh}
+ .tag{font-size:11px}
+ .lead{margin-bottom:auto;font-size:15px}
+ .track{margin-bottom:12px;padding-bottom:10px}
+ #keys,#record{display:none}
+ #hud{gap:14px;top:3.8vh}#hud b{font-size:25px}#hud small{font-size:9px}
+ .ico{width:37px;height:37px}header{gap:6px;top:3.6vh}
+ .brand{font-size:10px;letter-spacing:.12em;gap:7px}.brand svg{width:33px}
+ #tip{font-size:11px}
+}
+@media(max-height:585px) and (orientation:landscape){
+ #home{width:44vw;top:50%}header{top:3vh}.brand{font-size:10px}
+ h1{font-size:14.7vh}.lead{margin-bottom:3.3vh;font-size:14px}.track{margin-bottom:8px;padding-bottom:5px}
+ #keys{display:none}.primary{min-height:42px;font-size:16px}.ico{width:36px;height:36px}
+ #place{font-size:17px}.track small{font-size:9px}#panel{padding:14px}#panel p{margin-bottom:11px}
+ #panel h2{margin:5px 0}#record b{font-size:18px}
+}
+</style>
+</head>
+<body>
+<canvas id="sea" aria-label="Seaplane race course"></canvas>
+<div class="cover" id="cover"></div>
+<header>
+<div><div id="brand" class="brand"><svg viewBox="0 0 50 36"><path fill="#ffd34b" stroke="none" d="M11 21a14 14 0 0 1 28 0Z"/><path d="M2 21h46M8 27h34M16 33h18" stroke-width="3"/></svg>PRISM AIR RACING</div></div>
+<button id="pause" class="ico" hidden aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+<button id="audio" class="ico" aria-label="Mute sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="wave" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+<button id="fs" class="ico" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+</header>
+<main id="home">
+<div class="tag">Seaplane time trial</div>
+<h1>SUNWAKE</h1>
+<p class="lead">Fly through 7 of 10 gates to qualify.</p>
+<div class="track"><button id="prev" aria-label="Previous course"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><div aria-live="polite"><small id="course"></small><b id="place"></b></div><button id="next" aria-label="Next course"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+<button id="start" class="primary"><svg viewBox="0 0 24 24"><path d="m3 10 18-7-7 18-3.5-7.5L3 10Zm7.5 3.5L21 3"/></svg>Start flight</button>
+</main>
+<div id="keys"><kbd>←</kbd><kbd>→</kbd> Steer <i></i> Drag to fly <i></i><kbd>P</kbd> Pause</div>
+<div id="record"><small>Course best</small><b id="best">0 PTS</b></div>
+<div id="flight" hidden><div id="hud"><div><small>Gates</small><b id="hits"></b></div><div><small>Score</small><b id="points"></b></div><div><small>Streak</small><b id="combo"></b></div></div><div id="feedback"></div><div id="tip"></div><div id="radar"><i id="mark"></i><i id="pilot"></i></div></div>
+<section id="panel" hidden aria-live="polite"><small id="eyebrow"></small><h2 id="result"></h2><p id="details"></p>
+<button id="again" class="primary">Retry</button><div class="row"><button id="save">Save replay</button><button id="back">Courses</button></div></section>
+<div id="fault">Preparing the course…</div>
+<audio id="music" preload="auto" src="data:audio/mpeg;base64,@AUDIO@"></audio>
+<script type="importmap">@MAP@</script>
+<script type="module">
+const error=document.querySelector('#fault');
+try{await import('game')}catch(e){error.hidden=false;error.textContent='Sunwake needs a current browser with WebGL 2. Open this file in Chrome, Edge, Firefox or Safari.';console.error(e)}
+</script></body></html>

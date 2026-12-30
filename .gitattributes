@@ -7,3 +7,6 @@
 *.aac binary
 workers/**/vendor/** -text
 workers/**/vendor.py.txt -text
+*.glb binary
+*.ply binary
+*.mp3 binary

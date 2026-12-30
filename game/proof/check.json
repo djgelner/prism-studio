@@ -1,0 +1,22 @@
+{
+  "htmlSha256": "42bee3ef489b1e531fa54f5dff23d8e662d61d6d4c63133694949fa3ee2d6a9b",
+  "pointer": "10 / 10 gates \u00b7 2625 pts \u00b7 10 in a row",
+  "replay": "10 / 10 gates \u00b7 2625 pts \u00b7 10 in a row",
+  "ticks": 1440,
+  "recordBytes": 1830,
+  "traceEvents": 2824,
+  "otherRequests": [],
+  "errors": [],
+  "checks": [
+    "course selection",
+    "pause",
+    "resume",
+    "keyboard steer",
+    "restart",
+    "drag",
+    "qualify",
+    "download",
+    "advance",
+    "personal best"
+  ]
+}

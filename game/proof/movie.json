@@ -1,0 +1,30 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "24.000000",
+      "nb_frames": "576",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "24.000000",
+      "nb_frames": "1126"
+    }
+  ],
+  "file": "Sunwake.mp4",
+  "sha256": "6f53cfea4bfcc1f9b75c68305478a33376b4aa91e5a4408b8e6931fcbf6f88e8",
+  "decode": "PASS"
+}
